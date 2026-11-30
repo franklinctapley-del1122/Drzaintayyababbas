@@ -1470,3 +1470,49 @@ html,body{overflow-x:clip!important}
   max-height:740px!important;
  }
 }
+
+/* Scrollytelling-style stacking cards: each card pins at a staggered top offset */
+.service-stack-section{overflow:visible!important;position:relative!important}
+.service-stack-section .service-stack-container,
+.service-stack-section .service-stack-list{overflow:visible!important}
+.service-stack-section .service-stack-list{
+ position:relative!important;
+ isolation:auto!important;
+ padding:0 0 6vh!important;
+}
+.service-stack-section .service-stack-item{
+ display:block!important;
+ position:relative!important;
+ height:92vh!important;
+ min-height:640px!important;
+ margin:0!important;
+ padding:0!important;
+ overflow:visible!important;
+}
+.service-stack-section .service-stack-card{
+ position:sticky!important;
+ top:8vh!important;
+ height:78vh!important;
+ min-height:520px!important;
+ max-height:760px!important;
+ margin:0!important;
+}
+.service-stack-section .service-stack-item:nth-child(1) .service-stack-card{top:8vh!important}
+.service-stack-section .service-stack-item:nth-child(2) .service-stack-card{top:10vh!important}
+.service-stack-section .service-stack-item:nth-child(3) .service-stack-card{top:12vh!important}
+.service-stack-section .service-stack-item:nth-child(4) .service-stack-card{top:14vh!important}
+.service-stack-section .service-stack-item:nth-child(5) .service-stack-card{top:16vh!important}
+.service-stack-section .service-stack-item:nth-child(1){z-index:1!important}
+.service-stack-section .service-stack-item:nth-child(2){z-index:2!important}
+.service-stack-section .service-stack-item:nth-child(3){z-index:3!important}
+.service-stack-section .service-stack-item:nth-child(4){z-index:4!important}
+.service-stack-section .service-stack-item:nth-child(5){z-index:5!important}
+@media(max-width:760px){
+ .service-stack-section .service-stack-item{height:92svh!important;min-height:620px!important}
+ .service-stack-section .service-stack-card{height:78svh!important;min-height:540px!important;max-height:700px!important}
+ .service-stack-section .service-stack-item:nth-child(1) .service-stack-card{top:5vh!important}
+ .service-stack-section .service-stack-item:nth-child(2) .service-stack-card{top:7vh!important}
+ .service-stack-section .service-stack-item:nth-child(3) .service-stack-card{top:9vh!important}
+ .service-stack-section .service-stack-item:nth-child(4) .service-stack-card{top:11vh!important}
+ .service-stack-section .service-stack-item:nth-child(5) .service-stack-card{top:13vh!important}
+}
