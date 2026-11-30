@@ -32,7 +32,7 @@ export function PageHero({eyebrow,title,lead}:{eyebrow:string,title:string,lead:
  const fixedNames:Record<string,string>={"/about":"About","/specialties":"Specialties","/blog":"Blog","/research":"Research","/clinics":"Clinic Locations","/contact":"Contact"};
  const parts=pathname.split("/").filter(Boolean);
  const parentPath=parts.length>1?"/"+parts[0]:null;
- const parentName=parentPath?(fixedNames[parentPath]|| (parentPath==="/specialties"?"Specialties":parentPath==="/blog"?"Blog":parts[0].replace(/-/g," ").replace(/\\b\\w/g,x=>x.toUpperCase()))):null;
+ const parentName=parentPath?(fixedNames[parentPath]|| (parentPath==="/specialties"?"Specialties":parentPath==="/blog"?"Blog":parts[0].replace(/-/g," ").replace(/\b\w/g,x=>x.toUpperCase()))):null;
  const currentName=specialtyNames[pathname]||fixedNames[pathname]||title;
  const crumbs=[{name:"Home",url:"/"},...(parentPath?[{name:parentName||"Section",url:parentPath}]:[]),{name:currentName,url:pathname}];
  const schema={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":crumbs.map((item,index)=>({"@type":"ListItem","position":index+1,"name":item.name,"item":"https://dr-zain-tayyab-abbas.vercel.app"+item.url}))};
