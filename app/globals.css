@@ -1605,3 +1605,6 @@ html,body{overflow-x:clip!important}
 /* Accessible, crawlable related-services link */
 .service-stack-more{max-width:760px;margin:8px auto 0;text-align:center;color:#5b7072;font-size:13px;line-height:1.7}
 .service-stack-more a{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+.site-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 22px;font-size:11px;color:#637b7a}.site-breadcrumb>span{display:inline-flex;align-items:center;gap:8px}.site-breadcrumb a{color:var(--teal);font-weight:600}.site-breadcrumb [aria-current="page"]{color:#52696b}.breadcrumb-separator{color:#9aaba6}.footer h2{font-size:12px;letter-spacing:1px;color:#d7bd8c;text-transform:uppercase;font-weight:700}
+@media(max-width:640px){.site-breadcrumb{font-size:10px;margin-bottom:16px;gap:6px}.site-breadcrumb>span{gap:6px}}
