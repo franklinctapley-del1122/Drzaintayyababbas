@@ -3,7 +3,7 @@ import { Shell, CTA } from "../components";
 
 export const metadata = {
   title: "Patient Education Blog | Surgical Oncology & Endocrine Surgery in Lahore",
-  description: "Patient-friendly educational articles and practical guides about surgical oncology, breast and colorectal cancer, thyroid conditions and general surgery in Lahore.",
+  description: "Patient-friendly guides to surgical oncology, breast and colorectal health, thyroid conditions and general surgery.",
   keywords: ["Surgical Oncology Blog Lahore", "Endocrine Surgery Articles Lahore", "Cancer Patient Education Pakistan", "Thyroid Surgery Information Lahore"],
   alternates: { canonical: "/blog" },
   openGraph: {
