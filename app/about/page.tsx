@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "About Dr. Zain Tayyab Abbas | Surgical Oncologist Lahore",
+  title: "About the Surgeon",
   description: "View Dr. Zain Tayyab Abbas’s MBBS, FCPS General Surgery, fellowships in Surgical Oncology and Advanced Laparoscopic Surgery, hospital experience and research in Lahore.",
   alternates: { canonical: "/about" },
 };
