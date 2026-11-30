@@ -505,7 +505,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
               <h3>{educationalOnly ? "Finding the right specialist" : "Arrange a consultation"}</h3>
               <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
-              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp the clinic ↗</a>}
+              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>}
               <hr />
               <strong>Clinic locations</strong>
               <p>Iqraa Medical Complex<br />Johar Town, Lahore</p>
@@ -514,7 +514,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </aside>
           </div>
         </section>
-        {!educationalOnly && <CTA />}
+
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
           "@context":"https://schema.org",
           "@type":"FAQPage",
