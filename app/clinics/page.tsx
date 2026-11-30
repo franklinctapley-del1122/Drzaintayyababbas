@@ -10,8 +10,8 @@ export const metadata={
 
 export default function Clinics(){
   const locations=[
-    {"@type":"MedicalClinic","name":"Iqraa Medical Complex","address":{"@type":"PostalAddress","streetAddress":"New Building, Extension, Block A, Phase 1, Johar Town","addressLocality":"Lahore","addressCountry":"PK"},"areaServed":{"@type":"City","name":"Lahore"}},
-    {"@type":"MedicalClinic","name":"Tayyab Medical & Dental Complex","address":{"@type":"PostalAddress","streetAddress":"Plot 153, Valencia Main Blvd, Block A 2, Valencia Town","addressLocality":"Lahore","addressCountry":"PK"},"areaServed":{"@type":"City","name":"Lahore"}}
+    {"@type":"MedicalClinic","name":"Iqraa Medical Complex","telephone":"+923705978093","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:00","closes":"20:00"},"address":{"@type":"PostalAddress","streetAddress":"New Building, Extension, Block A, Phase 1, Johar Town","addressLocality":"Lahore","addressCountry":"PK"},"areaServed":{"@type":"City","name":"Lahore"}},
+    {"@type":"MedicalClinic","name":"Tayyab Medical & Dental Complex","telephone":"+923705978093","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"21:00","closes":"22:00"},"address":{"@type":"PostalAddress","streetAddress":"Plot 153, Valencia Main Blvd, Block A 2, Valencia Town","addressLocality":"Lahore","addressCountry":"PK"},"areaServed":{"@type":"City","name":"Lahore"}}
   ];
   return <Shell><main>
     <PageHero eyebrow="Clinic locations · Lahore" title="Surgical consultation clinics in Lahore" lead="Dr. Zain Tayyab Abbas lists two consultation locations in Lahore: Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town. Contact the clinic to confirm the appointment time and location before travelling."/>
