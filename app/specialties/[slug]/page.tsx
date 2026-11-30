@@ -413,7 +413,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : service.title + (slug.endsWith("-information") || slug === "laparoscopic-surgery" ? " | Patient Information" : " Consultation in Lahore"),
+    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore" : service.title + (slug.endsWith("-information") || slug === "laparoscopic-surgery" ? " | Patient Information" : " Consultation in Lahore"),
     description: service.short + ". Learn about consultation scope, clinical assessment, reports to bring and questions to discuss with the doctor in Lahore.",
     alternates: { canonical: "/specialties/" + slug }
   };
