@@ -414,7 +414,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
     title: slug === "surgical-oncology" ? "Surgical Oncology Consultation in Lahore" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgeon in Lahore" : service.title.endsWith("Consultation") ? service.title + " in Lahore" : service.title + " Consultation in Lahore",
-    description: service.short + ". Learn about consultation scope, clinical assessment, reports to bring and questions to discuss with the doctor in Lahore.",
+    description: service.short + ".",
     alternates: { canonical: "/specialties/" + slug }
   };
 }
