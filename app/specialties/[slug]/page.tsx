@@ -157,29 +157,44 @@ const services: Record<string, Service> = {
     ]
   },
   "laparoscopic-surgery": {
-    title: "Laparoscopic Surgery Information",
-    short: "Patient information about laparoscopic surgery and minimally invasive approaches",
-    intro: "Laparoscopic surgery is a minimally invasive approach that uses a camera and specialised instruments through small incisions. It may be suitable for selected conditions, but the safest approach depends on the diagnosis, previous operations, patient health and operative findings.",
-    context: "The supplied CV does not list a Fellowship in Advanced Laparoscopy. It does record a workshop on safe laparoscopic cholecystectomy, presentations involving laparoscopic procedures and participation in minimally invasive surgery workshops. This page provides general information; it does not claim an advanced laparoscopy fellowship or a dedicated service.",
+    title: "Advanced Laparoscopic Surgery",
+    short: "Consultation in Lahore about minimally invasive surgical options for selected abdominal conditions, including gallbladder, appendix and hernia concerns",
+    intro: "Advanced laparoscopic surgery, also called keyhole or minimally invasive surgery, uses a camera and specialised instruments passed through small incisions to perform selected operations inside the abdomen. Dr. Zain Tayyab Abbas offers surgical consultation in Lahore and has documented fellowship training in Advanced Laparoscopic Surgery. During a consultation, the diagnosis, previous operations, imaging, medical history and fitness for anaesthesia are reviewed before discussing whether a laparoscopic, open or another treatment approach may be appropriate.",
+    context: "This service page explains consultation and assessment for patients considering a minimally invasive approach. Dr. Zain Tayyab Abbas's professional profile lists a Fellowship in Advanced Laparoscopic Surgery alongside FCPS General Surgery and Fellowship in Surgical Oncology. A fellowship does not mean every operation can or should be performed laparoscopically. The recommended approach depends on the condition, complexity, patient health, available facilities and the surgeon's assessment. Contact the clinic to confirm the current scope and availability of a specific procedure.",
     topics: [
-      ["How laparoscopic surgery is performed", "The surgeon uses a camera and specialised instruments inserted through small incisions to view and operate within the body. The technique and number of incisions depend on the procedure."],
-      ["When a minimally invasive approach may be considered", "Laparoscopy may be considered for selected gallbladder, abdominal and other surgical conditions. The decision depends on the diagnosis, anatomy, medical history and available clinical resources."],
-      ["Laparoscopic versus open surgery", "Both approaches have potential benefits and risks. The appropriate method depends on the operation required, patient factors, safety and the surgeon's assessment."],
-      ["Recovery and preparation", "Recovery varies by procedure and individual health. Patients should receive specific instructions about fasting, medicines, activity, wound care and follow-up from their treating team."]
+      ["What advanced laparoscopic surgery involves", "A laparoscope is a narrow instrument with a camera and light. It is inserted through a small incision so the surgical team can view the operating area on a monitor. Additional small incisions may be used for instruments. The number and position of incisions depend on the operation. Many procedures require general anaesthesia, with the anaesthesia team assessing each patient's needs."],
+      ["Conditions where a laparoscopic approach may be considered", "A minimally invasive approach is used for selected abdominal operations. Depending on the diagnosis, examples can include gallbladder removal, appendicectomy and some hernia repairs. These examples describe procedures for which laparoscopy may be considered in surgical practice; they are not a promise that every case is suitable or that a particular procedure is currently available at a specific clinic or hospital. The surgeon reviews the case and confirms the appropriate pathway."],
+      ["Laparoscopic surgery compared with open surgery", "Laparoscopic surgery uses a camera and instruments through smaller incisions, while open surgery uses a larger incision to access the operative area. In suitable cases, smaller incisions may be associated with less wound discomfort, smaller scars or a shorter hospital stay. However, benefits vary and laparoscopy also has risks. Open surgery may be safer or more appropriate for some patients, and an operation may need to be changed to an open approach if this is safest during surgery."],
+      ["Assessment before an operation", "The consultation considers the reason for surgery, examination findings, ultrasound or CT reports, previous abdominal operations, current medicines, allergies and other health conditions. Blood tests, anaesthesia review or additional investigations may be requested according to the planned procedure. Bring existing reports and images; do not arrange tests solely because they are mentioned here."],
+      ["Recovery, risks and follow-up", "Recovery depends on the operation and the patient's health. Possible complications include bleeding, infection, injury to nearby organs or blood vessels, blood clots and complications related to general anaesthesia. Some patients may need a longer recovery or conversion to open surgery. The treating team should explain procedure-specific risks, wound care, activity restrictions, warning signs and follow-up before discharge."]
     ],
-    preparation: ["Diagnosis and previous specialist notes", "Ultrasound, CT or other imaging reports", "Previous abdominal operation notes", "Current medicines, allergies and medical history", "Relevant blood tests and pre-operative assessments, if already completed"],
-    uniqueTitle: "The smallest incision is not the only measure of a good operation",
-    uniqueText: "The choice between laparoscopic and open surgery should prioritise safe and appropriate treatment, not incision size alone. The diagnosis, surgical goals, patient health and findings during an operation all matter when selecting an approach.",
-    related: ["general-surgery", "surgical-oncology", "endocrine-surgery", "clinics"],
+    preparation: [
+      "Previous clinic notes, diagnosis and referral letters",
+      "Ultrasound, CT or other relevant imaging reports and images",
+      "Previous abdominal operation notes and discharge summaries, if applicable",
+      "Current medicines, supplements, allergies and known medical conditions",
+      "Relevant blood test results and previous anaesthesia records, if available",
+      "A list of questions about the proposed operation, alternatives, risks and recovery"
+    ],
+    uniqueTitle: "Choosing the right surgical approach matters more than incision size",
+    uniqueText: "A keyhole approach is not automatically the best option for every patient. The decision should account for the condition being treated, previous surgery, anatomy, other health conditions and the safest way to complete the operation. Ask the surgeon why a laparoscopic approach is being considered, what could lead to open surgery, and what recovery and follow-up may involve. The clinic can confirm whether a specific procedure is within the current service scope.",
+    related: ["general-surgery", "hernia-information", "gallbladder-surgery-information", "surgical-oncology", "clinics"],
+    sources: [
+      ["NHS: Laparoscopy (keyhole surgery)", "https://www.nhs.uk/tests-and-treatments/laparoscopy/"],
+      ["SAGES: Patient Information for Diagnostic Laparoscopy", "https://www.sages.org/publications/patient-information/patient-information-for-diagnostic-laparoscopy-from-sages/"],
+      ["MedlinePlus: Laparoscopy", "https://medlineplus.gov/lab-tests/laparoscopy/"]
+    ],
     faqs: [
-      ["What is laparoscopic surgery?", "Laparoscopic surgery is a minimally invasive technique that uses a camera and specialised instruments inserted through small incisions. It is used for selected operations depending on the condition."],
-      ["Is laparoscopic surgery suitable for every patient?", "No. Suitability depends on the diagnosis, previous operations, anatomy, general health and the procedure required. The surgeon explains the options after reviewing the case."],
-      ["What is the difference between laparoscopic and open surgery?", "Laparoscopic surgery uses a camera and instruments through small incisions, while open surgery uses a larger incision to access the operative area. Each approach has different considerations and risks."],
-      ["Does laparoscopic surgery mean faster recovery?", "Some patients may experience a different recovery profile after minimally invasive surgery, but recovery depends on the procedure, health, complications and individual circumstances. No specific recovery time can be guaranteed."],
-      ["Can gallbladder surgery be performed laparoscopically?", "Laparoscopic cholecystectomy is a commonly used approach for selected patients requiring gallbladder removal. The treating surgeon determines suitability based on the clinical assessment."],
-      ["Will I need general anaesthesia?", "Many laparoscopic operations are performed under general anaesthesia, but the anaesthesia plan depends on the procedure and the patient's health. The surgical and anaesthesia teams provide individual instructions."],
-      ["What should I ask before a laparoscopic operation?", "Ask why the operation is recommended, whether an open approach may be needed, the expected benefits and risks, recovery instructions and what follow-up will involve."],
-      ["How do I arrange a laparoscopic surgery consultation in Lahore?", "Contact the clinic through the appointment WhatsApp link to confirm the current schedule, location and appointment availability."]
+      ["What is advanced laparoscopic surgery?", "It is a form of minimally invasive surgery that uses a camera and specialised instruments through small incisions to perform selected operations. The exact technique depends on the procedure and the patient's condition."],
+      ["Is laparoscopic surgery the same as keyhole surgery?", "Yes. Laparoscopic surgery is commonly called keyhole surgery because it uses small incisions to insert a camera and surgical instruments."],
+      ["Which conditions may be treated laparoscopically?", "Selected gallbladder, appendix and hernia conditions may be suitable for a laparoscopic approach. Suitability depends on the diagnosis, anatomy, previous operations and overall health."],
+      ["Is laparoscopic surgery better than open surgery?", "Not in every situation. In suitable cases, smaller incisions may offer benefits, but open surgery can be the safer or more appropriate option for some conditions. The surgeon should explain the options for the individual case."],
+      ["Can a laparoscopic operation be changed to open surgery?", "Yes. If the surgeon finds that continuing laparoscopically is not the safest option, the operation may be converted to an open approach. This decision is made to prioritise patient safety."],
+      ["Will I need general anaesthesia?", "Many laparoscopic operations are performed under general anaesthesia. The anaesthesia plan depends on the procedure and your health and should be discussed with the anaesthesia team."],
+      ["How long does recovery take after laparoscopic surgery?", "Recovery varies according to the operation, individual health and whether complications occur. Your surgical team should provide a procedure-specific estimate and instructions."],
+      ["What risks should I discuss before surgery?", "Ask about bleeding, infection, injury to nearby organs or blood vessels, blood clots, anaesthesia risks, the possibility of open surgery and the expected follow-up."],
+      ["What reports should I bring to the consultation?", "Bring previous clinic notes, ultrasound or CT reports and images, operation records, medication details, allergies and relevant blood tests if available."],
+      ["Where can I arrange an advanced laparoscopic surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule, location and availability at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -428,7 +443,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncology Consultation in Lahore" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgeon in Lahore" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
+    title: slug === "surgical-oncology" ? "Surgical Oncology Consultation in Lahore" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
     description: service.short + ".",
     alternates: { canonical: "/specialties/" + slug }
   };
@@ -437,7 +452,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services[slug];
-  const educationalOnly = slug.endsWith("-information") || slug === "laparoscopic-surgery";
+  const educationalOnly = slug.endsWith("-information");
   if (!service) notFound();
 
   const linkLabels: Record<string, string> = {
@@ -447,7 +462,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "endocrine-surgery": "endocrine surgery consultation",
     "general-surgery": "general surgery consultation",
     "thyroid-cancer-information": "thyroid cancer patient information",
-    "laparoscopic-surgery": "laparoscopic surgery consultation",
+    "laparoscopic-surgery": "advanced laparoscopic surgery consultation",
     "research": "research and publications",
     "clinics": "clinic locations and timings"
   };
