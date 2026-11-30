@@ -4,7 +4,7 @@ import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
   title: "About Dr. Zain Tayyab Abbas | Surgical Oncologist Lahore",
-  description: "View Dr. Zain Tayyab Abbas’s qualifications, Surgical Oncology fellowship, hospital experience, research and doctor-confirmed consultation specialties in Lahore.",
+  description: "View Dr. Zain Tayyab Abbas’s MBBS, FCPS General Surgery, fellowships in Surgical Oncology and Advanced Laparoscopic Surgery, hospital experience and research in Lahore.",
   alternates: { canonical: "/about" },
 };
 
@@ -24,7 +24,7 @@ export default function About() {
   return (
     <Shell>
       <main>
-        <PageHero eyebrow="Professional profile" title="Dr. Zain Tayyab Abbas" lead="MBBS · FCPS (General Surgery) · Fellowship in Surgical Oncology" />
+        <PageHero eyebrow="Professional profile" title="Dr. Zain Tayyab Abbas" lead="MBBS · FCPS (General Surgery) · Fellowship in Surgical Oncology · Fellowship in Advanced Laparoscopic Surgery" />
 
         <section className="section section-white">
           <div className="container profile-grid">
@@ -34,12 +34,14 @@ export default function About() {
             <div>
               <div className="eyebrow">Professional overview</div>
               <h2>Surgical Oncology training and Endocrine Surgery consultations</h2>
-              <p className="large-copy">Dr. Zain Tayyab Abbas is a Lahore-based surgeon with an MBBS degree, FCPS in General Surgery and Fellowship training in Surgical Oncology at Shaukat Khanum Memorial Cancer Hospital & Research Centre. The CV records his current appointment as Senior Registrar in Surgical Unit 1 at Jinnah Hospital, Lahore, from July 2025.</p>
-              <p>His CV describes experience in elective and emergency general surgery and oncological surgery involving breast, gastrointestinal and hepatobiliary malignancies. It also records perioperative management, ICU exposure, clinical teaching, research and familiarity with multidisciplinary tumour board protocols.</p><p>Dr. Abbas has also identified Endocrine Surgery as one of his consultation specialties. This doctor-confirmed service positioning is presented separately from the formal qualifications and hospital appointments documented in the CV; patients should contact the clinic to confirm the specific consultation required.</p>
+              <p className="large-copy">Dr. Zain Tayyab Abbas is a Lahore-based surgeon with an MBBS degree, FCPS in General Surgery, Fellowship training in Surgical Oncology and a Fellowship in Advanced Laparoscopic Surgery. His Surgical Oncology fellowship was at Shaukat Khanum Memorial Cancer Hospital & Research Centre. The CV records his current appointment as Senior Registrar in Surgical Unit 1 at Jinnah Hospital, Lahore, from July 2025.</p>
+              <p>His CV describes experience in elective and emergency general surgery and oncological surgery involving breast, gastrointestinal and hepatobiliary malignancies. It also records perioperative management, ICU exposure, clinical teaching, research and familiarity with multidisciplinary tumour board protocols.</p>
+              <p>Dr. Abbas has also identified Endocrine Surgery as one of his consultation specialties. This doctor-confirmed service positioning is presented separately from the formal qualifications and hospital appointments documented in the CV; patients should contact the clinic to confirm the specific consultation required.</p>
               <div className="fact-list">
                 <div><span>Current appointment (CV)</span><strong>Senior Registrar, Surgical Unit 1</strong></div>
                 <div><span>Hospital</span><strong>Jinnah Hospital, Lahore</strong></div>
-                <div><span>Specialist fellowship</span><strong>Surgical Oncology · Shaukat Khanum</strong></div><div><span>Doctor-confirmed consultation specialties</span><strong>Surgical Oncology · Endocrine Surgery</strong></div>
+                <div><span>Specialist fellowships</span><strong>Surgical Oncology · Advanced Laparoscopic Surgery</strong></div>
+                <div><span>Doctor-confirmed consultation specialties</span><strong>Surgical Oncology · Endocrine Surgery</strong></div>
                 <div><span>Location</span><strong>Lahore, Pakistan</strong></div>
               </div>
             </div>
@@ -52,6 +54,7 @@ export default function About() {
             <h2>Qualifications</h2>
             <div className="related-grid">
               <article className="related-card"><strong>Fellowship in Surgical Oncology</strong><span>Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore</span></article>
+              <article className="related-card"><strong>Fellowship in Advanced Laparoscopic Surgery</strong><span>Doctor-approved qualification</span></article>
               <article className="related-card"><strong>FCPS (General Surgery) · 2019</strong><span>College of Physicians & Surgeons of Pakistan</span></article>
               <article className="related-card"><strong>MBBS · 2007–2012</strong><span>University College of Medicine and Dentistry, Lahore</span></article>
               <article className="related-card"><strong>F.Sc · 2004–2006</strong><span>Forman Christian College, Lahore</span></article>
