@@ -1,7 +1,7 @@
 import {Shell,PageHero,CTA} from "../components";
 
 export const metadata = {
-  title: "Research & Publications | Dr. Zain Tayyab Abbas",
+  title: "Research & Publications",
   description: "Selected peer-reviewed research publications co-authored by Dr. Zain Tayyab Abbas, with verified PubMed records and DOI links.",
   alternates: { canonical: "/research" },
 };
