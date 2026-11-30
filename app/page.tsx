@@ -58,6 +58,30 @@ export default function Home(){
   <ServicesCarousel/>
   {/* 05 */}
   <section className="section premium-approach"><div className="container"><SectionHead kicker="The consultation experience" title="A considered approach to every patient" desc="A clear consultation helps patients understand the next step without unrealistic promises or unnecessary confusion."/><div className="approach-grid"><article><span>01</span><h3>Listen & understand</h3><p>Discuss symptoms, medical history, concerns and the reason for referral.</p></article><article><span>02</span><h3>Review the evidence</h3><p>Consider available examination findings, imaging, pathology and laboratory reports.</p></article><article><span>03</span><h3>Explain options</h3><p>Discuss appropriate next steps, possible approaches and when another specialist is needed.</p></article><article><span>04</span><h3>Plan follow-up</h3><p>Clarify the recommended follow-up and what information the patient should keep.</p></article></div></div></section>
+  {/* Patient feedback from independent appointment platforms */}
+  <section className="section patient-reviews-section">
+    <div className="container">
+      <div className="section-heading"><div><div className="eyebrow">Patient feedback</div><h2>Experiences shared by patients</h2><p className="reviews-intro">Public feedback from independent appointment platforms. Ratings and review counts can change over time.</p></div></div>
+      <div className="patient-review-grid">
+        <article className="patient-review-card">
+          <div className="review-platform">oladoc · Verified patient feedback</div>
+          <div className="review-rating"><strong>4.6/5</strong><span>48 reviews</span></div>
+          <div className="review-stars" aria-label="4.6 out of 5 stars">★★★★★</div>
+          <blockquote>“He nice, caring and explaining each and every question.”</blockquote>
+          <p className="review-attribution">Anonymous verified patient · Published on oladoc</p>
+          <a href="https://oladoc.com/pakistan/lahore/dr/laparoscopic-surgeon/zain-tayyab-abbas/939412" target="_blank" rel="noopener noreferrer">Read patient reviews on oladoc ↗</a>
+        </article>
+        <article className="patient-review-card">
+          <div className="review-platform">Marham · Patient reviews</div>
+          <div className="review-rating"><strong>5.0/5</strong><span>13 reviews</span></div>
+          <div className="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>Patients have described their visits as a “Great Experience” and positively rated the clinic experience.</blockquote>
+          <p className="review-attribution">Summary of patient feedback published on Marham</p>
+          <a href="https://www.marham.pk/doctors/lahore/general-surgeon/asst-prof-dr-zain-tayyab-abbas/reviews" target="_blank" rel="noopener noreferrer">Read patient reviews on Marham ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
   {/* 12 */}
   <section className="section clinic-section"><div className="container"><div className="section-heading"><div><div className="eyebrow">Visit the clinics</div><h2>Consultations in Lahore</h2></div><Link className="under-link" href="/clinics">Full clinic details ↗</Link></div><div className="clinic-grid"><article className="clinic-card premium-clinic location-photo"><img className="clinic-location-photo" src="/images/about-building.JPG" alt="Iqraa Medical Complex building in Johar Town, Lahore" loading="lazy"/><span className="clinic-index">01 · JOHAR TOWN</span><h3>Iqraa Medical Complex</h3><p>New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan.</p><strong>Monday – Saturday · 5:00 PM – 8:00 PM</strong></article><article className="clinic-card premium-clinic location-photo"><img className="clinic-location-photo" src="/images/unnamed%20(3).webp" alt="Tayyab Medical and Dental Complex in Valencia Town, Lahore" loading="lazy"/><span className="clinic-index">02 · VALENCIA TOWN</span><h3>Tayyab Medical & Dental Complex</h3><p>Plot 153, Valencia Main Blvd, Block A 2, Valencia Town, Lahore, Pakistan.</p><strong>Monday – Saturday · 9:00 PM – 10:00 PM</strong></article></div></div></section>
   {/* 13 */}
