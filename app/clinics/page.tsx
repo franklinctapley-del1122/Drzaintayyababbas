@@ -1,7 +1,7 @@
 import {Shell,PageHero,CTA,wa} from "../components";
 
 export const metadata={
-  title:"Clinic Locations in Lahore | Johar Town & Valencia Town",
+  title:"Clinics in Lahore",
   description:"Find Dr. Zain Tayyab Abbas's clinics in Johar Town and Valencia Town, Lahore. Confirm appointment timings before visiting.",
   keywords:["Surgical Oncologist Johar Town Lahore","Endocrine Surgeon Lahore clinic","Cancer Surgeon Lahore clinic","Dr Zain Tayyab Abbas clinic Lahore"],
   alternates:{canonical:"/clinics"},
