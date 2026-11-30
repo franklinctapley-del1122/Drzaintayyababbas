@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Shell, CTA } from "../components";
 
 export const metadata = {
-  title: "Patient Education Blog | Surgical Oncology & Endocrine Surgery in Lahore",
+  title: "Patient Education Blog in Lahore",
   description: "Patient-friendly guides to surgical oncology, breast and colorectal health, thyroid conditions and general surgery.",
   keywords: ["Surgical Oncology Blog Lahore", "Endocrine Surgery Articles Lahore", "Cancer Patient Education Pakistan", "Thyroid Surgery Information Lahore"],
   alternates: { canonical: "/blog" },
