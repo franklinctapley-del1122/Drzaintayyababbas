@@ -1516,3 +1516,47 @@ html,body{overflow-x:clip!important}
  .service-stack-section .service-stack-item:nth-child(4) .service-stack-card{top:11vh!important}
  .service-stack-section .service-stack-item:nth-child(5) .service-stack-card{top:13vh!important}
 }
+
+/* True full-cover stack: each outer card is sticky at the SAME top line */
+.service-stack-section .service-stack-list{
+ position:relative!important;
+ overflow:visible!important;
+ isolation:isolate!important;
+ padding:0 0 12vh!important;
+}
+.service-stack-section .service-stack-item{
+ position:sticky!important;
+ top:10vh!important;
+ display:block!important;
+ height:80vh!important;
+ min-height:520px!important;
+ max-height:760px!important;
+ margin:0 0 20vh!important;
+ padding:0!important;
+ overflow:visible!important;
+}
+.service-stack-section .service-stack-item:nth-child(1){z-index:1!important}
+.service-stack-section .service-stack-item:nth-child(2){z-index:2!important}
+.service-stack-section .service-stack-item:nth-child(3){z-index:3!important}
+.service-stack-section .service-stack-item:nth-child(4){z-index:4!important}
+.service-stack-section .service-stack-item:nth-child(5){z-index:5!important}
+.service-stack-section .service-stack-card{
+ position:relative!important;
+ inset:auto!important;
+ top:auto!important;
+ width:100%!important;
+ height:100%!important;
+ min-height:0!important;
+ max-height:none!important;
+ margin:0!important;
+ background:#fff!important;
+}
+@media(max-width:760px){
+ .service-stack-section .service-stack-item{
+  top:7vh!important;
+  height:82vh!important;
+  min-height:540px!important;
+  max-height:700px!important;
+  margin-bottom:18vh!important;
+ }
+}
