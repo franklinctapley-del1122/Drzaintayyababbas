@@ -1372,3 +1372,35 @@ html body .doctor-reference-header .doctor-header-contact-icon{border-color:#079
  .service-stack-section .cancer-services-action{margin-top:12px}
 }
 @media(prefers-reduced-motion:reduce){.service-stack-card{scroll-behavior:auto}}
+
+/* Correct sticky stacking: each service card pins and the next card covers it */
+.service-stack-section .service-stack-list{position:relative;overflow:visible;isolation:isolate;padding-bottom:10vh}
+.service-stack-section .service-stack-item{
+ position:sticky!important;
+ top:clamp(12px,2vh,24px)!important;
+ height:min(78vh,690px)!important;
+ min-height:540px!important;
+ margin:0 0 12vh!important;
+ padding:0!important;
+ overflow:visible!important;
+}
+.service-stack-section .service-stack-item.is-first{margin-top:0!important}
+.service-stack-section .service-stack-card{
+ position:relative!important;
+ top:auto!important;
+ height:100%!important;
+ min-height:0!important;
+}
+@media(max-width:760px){
+ .service-stack-section .service-stack-list{padding-bottom:5vh}
+ .service-stack-section .service-stack-item{
+  top:8px!important;
+  height:78vh!important;
+  min-height:570px!important;
+  margin-bottom:10vh!important;
+ }
+ .service-stack-section .service-stack-card{
+  height:100%!important;
+  min-height:0!important;
+ }
+}
