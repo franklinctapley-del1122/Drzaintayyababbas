@@ -3,7 +3,7 @@ import {Shell,CTA,PageHero,wa} from "../components";
 
 export const metadata = {
   title: "Surgical Oncologist in Lahore",
-  description: "Learn about surgical oncology consultations with Dr. Zain Tayyab Abbas in Lahore. Review his qualifications, consultation focus, clinic locations and appointment details.",
+  description: "Surgical oncology consultations with Dr. Zain Tayyab Abbas in Lahore. View his qualifications, consultation areas and clinic locations.",
   keywords: ["Surgical Oncologist in Lahore","Cancer Surgeon in Lahore","Surgical Oncology Lahore","Dr Zain Tayyab Abbas","Cancer Surgery Consultation Lahore"],
   alternates: { canonical: "/surgical-oncologist-in-lahore" },
   openGraph: {
