@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata: Metadata = {
-  title: "Clinical & Professional Gallery | Dr. Zain Tayyab Abbas",
+  title: "Clinical & Professional Gallery",
   description: "A visual gallery of clinical environments and healthcare settings related to surgical care in Lahore.",
   alternates: { canonical: "/gallery" },
 };
