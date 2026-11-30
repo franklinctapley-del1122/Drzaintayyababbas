@@ -6,7 +6,7 @@ import HeroBanner from "./components/HeroBanner";
 import ServicesCarousel from "./components/ServicesCarousel";
 
 export const metadata={
-  title:"Surgical Oncologist & Advanced Laparoscopic Surgeon in Lahore | Dr. Zain Tayyab Abbas",
+  title:"Surgical Oncologist in Lahore",
   description:"Meet Dr. Zain Tayyab Abbas, Surgical Oncologist and Advanced Laparoscopic Surgeon in Lahore. Explore professional credentials, consultation areas, patient guides and clinic locations.",
   keywords:["Dr Zain Tayyab Abbas","Surgical Oncologist in Lahore","Endocrine Surgeon in Lahore","Cancer Surgeon Lahore","Breast Cancer Surgeon Lahore","Thyroid Surgeon Lahore","Surgical Oncologist Johar Town"],
   alternates:{canonical:"/"},
