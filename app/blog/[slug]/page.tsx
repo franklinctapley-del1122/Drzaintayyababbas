@@ -204,7 +204,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = articles[slug];
   if (!article) return { title: "Patient Education Blog" };
   return {
-    title: slug === "breast-self-assessment" ? "Breast Self-Assessment: 5-Step Guide | Dr. Zain" : slug === "surgical-oncology-consultation" ? "Surgical Oncology Consultation: What to Expect | Dr. Zain" : slug === "thyroid-nodules-assessment" ? "Thyroid Nodules: Tests, Biopsy & Follow-Up | Dr. Zain" : article.title + " | Patient Education Lahore",
+    title: slug === "breast-self-assessment" ? "Breast Self-Assessment: 5-Step Guide" : slug === "surgical-oncology-consultation" ? "Surgical Oncology Consultation: What to Expect" : slug === "thyroid-nodules-assessment" ? "Thyroid Nodules: Tests, Biopsy & Follow-Up" : article.title + " | Patient Education Lahore",
     description: article.excerpt,
     alternates: { canonical: "/blog/" + slug },
     openGraph: { title: article.title, description: article.excerpt, type: "article", images: article.cover ? [{ url: article.cover, alt: article.title }] : undefined },
