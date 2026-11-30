@@ -1560,3 +1560,44 @@ html,body{overflow-x:clip!important}
   margin-bottom:18vh!important;
  }
 }
+
+/* Compact homepage services layout: reduce heading gap and keep the card within the viewport */
+.service-stack-section{
+ padding:38px 0 52px!important;
+}
+.service-stack-section .cancer-services-heading{
+ margin-bottom:24px!important;
+}
+.service-stack-section .service-stack-list{
+ padding:0 0 8vh!important;
+}
+.service-stack-section .service-stack-item{
+ top:18px!important;
+ height:72vh!important;
+ min-height:480px!important;
+ max-height:650px!important;
+ margin:0 0 16vh!important;
+}
+.service-stack-section .service-stack-card{
+ top:18px!important;
+ height:68vh!important;
+ min-height:460px!important;
+ max-height:620px!important;
+}
+@media(max-width:760px){
+ .service-stack-section{padding:30px 0 38px!important}
+ .service-stack-section .cancer-services-heading{margin-bottom:18px!important}
+ .service-stack-section .service-stack-item{
+  top:12px!important;
+  height:74svh!important;
+  min-height:500px!important;
+  max-height:620px!important;
+  margin-bottom:14vh!important;
+ }
+ .service-stack-section .service-stack-card{
+  top:12px!important;
+  height:70svh!important;
+  min-height:480px!important;
+  max-height:590px!important;
+ }
+}
