@@ -6,7 +6,7 @@ type FAQ = [string, string];
 type Service = {
   title: string; short: string; intro: string; context: string;
   topics: [string, string][]; preparation: string[];
-  uniqueTitle: string; uniqueText: string; related: string[];
+  uniqueTitle: string; uniqueText: string; related: string[]; sources?: [string, string][];
   faqs: FAQ[];
 };
 
@@ -91,28 +91,43 @@ const services: Record<string, Service> = {
   },
   "endocrine-surgery": {
     title: "Endocrine Surgery",
-    short: "Endocrine surgeon consultation in Lahore for assessment of selected thyroid and parathyroid conditions",
-    intro: "Endocrine surgery focuses on the assessment and surgical management of selected conditions affecting hormone-producing glands. This consultation information covers thyroid and parathyroid concerns, including nodules, abnormal investigations and conditions where a surgical opinion may be considered. The appropriate pathway depends on the diagnosis, symptoms, examination, blood tests, imaging and any tissue results.",
-    context: "Dr. Zain Tayyab Abbas identifies Endocrine Surgery as one of his consultation specialties in Lahore. The consultation should be guided by the patient’s symptoms, examination, blood tests, imaging and any previous biopsy or pathology findings. The exact assessment and treatment recommendation depend on individual clinical findings; contact the clinic to confirm appointment availability before travelling.",
+    short: "Endocrine surgeon consultation in Lahore for selected thyroid and parathyroid conditions, investigation review and surgical opinion",
+    intro: "Endocrine surgery deals with selected conditions affecting hormone-producing glands. In Lahore, patients may seek an endocrine surgery consultation for a thyroid nodule, an enlarged thyroid (goitre), a thyroid condition that may need a surgical opinion, or a suspected parathyroid disorder. Dr. Zain Tayyab Abbas provides consultation in Endocrine Surgery. The purpose of an appointment is to review the patient's symptoms, examination findings, blood tests, ultrasound or other imaging, and any biopsy results before discussing whether further assessment, monitoring, referral or surgery may be appropriate.",
+    context: "Dr. Zain Tayyab Abbas identifies Endocrine Surgery as one of his consultation specialties in Lahore. This page focuses on thyroid and parathyroid assessment. It does not imply that every thyroid or parathyroid condition requires an operation, or that a particular procedure is suitable without an individual clinical assessment. The next step depends on the diagnosis, test results, symptoms, medical history and the patient's overall health.",
     topics: [
-      ["Thyroid and neck investigations", "Assessment may include thyroid function blood tests and ultrasound. If a nodule or other finding needs further evaluation, additional tests may be considered according to clinical findings."],
-      ["Understanding thyroid nodules", "Thyroid nodules are common and many are not cancerous. Their assessment depends on ultrasound characteristics, size, symptoms, relevant history and, in selected cases, needle sampling."],
-      ["Parathyroid conditions", "The parathyroid glands help regulate calcium levels. Blood calcium, parathyroid hormone and other investigations may be reviewed when a parathyroid condition is suspected."],
-      ["Planning a surgical opinion", "The decision to consider surgery depends on the diagnosis, symptoms, test results, risks and expected benefits. Patients should receive an explanation of the available options before making a decision."]
+      ["Thyroid assessment: nodules, goitre and abnormal test results", "A thyroid assessment may include a neck examination, thyroid function blood tests such as TSH and thyroid hormone levels, and a thyroid ultrasound. If the ultrasound or clinical findings indicate that more information is needed, a fine needle aspiration biopsy may be recommended. The decision to biopsy or monitor a nodule depends on its ultrasound features, size, history and clinical context. A blood test or physical examination alone cannot reliably determine whether every thyroid nodule is cancerous."],
+      ["Understanding thyroid surgery options", "Thyroid surgery may be considered for selected nodules that are suspicious for cancer, confirmed thyroid cancer, an enlarged thyroid causing pressure or swallowing symptoms, or certain causes of overactive thyroid function. Some nodules can instead be monitored or managed without surgery. The type and extent of any operation depend on the diagnosis, imaging, biopsy findings, thyroid function, patient preferences and the treating team's assessment."],
+      ["Parathyroid conditions and calcium imbalance", "The parathyroid glands are small glands near the thyroid that help regulate calcium through parathyroid hormone (PTH). When a parathyroid disorder is suspected, assessment may include blood calcium, PTH, kidney function, vitamin D and, in selected cases, urine calcium testing. The results need to be interpreted together because several conditions can affect calcium or PTH levels."],
+      ["When a parathyroid surgical opinion may be needed", "A confirmed diagnosis of primary hyperparathyroidism may warrant discussion with an experienced specialist, particularly when there are symptoms or effects on the kidneys or bones. Ultrasound or other localisation scans may be used to help plan an operation after the biochemical diagnosis has been established; imaging alone does not diagnose hyperparathyroidism. Whether parathyroid surgery is appropriate is an individual decision based on clinical and laboratory findings."],
     ],
-    preparation: ["Thyroid or neck ultrasound report and images", "Thyroid function and calcium blood test results", "Fine needle aspiration or pathology reports, if available", "Previous specialist letters and relevant medical history", "Current medicines and supplements"],
-    uniqueTitle: "Endocrine surgery consultation in Lahore: organise your test results",
-    uniqueText: "Thyroid and parathyroid assessment often relies on more than one type of investigation. Bringing laboratory results alongside the original ultrasound report allows the findings to be reviewed in context and helps identify whether further assessment is needed.",
-    related: ["surgical-oncology", "general-surgery", "laparoscopic-surgery", "research"],
+    preparation: [
+      "Thyroid function tests, including TSH and other results if performed",
+      "Thyroid or neck ultrasound report and the actual images",
+      "Fine needle aspiration (FNA) or histopathology report, if available",
+      "Blood calcium, PTH, vitamin D and kidney function results, if tested",
+      "Any urine calcium, sestamibi or other parathyroid scan reports, if performed",
+      "Previous specialist letters, medical history and a current list of medicines and supplements"
+    ],
+    uniqueTitle: "Preparing for an endocrine surgery consultation in Lahore",
+    uniqueText: "For thyroid concerns, bring the ultrasound report and images together with thyroid blood tests and any FNA result. For a possible parathyroid condition, bring the calcium and PTH results and any additional tests already requested by your treating doctor. These investigations answer different questions: blood tests help establish the biochemical picture, while imaging may help locate a gland when an operation is being planned. Do not arrange or repeat tests solely because they are listed here; the treating clinician will advise which investigations are relevant to your situation.",
+    related: ["thyroid-cancer-information", "surgical-oncology", "general-surgery", "clinics"],
+    sources: [
+      ["American Thyroid Association: Thyroid Nodules", "https://www.thyroid.org/thyroid-nodules/"],
+      ["American Thyroid Association: Thyroid Surgery", "https://www.thyroid.org/thyroid-surgery/"],
+      ["American Association of Endocrine Surgeons: Hyperparathyroidism Diagnosis", "https://endocrinediseases.org/parathyroid/hyperparathyroidism-diagnosis/"],
+      ["NICE: Primary Hyperparathyroidism - Recommendations", "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations"]
+    ],
     faqs: [
-      ["What conditions are assessed in endocrine surgery?", "Endocrine surgery consultations may involve conditions affecting glands such as the thyroid and parathyroid. The reason for referral and appropriate investigations determine the focus of an appointment."],
-      ["Does every thyroid nodule need surgery?", "No. Many thyroid nodules do not require an operation. Assessment depends on ultrasound features, symptoms, growth, biopsy findings when indicated and the overall clinical picture."],
-      ["What tests should I bring for a thyroid consultation?", "Bring thyroid function blood tests, ultrasound reports and images, and any fine needle aspiration or pathology results. Previous specialist notes are also helpful."],
-      ["What is a fine needle aspiration?", "Fine needle aspiration is a procedure that uses a thin needle to collect cells from a thyroid nodule or other lump for laboratory examination. Whether it is needed depends on clinical and ultrasound findings."],
-      ["What do the parathyroid glands do?", "The parathyroid glands help regulate calcium levels in the body through parathyroid hormone. Assessment may include calcium and hormone blood tests alongside other investigations."],
-      ["When might thyroid surgery be discussed?", "Surgery may be discussed for selected nodules, confirmed or suspected cancer, compressive symptoms or other specific thyroid conditions. The decision requires an individual assessment."],
-      ["Will I need to stop my medicines before consultation?", "Do not stop prescribed medicines on your own. Bring a current medication list and ask the clinic or treating doctor if any specific preparation is required."],
-      ["How can I book an endocrine surgery consultation in Lahore?", "Use the clinic's WhatsApp appointment link to confirm the current clinic schedule, location and availability before travelling."]
+      ["What does an endocrine surgeon assess?", "An endocrine surgeon assesses selected conditions affecting hormone-producing glands, including thyroid and parathyroid disorders. The consultation reviews symptoms, examination findings and relevant investigations to determine what further assessment or treatment discussion may be needed."],
+      ["When should I see an endocrine surgeon for a thyroid nodule?", "A specialist opinion may be appropriate when a thyroid nodule is growing, has concerning ultrasound or biopsy findings, causes pressure symptoms, or has been referred for surgical assessment. Many thyroid nodules do not need surgery."],
+      ["Does every thyroid nodule need an operation?", "No. Many thyroid nodules are monitored rather than removed. The decision depends on ultrasound features, size, symptoms, biopsy findings when indicated and the overall clinical picture."],
+      ["Which tests are useful before a thyroid surgery consultation?", "Useful existing records may include thyroid function tests, a thyroid ultrasound report and images, and a fine needle aspiration or pathology report if one has been performed. The doctor will decide whether any further tests are needed."],
+      ["What is a fine needle aspiration biopsy of the thyroid?", "Fine needle aspiration (FNA) uses a thin needle to collect cells from a thyroid nodule for laboratory examination. Whether it is recommended depends on the nodule's ultrasound appearance, size and clinical context."],
+      ["What is the difference between the thyroid and parathyroid glands?", "The thyroid produces hormones that help regulate metabolism, while the parathyroid glands produce parathyroid hormone, which helps regulate calcium levels. They are separate glands with different functions."],
+      ["What tests help assess a parathyroid problem?", "Assessment may include blood calcium, parathyroid hormone (PTH), kidney function and vitamin D testing. A clinician may request urine calcium or localisation imaging in selected cases, depending on the initial findings."],
+      ["Does an abnormal calcium result always mean I need parathyroid surgery?", "No. An abnormal calcium result needs clinical interpretation and may have several causes. A diagnosis is based on the appropriate combination of blood and other investigations, medical history and specialist assessment."],
+      ["Can thyroid surgery be considered for a goitre?", "Thyroid surgery may be discussed when an enlarged thyroid causes pressure, difficulty swallowing or breathing, or other clinically significant problems. The need for surgery depends on the cause, symptoms and investigation results."],
+      ["How do I book an endocrine surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
     ]
   },
   "general-surgery": {
@@ -431,6 +446,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "colorectal-cancer-consultation": "colorectal cancer consultation",
     "endocrine-surgery": "endocrine surgery consultation",
     "general-surgery": "general surgery consultation",
+    "thyroid-cancer-information": "thyroid cancer patient information",
     "laparoscopic-surgery": "laparoscopic surgery consultation",
     "research": "research and publications",
     "clinics": "clinic locations and timings"
@@ -470,6 +486,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <p>{service.uniqueText}</p>
               <h3>How to use this information during your appointment</h3>
               <p>Use these points to organise your reports and questions before meeting the doctor. The consultation should focus on your own diagnosis, findings and preferences.</p>
+              {service.sources && (
+                <>
+                  <h2>Trusted medical information</h2>
+                  <p>For further reading, these recognised medical organisations provide patient guidance and clinical recommendations relevant to thyroid and parathyroid conditions:</p>
+                  <ul>{service.sources.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a></li>)}</ul>
+                </>
+              )}
               <h2>Related clinical information</h2>
               <h3>Explore connected consultation topics</h3>
               <p>Explore related areas to understand how different surgical consultations connect. Each patient's care pathway is based on their own clinical findings.</p>
