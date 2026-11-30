@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "Surgical Oncology & Endocrine Surgery in Lahore",
+  title: "Surgical & Endocrine Services",
   description: "Explore Surgical Oncology and Endocrine Surgery consultation information with Dr. Zain Tayyab Abbas in Lahore, plus patient guides for related conditions.",
   alternates: { canonical: "/specialties" }
 };
