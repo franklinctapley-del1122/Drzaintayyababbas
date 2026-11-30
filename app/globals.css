@@ -1431,3 +1431,42 @@ html,body{overflow-x:clip!important}
  .service-stack-section .service-stack-item{height:100svh!important;min-height:680px!important}
  .service-stack-section .service-stack-card{top:8vh!important;height:82vh!important;min-height:560px!important;max-height:760px!important}
 }
+
+/* Final card-over-card stack: overlapping sticky wrappers */
+.service-stack-section .service-stack-list{
+ position:relative!important;
+ overflow:visible!important;
+ isolation:auto!important;
+ padding:0 0 8vh!important;
+}
+.service-stack-section .service-stack-item{
+ position:relative!important;
+ display:block!important;
+ top:auto!important;
+ height:100vh!important;
+ min-height:680px!important;
+ margin:0 0 -18vh!important;
+ padding:0!important;
+ overflow:visible!important;
+}
+.service-stack-section .service-stack-item:first-child{margin-top:0!important}
+.service-stack-section .service-stack-card{
+ position:sticky!important;
+ top:10vh!important;
+ height:80vh!important;
+ min-height:520px!important;
+ max-height:760px!important;
+}
+@media(max-width:760px){
+ .service-stack-section .service-stack-item{
+  height:100svh!important;
+  min-height:650px!important;
+  margin-bottom:-12vh!important;
+ }
+ .service-stack-section .service-stack-card{
+  top:8vh!important;
+  height:82vh!important;
+  min-height:540px!important;
+  max-height:740px!important;
+ }
+}
