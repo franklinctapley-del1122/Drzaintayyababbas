@@ -191,7 +191,7 @@ const articles: Record<string, Article> = {
       {label:"NHS - How to check your breasts or chest",url:"https://www.nhs.uk/tests-and-treatments/how-to-check-your-breasts-or-chest/"},
       {label:"Pakistan National Cancer Screening and Early Diagnosis Guidelines",url:"https://www.iccp-portal.org/sites/default/files/2026-04/National_Cancer_Screening_Guidelines_2024_1%20%281%29.pdf"},
     ],
-    related: ["/blog/breast-lump-assessment","/specialties/breast-cancer-consultation","/specialties/surgical-oncology","/contact"]
+    related: ["/blog/breast-self-assessment","/specialties/breast-cancer-consultation","/specialties/surgical-oncology","/contact"]
   },
 };
 
