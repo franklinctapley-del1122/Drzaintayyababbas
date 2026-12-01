@@ -451,28 +451,47 @@ const services: Record<string, Service> = {
   },
   "gallbladder-surgery-information": {
     title: "Gallbladder Surgery Information",
-    short: "Patient information about gallstones, gallbladder symptoms and surgical assessment",
-    intro: "Gallstones may cause no symptoms or lead to episodes of pain and complications such as inflammation. A surgical assessment reviews symptoms, ultrasound findings and blood tests before discussing whether an operation is appropriate.",
-    context: "Dr. Zain Tayyab Abbas's CV lists cholecystectomy among his surgical skills and records a hands-on workshop on safe laparoscopic cholecystectomy. The CV also lists presentations involving laparoscopic procedures. This background should not be read as a separate fellowship qualification; the approach and timing of any operation depend on the patient's diagnosis, risks and clinical findings.",
+    short: "Patient guide to gallstones, gallbladder symptoms, diagnosis and when gallbladder removal may be considered",
+    intro: "Gallstones are common and may be found without causing symptoms. When stones cause repeated pain or complications, a clinician may discuss treatment, including an operation to remove the gallbladder (cholecystectomy). This guide explains common symptoms, the tests used in assessment, the difference between laparoscopic and open surgery, and questions to discuss with a surgeon. It is general information, not a diagnosis or a substitute for an individual consultation.",
+    context: "Dr. Zain Tayyab Abbas's CV lists cholecystectomy among his surgical skills and records a hands-on workshop on safe laparoscopic cholecystectomy. The CV also lists presentations involving laparoscopic procedures. This background should not be read as a separate fellowship qualification. Whether surgery is appropriate, and which approach is safest, depends on the patient's symptoms, medical history, investigations and clinical findings.",
     topics: [
-      ["Gallstones and symptoms", "Gallstones can cause pain in the upper abdomen, often after meals, but abdominal pain has many possible causes. Severe or persistent pain, fever or jaundice needs urgent medical assessment."],
-      ["Ultrasound and blood tests", "Ultrasound is commonly used to identify gallstones and assess the gallbladder. Blood tests may be needed when inflammation or bile duct problems are suspected."],
-      ["When gallbladder removal is discussed", "Surgery may be considered for symptomatic gallstones or certain complications. The risks and benefits depend on symptoms, medical history and investigation findings."],
-      ["Laparoscopic and open approaches", "Many gallbladder operations are started laparoscopically, but the safest approach depends on anatomy, inflammation and operative findings. A surgeon can explain the possibility of changing approach."]
+      ["What are gallstones?", "Gallstones are hardened deposits that form in the gallbladder. Some people have no symptoms and discover stones during a scan for another reason. Others develop pain when a stone blocks the normal flow of bile. The presence of stones alone does not automatically mean that an operation is required."],
+      ["Symptoms of gallbladder disease", "A gallbladder attack commonly causes pain in the upper right or upper middle abdomen. Pain may last from minutes to hours and can be accompanied by nausea or vomiting. Similar symptoms can arise from other conditions, so a clinical assessment is important rather than assuming that every episode of abdominal pain is caused by gallstones."],
+      ["Ultrasound, blood tests and further assessment", "Assessment usually starts with the symptom history and physical examination. An abdominal ultrasound is commonly used to look for gallstones. Blood tests, including liver tests, may help identify inflammation or a possible bile duct problem. If the findings suggest a stone in the common bile duct or another diagnosis, additional imaging or specialist assessment may be needed."],
+      ["When is gallbladder removal considered?", "If gallstones are not causing symptoms, treatment may not be needed, although individual circumstances can differ. Surgery is commonly discussed when stones cause recurring symptoms or complications such as gallbladder inflammation. The decision should consider the diagnosis, severity and frequency of symptoms, other health conditions and the benefits and risks of treatment."],
+      ["Laparoscopic cholecystectomy", "Laparoscopic cholecystectomy removes the gallbladder through several small abdominal incisions using a camera and instruments. It is a commonly used approach. The surgeon explains the intended procedure, anaesthesia, possible risks and expected recovery based on the patient's condition. A laparoscopic operation is not suitable in every situation."],
+      ["Open gallbladder surgery and changing the approach", "An open operation uses a larger incision. It may be selected when inflammation, scarring, anatomy or other operative findings make it the safer option. In some cases, a procedure that begins laparoscopically may need to be changed to an open operation. The priority is safe completion of surgery, not avoiding an incision at all costs."],
+      ["Stones in the common bile duct", "A stone may move from the gallbladder into the common bile duct and obstruct the flow of bile. This can cause jaundice or other complications. A procedure called ERCP may be used by an appropriately trained specialist to assess and clear a bile duct stone. ERCP does not remove the gallbladder itself; the overall treatment plan depends on the clinical situation."],
+      ["Recovery and life after gallbladder removal", "Recovery varies with the surgical approach, the reason for surgery, general health and whether complications occur. Many people can gradually return to normal activities after laparoscopic surgery, while recovery after open surgery generally takes longer. Some people notice temporary changes in bowel habits or food tolerance. Follow the operating team's instructions about wound care, activity, medicines and follow-up."],
+      ["Risks and informed consent", "As with any operation, gallbladder removal has potential risks. These can include bleeding, infection, anaesthetic complications, bile leakage or injury to the bile ducts, and the possibility of further treatment. Individual risks vary. Before consenting, ask the surgeon to explain the expected benefits, alternatives, important risks and what would happen if surgery is not performed."]
     ],
-    preparation: ["Abdominal ultrasound report and images", "Liver function and other relevant blood tests", "Previous emergency or hospital discharge summaries", "Current medicines and allergies", "Details of pain episodes and associated symptoms"],
-    uniqueTitle: "Fever or jaundice changes the urgency",
-    uniqueText: "Abdominal pain with fever, yellowing of the eyes or skin, repeated vomiting or severe persistent symptoms needs urgent medical assessment rather than waiting for a routine appointment.",
+    preparation: [
+      "Abdominal ultrasound report and images, if available",
+      "Liver function tests and other recent blood test results",
+      "Previous emergency department notes or hospital discharge summaries",
+      "A list of current medicines, supplements and known allergies",
+      "Details of pain episodes, including their location, duration and associated symptoms",
+      "Relevant medical conditions and previous abdominal operations"
+    ],
+    uniqueTitle: "When gallbladder symptoms need urgent medical care",
+    uniqueText: "Seek urgent medical assessment for sudden or severe abdominal pain, pain with repeated vomiting, fever or chills, or yellowing of the skin or eyes. These symptoms can indicate a complication such as inflammation or bile duct obstruction. Do not wait for a routine clinic appointment if symptoms are severe or rapidly worsening.",
     related: ["general-surgery", "laparoscopic-surgery", "surgical-oncology", "clinics"],
+    sources: [
+      ["NHS: Gallstones", "https://www.nhs.uk/conditions/gallstones/"],
+      ["NIDDK: Treatment for Gallstones", "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment/"],
+      ["NICE: Gallstone Disease, Diagnosis and Management", "https://www.nice.org.uk/guidance/cg188"]
+    ],
     faqs: [
-      ["Do all gallstones need surgery?", "No. Treatment depends on symptoms, complications and individual health. Some gallstones do not require an operation."],
-      ["How are gallstones diagnosed?", "Ultrasound is commonly used, with blood tests or further imaging when clinically indicated."],
-      ["What symptoms need urgent care?", "Severe persistent pain, fever, jaundice or repeated vomiting should prompt urgent medical assessment."],
-      ["What is a cholecystectomy?", "A cholecystectomy is an operation to remove the gallbladder."],
-      ["Is gallbladder surgery always laparoscopic?", "Laparoscopy is commonly used, but the safest approach depends on the patient's condition and operative findings."],
-      ["What should I bring to a consultation?", "Bring ultrasound reports and images, blood tests, discharge summaries and a current medication list."],
-      ["Can gallstones cause jaundice?", "A stone affecting the bile duct can cause jaundice and requires prompt medical assessment."],
-      ["How can I book a consultation?", "Contact the clinic by WhatsApp to confirm the schedule and appointment availability."]
+      ["Do all gallstones need surgery?", "No. Gallstones that cause no symptoms often do not need treatment. Surgery may be discussed when stones cause recurring symptoms or complications. The decision depends on individual assessment."],
+      ["What are common symptoms of gallstones?", "Gallstones may cause pain in the upper right or upper middle abdomen, sometimes with nausea or vomiting. Symptoms vary, and other conditions can cause similar pain."],
+      ["How are gallstones diagnosed?", "Assessment commonly includes a medical history, physical examination, abdominal ultrasound and blood tests. Further tests may be recommended if a bile duct problem or another diagnosis is suspected."],
+      ["What is a cholecystectomy?", "Cholecystectomy is an operation to remove the gallbladder. It may be performed laparoscopically or through an open incision, depending on the patient's condition and operative findings."],
+      ["Is gallbladder surgery always laparoscopic?", "No. Laparoscopy is commonly used, but open surgery or a change from laparoscopic to open surgery may be safer in some circumstances. The surgeon can explain the approach for an individual case."],
+      ["Can I live normally without a gallbladder?", "Yes. The gallbladder stores bile, but it is not essential for life. After removal, bile flows from the liver into the intestine. Some people notice temporary changes in bowel habits or food tolerance."],
+      ["What happens if a gallstone blocks the bile duct?", "A blocked bile duct can cause jaundice and other complications. Further tests and a procedure such as ERCP may be needed to clear the duct. Seek prompt medical assessment if jaundice or severe symptoms occur."],
+      ["How long does recovery take after gallbladder surgery?", "Recovery varies according to the surgical approach, general health and whether complications occur. Recovery is generally longer after open surgery than after an uncomplicated laparoscopic procedure. Follow the treating team's advice."],
+      ["What are the risks of gallbladder removal?", "Potential risks include bleeding, infection, anaesthetic complications, bile leakage and bile duct injury. The likelihood and significance of risks vary, so discuss them with the surgeon before deciding."],
+      ["How can I arrange a gallbladder consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
   "hernia-information": {
