@@ -5,7 +5,7 @@ export const metadata = {
   title: "Contact & Clinic Locations in Lahore | Dr. Zain Tayyab Abbas",
   description: "Contact Dr. Zain Tayyab Abbas for surgical consultation enquiries in Lahore. View Iqraa Medical Complex Johar Town and Tayyab Medical & Dental Complex Valencia Town details.",
   keywords: ["Dr Zain Tayyab Abbas Contact", "Surgeon Clinic Lahore", "Surgical Oncologist Johar Town", "Surgeon Valencia Town Lahore", "Book Surgical Consultation Lahore"],
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: "https://drzaintayyab.com/contact" },
   openGraph: {
     title: "Contact & Clinic Locations in Lahore | Dr. Zain Tayyab Abbas",
     description: "Contact the clinic to confirm appointment availability, timings and consultation location in Lahore.",
