@@ -21,9 +21,9 @@ export default function Contact() {
       title="Contact Dr. Zain Tayyab Abbas"
       lead="For consultation enquiries, appointment availability and clinic directions, contact the clinic directly. Confirm the current schedule and location before travelling."
     />
-    <section className="section section-white">
+    <section className="section contact-visual-section">
       <div className="container contact-grid">
-        <div>
+        <div className="contact-info-panel">
           <div className="eyebrow">Appointment enquiries</div>
           <h2>Speak with the clinic</h2>
           <p className="large-copy">WhatsApp or telephone the clinic to ask about available appointments, the consultation location and any instructions for your visit.</p>
