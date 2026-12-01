@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "Consult Dr. Zain Tayyab Abbas, Surgical Oncologist and General Surgeon in Lahore, Pakistan. Explore specialist surgical services, clinic appointments and online consultation enquiries for patients in Pakistan and overseas.",
   alternates: { canonical: "/" },
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml", sizes: "any" }, { url: "/icon.svg", type: "image/svg+xml", sizes: "any" }], shortcut: "/favicon.svg" },
   openGraph: {
     type: "website",
     locale: "en_PK",
