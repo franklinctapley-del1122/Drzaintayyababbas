@@ -561,7 +561,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "breast-cancer-consultation" ? "Breast Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "colorectal-cancer-consultation" ? "Colorectal Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "general-surgery" ? "General Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "gallbladder-surgery-information" ? "Gallbladder Surgery in Lahore | Patient Guide" : slug === "thyroid-cancer-information" ? "Thyroid Cancer Information | Patient Guide" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
+    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "breast-cancer-consultation" ? "Breast Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "colorectal-cancer-consultation" ? "Colorectal Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "general-surgery" ? "General Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "gallbladder-surgery-information" ? "Gallbladder Surgery in Lahore | Patient Guide" : slug === "thyroid-cancer-information" ? "Thyroid Cancer Information | Patient Guide" : slug === "hernia-information" ? "Hernia Treatment in Lahore | Patient Guide" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
     description: service.short + ".",
     alternates: { canonical: "/specialties/" + slug }
   };
@@ -580,6 +580,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "endocrine-surgery": "endocrine surgery consultation",
     "general-surgery": "general surgery consultation",
     "gallbladder-surgery-information": "gallbladder surgery information",
+    "hernia-information": "hernia assessment and repair information",
     "thyroid-cancer-information": "thyroid cancer patient information",
     "laparoscopic-surgery": "advanced laparoscopic surgery consultation",
     "research": "research and publications",
