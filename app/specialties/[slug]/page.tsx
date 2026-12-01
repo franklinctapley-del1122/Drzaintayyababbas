@@ -537,7 +537,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               {service.sources && (
                 <>
                   <h2>Trusted medical information</h2>
-                  <p>For further reading, these recognised medical organisations provide patient guidance and clinical recommendations relevant to thyroid and parathyroid conditions:</p>
+                  <p>For further reading, these recognised medical organisations provide patient guidance and clinical information relevant to this consultation:</p>
                   <ul>{service.sources.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a></li>)}</ul>
                 </>
               )}
