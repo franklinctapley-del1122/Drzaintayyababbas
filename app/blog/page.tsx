@@ -5,11 +5,11 @@ export const metadata = {
   title: "Patient Education Blog | Surgical & Cancer Care Lahore",
   description: "Read patient-friendly guides from Dr. Zain Tayyab Abbas about surgical oncology, breast health, thyroid conditions, colorectal health, hernias and preparing for a surgical consultation.",
   keywords: ["Patient Education Blog Lahore", "Surgical Oncology Articles", "Breast Health Information", "Thyroid Nodule Guide", "Colorectal Health", "Surgical Consultation Preparation"],
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "https://drzaintayyab.com/blog" },
   openGraph: {
     title: "Patient Education Blog | Dr. Zain Tayyab Abbas",
     description: "Patient-friendly educational guides about surgical oncology, breast health, thyroid conditions and general surgery.",
-    url: "/blog",
+    url: "https://drzaintayyab.com/blog",
     type: "website"
   }
 };
