@@ -15,7 +15,7 @@ const services: Record<string, Service> = {
     title: "Surgical Oncology",
     short: "Surgical oncologist consultation in Lahore for cancer-related assessment, pathology and imaging review, and discussion of surgical treatment options",
     intro: "A surgical oncology consultation helps patients understand whether an operation may form part of their cancer care. Dr. Zain Tayyab Abbas provides Surgical Oncology consultation in Lahore. Patients may seek an opinion after a cancer diagnosis, an abnormal biopsy, a scan finding or a referral for specialist review. The consultation brings together the diagnosis, histopathology, imaging, previous treatment and general health before discussing appropriate next steps. Not every cancer requires surgery, and an operation is not suitable for every patient.",
-    context: "Dr. Zain Tayyab Abbas has fellowship training in Surgical Oncology at Shaukat Khanum Memorial Cancer Hospital & Research Centre. His documented clinical and operative experience includes breast, gastrointestinal and hepatobiliary malignancies, oncological resections and lymph node dissection. His professional profile also records research involvement in breast cancer, colorectal carcinoma and small bowel tumours. These details describe documented training and experience; the appropriate service or procedure for an individual patient must be confirmed after review of the diagnosis and clinical records.",
+    context: "Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore. Patients can discuss a confirmed cancer diagnosis, an abnormal biopsy or a referral for a surgical opinion. The consultation focuses on understanding the cancer type and location, reviewing available reports and scans, and explaining whether surgery may have a role alongside other treatments. The right plan depends on each patient's diagnosis and overall health.",
     topics: [
       ["What happens during a surgical oncology consultation?", "The surgeon reviews the reason for referral, symptoms, biopsy or histopathology results, imaging, previous operations and any cancer treatment already received. The consultation helps clarify the diagnosis and identify whether surgery, further tests, another specialist opinion or a multidisciplinary discussion may be appropriate."],
       ["How cancer surgery fits into the wider treatment plan", "Surgery is one type of cancer treatment and is most often used for selected solid tumours that can be treated locally. Some patients may also need chemotherapy, radiotherapy, targeted treatment, immunotherapy or other care. The sequence depends on the cancer type, site, stage, pathology and the patient's overall health. Coordination with medical oncology, radiation oncology, radiology and pathology may be important."],
@@ -57,7 +57,7 @@ const services: Record<string, Service> = {
     title: "Breast Cancer Consultation",
     short: "Breast cancer consultation in Lahore for breast lump assessment, biopsy and pathology review, and discussion of surgical options",
     intro: "A breast cancer consultation helps patients understand a breast lump, an abnormal scan or a confirmed diagnosis and decide what assessment may be needed next. Dr. Zain Tayyab Abbas provides breast cancer-related surgical consultation in Lahore. The appointment may include review of breast examination findings, ultrasound or mammogram reports, biopsy results and previous treatment records. A breast lump does not automatically mean cancer, and treatment decisions should only be made after the appropriate clinical assessment.",
-    context: "Dr. Zain Tayyab Abbas's professional CV documents experience involving breast malignancies and mastectomy, as well as participation in breast cancer research. He is a co-author of a published study examining Ki-67 proliferation index and axillary lymph node metastasis in early breast cancer. This information describes documented clinical and academic experience; it does not mean that every breast condition requires surgery or that a particular procedure is appropriate for every patient.",
+    context: "Dr. Zain Tayyab Abbas provides surgical consultation for selected breast conditions in Lahore. Patients can discuss a new breast lump, an abnormal mammogram or ultrasound, a biopsy result or a confirmed breast cancer diagnosis. Assessment brings together examination findings, imaging and pathology to explain the next steps. Many breast lumps are benign, and treatment is not the same for every patient.",
     topics: [
       ["Breast lump and abnormal breast findings", "A new lump, thickening, nipple change, nipple discharge or change in the skin of the breast should be assessed by a qualified healthcare professional. Many breast changes are not cancer, but symptoms alone cannot reliably identify the cause. Assessment may include medical history, clinical examination and imaging such as ultrasound or diagnostic mammography, depending on the person's age and presentation."],
       ["Breast imaging and biopsy", "Ultrasound, mammography and, in selected situations, MRI can help assess an abnormal area. If imaging or examination identifies a finding that needs tissue diagnosis, a biopsy may be recommended. A core needle biopsy is commonly used, although the appropriate method depends on the location and features of the finding. A pathologist examines the sample and issues a report. Imaging and biopsy results should be interpreted together with the clinical examination."],
@@ -76,7 +76,7 @@ const services: Record<string, Service> = {
     ],
     uniqueTitle: "Why breast imaging and pathology should be reviewed together",
     uniqueText: "The imaging report describes what an area looks like, while the pathology report describes the tissue sample examined under a microscope. These findings need to be checked against each other and the clinical examination. Bring the original imaging where possible, not only a written summary, and include any receptor or biomarker addendum. If a report is still pending, contact the clinic to ask whether to attend with the records already available.",
-    related: ["surgical-oncology", "colorectal-cancer-consultation", "general-surgery", "research", "clinics"],
+    related: ["surgical-oncology", "colorectal-cancer-consultation", "general-surgery", "clinics"],
     sources: [
       ["National Cancer Institute: How Breast Cancer Is Diagnosed", "https://www.cancer.gov/types/breast/diagnosis"],
       ["National Cancer Institute: Breast Cancer Treatment (PDQ)", "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq"],
@@ -100,7 +100,7 @@ const services: Record<string, Service> = {
     title: "Colorectal Cancer Consultation",
     short: "Colorectal cancer consultation in Lahore for colon and rectal cancer assessment, pathology and scan review, and discussion of surgical treatment options",
     intro: "A colorectal cancer consultation helps patients understand a diagnosis affecting the colon or rectum and review whether surgery may be part of the treatment plan. Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore for patients seeking review of colon or rectal cancer reports, biopsy findings and imaging. The discussion may cover the location of the tumour, stage, previous treatment, general health and whether further specialist input is needed. Not every colorectal cancer follows the same treatment pathway, and an operation is not suitable or necessary in every case.",
-    context: "Dr. Zain Tayyab Abbas's CV records experience involving gastrointestinal malignancies, bowel anastomosis and oncological resections. His academic work includes a co-authored retrospective study on signet ring colorectal carcinoma and research involving small bowel tumours and neuroendocrine tumours. These details describe documented clinical and academic experience; an individual treatment plan depends on the diagnosis, pathology, imaging, stage and multidisciplinary assessment.",
+    context: "Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore for patients seeking an opinion about colon or rectal cancer. The consultation reviews colonoscopy findings, biopsy and histopathology, staging scans, symptoms and previous treatment. Patients can discuss whether an operation may form part of their care, what further assessment may be needed and whether input from other cancer specialists is appropriate.",
     topics: [
       ["Understanding colon and rectal cancer investigations", "Colonoscopy allows the clinician to examine the inside of the colon and rectum. If an abnormal area is found, a biopsy may be taken for histopathology. Depending on the diagnosis, CT, MRI or other imaging may be used to assess the location and extent of disease. The tests needed for colon cancer may differ from those used for rectal cancer, so the treating team should explain which reports are relevant."],
       ["How the cancer stage influences treatment planning", "Treatment planning considers the tumour's site, depth, lymph node involvement, whether disease has spread elsewhere, pathology findings and the patient's overall health. Rectal cancer may require pelvic MRI and, in some cases, chemotherapy or radiotherapy before surgery. Some colon cancers are treated with surgery first, while other situations require a different sequence. A multidisciplinary team may include surgical, medical and radiation oncology, radiology and pathology specialists."],
@@ -144,7 +144,7 @@ const services: Record<string, Service> = {
     title: "Endocrine Surgery",
     short: "Endocrine surgery consultation information in Lahore for selected thyroid and parathyroid conditions, investigation review and surgical opinion",
     intro: "Endocrine surgery deals with selected conditions affecting hormone-producing glands. In Lahore, patients may need a surgical opinion about a thyroid nodule, an enlarged thyroid (goitre), a thyroid condition or a suspected parathyroid disorder. This page explains the assessment pathway and the records that may be relevant. Contact the clinic before booking to confirm whether the specific concern falls within Dr. Zain Tayyab Abbas's current consultation scope. Any recommendation for monitoring, further investigation, referral or surgery requires individual clinical assessment.",
-    context: "The supplied professional CV documents FCPS General Surgery, Fellowship in Surgical Oncology and Fellowship in Advanced Laparoscopic Surgery; it does not list a separate endocrine surgery fellowship. This page therefore explains thyroid and parathyroid assessment and referral considerations without claiming an additional endocrine surgery qualification. Patients should confirm the clinic's current scope for their specific concern before arranging an appointment. The next step depends on the diagnosis, test results, symptoms, medical history and the patient's overall health.",
+    context: "This page explains when a surgical opinion may be relevant for selected thyroid and parathyroid conditions. Thyroid nodules, goitre and calcium or parathyroid hormone abnormalities have different causes and management pathways. Contact the clinic before booking to confirm whether the specific concern falls within the doctor's current consultation scope. Assessment and any referral or treatment decision depend on examination and investigation results.",
     topics: [
       ["Thyroid assessment: nodules, goitre and abnormal test results", "A thyroid assessment may include a neck examination, thyroid function blood tests such as TSH and thyroid hormone levels, and a thyroid ultrasound. If the ultrasound or clinical findings indicate that more information is needed, a fine needle aspiration biopsy may be recommended. The decision to biopsy or monitor a nodule depends on its ultrasound features, size, history and clinical context. A blood test or physical examination alone cannot reliably determine whether every thyroid nodule is cancerous."],
       ["Understanding thyroid surgery options", "Thyroid surgery may be considered for selected nodules that are suspicious for cancer, confirmed thyroid cancer, an enlarged thyroid causing pressure or swallowing symptoms, or certain causes of overactive thyroid function. Some nodules can instead be monitored or managed without surgery. The type and extent of any operation depend on the diagnosis, imaging, biopsy findings, thyroid function, patient preferences and the treating team's assessment."],
@@ -185,7 +185,7 @@ const services: Record<string, Service> = {
     title: "General Surgery",
     short: "General surgery consultation in Lahore for abdominal, hernia, gallbladder, appendix and soft tissue concerns, with review of investigations and treatment options",
     intro: "General surgery consultation helps assess a range of conditions involving the abdomen, digestive system, abdominal wall and soft tissues. Dr. Zain Tayyab Abbas provides General Surgery consultation in Lahore. Patients may seek an opinion about a hernia, gallbladder or appendix problem, abdominal symptoms, a wound concern or another condition that may need surgical assessment. The consultation reviews symptoms, examination findings, medical history and relevant investigations before discussing whether surgery, further tests, observation or another referral may be appropriate.",
-    context: "Dr. Zain Tayyab Abbas holds FCPS in General Surgery. His CV documents experience in elective and emergency general surgical care, including hernia repair, appendectomy, cholecystectomy, laparotomy, wound debridement and post-operative management. The specific treatment or operation recommended for an individual patient depends on the diagnosis, clinical findings, health status and available facilities.",
+    context: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for selected conditions involving the abdomen, abdominal wall and soft tissues. Patients can discuss concerns such as hernia, gallbladder disease, appendicitis or other conditions that may need surgical assessment. The consultation reviews symptoms, examination findings and relevant tests before discussing suitable next steps.",
     topics: [
       ["Abdominal and digestive surgical concerns", "Abdominal pain, swelling, vomiting and changes in bowel habits can have many causes, some of which are not surgical. Assessment begins with the history and examination and may include blood tests, ultrasound, CT or other investigations. The urgency and next steps depend on the symptoms and findings. Sudden severe or rapidly worsening symptoms should be assessed urgently rather than waiting for a routine appointment."],
       ["Hernia assessment and treatment discussion", "A hernia occurs when tissue pushes through a weak area in the surrounding muscle or connective tissue. It may appear as a bulge that becomes more noticeable when standing, coughing or straining. Assessment considers the hernia's location, size, symptoms, examination findings and the patient's health. Some hernias may be monitored, while others may need repair. A suddenly painful, firm or stuck bulge, particularly with vomiting or abdominal swelling, needs urgent medical assessment."],
@@ -229,7 +229,7 @@ const services: Record<string, Service> = {
     title: "Advanced Laparoscopic Surgery",
     short: "Consultation in Lahore about minimally invasive surgical options for selected abdominal conditions, including gallbladder, appendix and hernia concerns",
     intro: "Advanced laparoscopic surgery, also called keyhole or minimally invasive surgery, uses a camera and specialised instruments passed through small incisions to perform selected operations inside the abdomen. Dr. Zain Tayyab Abbas offers surgical consultation in Lahore and has documented fellowship training in Advanced Laparoscopic Surgery. During a consultation, the diagnosis, previous operations, imaging, medical history and fitness for anaesthesia are reviewed before discussing whether a laparoscopic, open or another treatment approach may be appropriate.",
-    context: "This service page explains consultation and assessment for patients considering a minimally invasive approach. Dr. Zain Tayyab Abbas's professional profile lists a Fellowship in Advanced Laparoscopic Surgery alongside FCPS General Surgery and Fellowship in Surgical Oncology. A fellowship does not mean every operation can or should be performed laparoscopically. The recommended approach depends on the condition, complexity, patient health, available facilities and the surgeon's assessment. Contact the clinic to confirm the current scope and availability of a specific procedure.",
+    context: "Dr. Zain Tayyab Abbas provides consultation in Lahore about selected conditions that may be treated using minimally invasive or laparoscopic techniques. Laparoscopic surgery uses small incisions and a camera to allow the surgeon to operate inside the abdomen. Not every condition or patient is suitable for this approach; the safest method depends on the diagnosis, previous operations, overall health and clinical assessment.",
     topics: [
       ["What advanced laparoscopic surgery involves", "A laparoscope is a narrow instrument with a camera and light. It is inserted through a small incision so the surgical team can view the operating area on a monitor. Additional small incisions may be used for instruments. The number and position of incisions depend on the operation. Many procedures require general anaesthesia, with the anaesthesia team assessing each patient's needs."],
       ["Conditions where a laparoscopic approach may be considered", "A minimally invasive approach is used for selected abdominal operations. Depending on the diagnosis, examples can include gallbladder removal, appendicectomy and some hernia repairs. These examples describe procedures for which laparoscopy may be considered in surgical practice; they are not a promise that every case is suitable or that a particular procedure is currently available at a specific clinic or hospital. The surgeon reviews the case and confirms the appropriate pathway."],
@@ -271,7 +271,7 @@ const services: Record<string, Service> = {
     title: "Gastric Cancer Information",
     short: "Patient information about stomach cancer assessment and surgical treatment planning in Lahore",
     intro: "Gastric cancer, also called stomach cancer, begins in the lining of the stomach. Assessment usually brings together endoscopy, biopsy, imaging and the patient's general health before a treatment plan is discussed.",
-    context: "Dr. Zain Tayyab Abbas's CV documents surgical oncology fellowship training and experience in gastrointestinal malignancies. This page is an educational guide to the assessment pathway; it does not confirm that a specific operation is available or appropriate for an individual.",
+    context: "This is a patient guide to stomach (gastric) cancer symptoms, investigations and treatment discussions. It explains the role of endoscopy, biopsy, staging tests and specialist review. A page about a condition does not mean that every patient needs surgery or that a particular procedure is available at this clinic. Patients with a suspected or confirmed diagnosis should follow an appropriate specialist referral pathway.",
     topics: [
       ["How gastric cancer is investigated", "Upper gastrointestinal endoscopy allows the stomach lining to be examined and suspicious areas to be sampled. Biopsy establishes the tissue diagnosis; imaging may then help assess the extent of disease."],
       ["Why staging matters", "The stage, tumour location, pathology, fitness for treatment and involvement of nearby structures influence the options considered. The treating team may discuss surgery, systemic treatment, or a sequence of treatments."],
@@ -281,7 +281,7 @@ const services: Record<string, Service> = {
     preparation: ["Upper GI endoscopy report and biopsy result", "CT or other staging scan reports and images", "Previous oncology or surgical notes", "Recent blood tests and current medicines", "Discharge summaries and relevant medical history"],
     uniqueTitle: "Keep endoscopy, pathology and staging records together",
     uniqueText: "The endoscopy report identifies where a sample was taken, while pathology describes the tissue and imaging helps assess the extent of disease. Reviewing these records together gives the clinical team a more complete starting point.",
-    related: ["surgical-oncology", "colorectal-cancer-consultation", "laparoscopic-surgery", "research"],
+    related: ["surgical-oncology", "colorectal-cancer-consultation", "laparoscopic-surgery"],
     sources: [
       ["National Cancer Institute: Stomach Cancer Diagnosis", "https://www.cancer.gov/types/stomach/diagnosis"],
       ["NHS: Stomach Cancer", "https://www.nhs.uk/conditions/stomach-cancer/"]
@@ -301,7 +301,7 @@ const services: Record<string, Service> = {
     title: "Thyroid Cancer Information",
     short: "Patient guide to thyroid nodules, ultrasound, fine needle aspiration, thyroid cancer diagnosis and treatment pathways",
     intro: "A thyroid nodule is a lump within the thyroid gland. Most thyroid nodules are benign, but some need further assessment to check for cancer. Evaluation may include a medical history, neck examination, thyroid ultrasound and, when indicated, fine needle aspiration (FNA). The next step depends on the combined findings rather than any single test. This page explains the usual assessment pathway and questions patients may wish to discuss with their treating team.",
-    context: "The supplied CV does not document a dedicated endocrine surgery qualification or thyroid surgery experience. This page is general patient education about thyroid assessment and referral pathways, not a claim that Dr. Abbas provides thyroid cancer surgery. Patients should discuss their individual results and treatment options with an appropriately qualified treating specialist.",
+    context: "This is a patient guide to thyroid nodules and thyroid cancer assessment. It explains how examination, thyroid ultrasound, blood tests and fine needle aspiration may contribute to diagnosis. Many thyroid nodules are not cancerous, and management may involve monitoring, further tests or specialist referral rather than surgery. Individual decisions depend on the ultrasound pattern, pathology where available and clinical assessment.",
     topics: [
       ["Understanding thyroid nodules", "Thyroid nodules are common and may be discovered during a neck examination or incidentally on imaging. Many do not cause symptoms and are not cancer. A clinician considers the nodule's size, growth, consistency, symptoms, medical history and ultrasound appearance to decide whether monitoring or further investigation is appropriate."],
       ["Thyroid ultrasound and risk features", "Ultrasound describes a nodule's size, composition, margins, shape and internal features, as well as surrounding thyroid tissue and neck lymph nodes. These details help estimate whether a nodule needs needle sampling or follow-up. Ultrasound cannot confirm cancer on its own; findings should be interpreted with the clinical history and relevant guidance."],
@@ -338,7 +338,7 @@ const services: Record<string, Service> = {
     title: "Ovarian Cancer Information",
     short: "Patient guide to ovarian cancer investigations and specialist treatment planning",
     intro: "Ovarian cancer assessment may involve symptoms and examination, pelvic imaging, blood tests and tissue diagnosis where appropriate. The exact pathway depends on the suspected diagnosis and clinical findings.",
-    context: "Dr. Zain Tayyab Abbas's CV lists academic work involving ovarian tumours, including immature ovarian teratoma and mucinous borderline ovarian tumours. These research topics are not a claim of a particular subspecialist service or treatment outcome.",
+    context: "This is a patient guide to ovarian masses and ovarian cancer assessment. It explains why symptoms, examination, imaging, blood tests and specialist review may all be relevant. An ovarian mass does not automatically mean cancer. Suspected ovarian cancer requires assessment through an appropriate gynaecology or gynaecological oncology pathway, and treatment decisions depend on the diagnosis and stage.",
     topics: [
       ["Symptoms and initial assessment", "Persistent bloating, abdominal or pelvic discomfort, early fullness or changes in urinary habits can have many causes. Ongoing or concerning symptoms should be assessed by a qualified clinician."],
       ["Imaging and blood tests", "Pelvic ultrasound and other imaging may help assess an ovarian mass. Blood tests can contribute to evaluation but are not a diagnosis on their own."],
@@ -348,7 +348,7 @@ const services: Record<string, Service> = {
     preparation: ["Pelvic ultrasound, CT or MRI reports and images", "Relevant blood test results", "Previous operation and pathology reports", "Referral letters and treatment summaries", "Current medicines and medical history"],
     uniqueTitle: "Ovarian masses are not all the same",
     uniqueText: "Ovarian masses include different benign, borderline and malignant conditions. Imaging, clinical history and pathology help distinguish these categories and guide appropriate specialist referral.",
-    related: ["surgical-oncology", "general-surgery", "research", "clinics"],
+    related: ["surgical-oncology", "general-surgery", "clinics"],
     sources: [
       ["NHS: Ovarian Cancer Symptoms", "https://www.nhs.uk/conditions/ovarian-cancer/symptoms/"],
       ["Cancer Research UK: Diagnosing Ovarian Cancer", "https://www.cancerresearchuk.org/about-cancer/ovarian-cancer/getting-diagnosed"]
@@ -368,7 +368,7 @@ const services: Record<string, Service> = {
     title: "Uterine Cancer Information",
     short: "Patient information about uterine and endometrial cancer assessment",
     intro: "Uterine cancer often refers to cancer arising from the lining of the uterus, called the endometrium. Abnormal bleeding, especially after menopause, needs medical assessment rather than self-diagnosis.",
-    context: "This page provides general information about the diagnostic pathway. Dr. Zain Tayyab Abbas's CV does not establish a dedicated gynaecological oncology service; patients should be directed to the appropriate gynaecology or gynaecological oncology team.",
+    context: "This is a patient guide to endometrial and uterine cancer symptoms and investigations. Abnormal vaginal bleeding, particularly after menopause, should be assessed by a qualified clinician. Tests may include pelvic examination, ultrasound and endometrial sampling depending on the presentation. Suspected uterine cancer should be referred to an appropriate gynaecology or gynaecological oncology team.",
     topics: [
       ["Symptoms that need assessment", "Unusual vaginal bleeding, including bleeding after menopause, should be assessed promptly by a qualified healthcare professional. Many causes are not cancer, but investigation is important."],
       ["How diagnosis is investigated", "Assessment may include pelvic examination, ultrasound and sampling of the uterine lining. The clinician determines which tests are appropriate."],
@@ -378,7 +378,7 @@ const services: Record<string, Service> = {
     preparation: ["Pelvic ultrasound and other imaging reports", "Endometrial biopsy or histopathology report", "Previous gynaecology letters and treatment records", "Current medicines and relevant medical history", "A note of symptoms and when they began"],
     uniqueTitle: "Do not ignore postmenopausal bleeding",
     uniqueText: "Bleeding after menopause should always be discussed with a healthcare professional. It does not automatically mean cancer, but it requires appropriate assessment to identify the cause.",
-    related: ["surgical-oncology", "research", "clinics"],
+    related: ["surgical-oncology", "clinics"],
     sources: [
       ["NHS: Womb (Uterus) Cancer", "https://www.nhs.uk/conditions/womb-cancer/"],
       ["Cancer Research UK: Womb Cancer Diagnosis", "https://www.cancerresearchuk.org/about-cancer/womb-cancer/getting-diagnosed"]
@@ -398,7 +398,7 @@ const services: Record<string, Service> = {
     title: "Testicular Cancer Information",
     short: "Patient information about testicular lumps and cancer assessment",
     intro: "A new lump, swelling or change in a testicle needs prompt medical assessment. Many causes are not cancer, but examination and appropriate tests are important to establish the cause.",
-    context: "This is an educational information page, not a claim that Dr. Zain Tayyab Abbas provides urological cancer surgery. Suspected testicular cancer is generally assessed through an appropriate urology pathway.",
+    context: "This is a patient guide to testicular lumps and suspected testicular cancer. Assessment commonly involves prompt clinical examination and ultrasound, with further tests and referral determined by the findings. A testicular lump should not be self-diagnosed or ignored. Suspected testicular cancer needs assessment through an appropriate urology pathway.",
     topics: [
       ["Recognising a change", "A painless lump, swelling, heaviness or change in the size or feel of a testicle should be checked. Sudden severe testicular pain is an emergency and needs immediate medical care."],
       ["Ultrasound and blood markers", "A clinician may arrange a testicular ultrasound and blood tests for tumour markers. These tests contribute to assessment but must be interpreted by the treating team."],
@@ -428,7 +428,7 @@ const services: Record<string, Service> = {
     title: "Esophageal Cancer Information",
     short: "Patient information about oesophageal cancer symptoms, diagnosis and treatment planning",
     intro: "Oesophageal cancer affects the tube that carries food from the mouth to the stomach. Difficulty swallowing, progressive food sticking or unexplained weight loss requires medical assessment.",
-    context: "Dr. Zain Tayyab Abbas's CV documents surgical oncology fellowship training and experience in gastrointestinal malignancies. This page explains general assessment concepts and does not promise a specific oesophageal cancer procedure or treatment pathway.",
+    context: "This is a patient guide to oesophageal (food pipe) cancer symptoms and diagnostic assessment. Difficulty swallowing, painful swallowing or unexplained weight loss can have several causes and should be assessed. Investigation may include endoscopy with biopsy and imaging to assess the diagnosis and extent of disease. Suspected oesophageal cancer needs coordinated specialist assessment.",
     topics: [
       ["Symptoms and early assessment", "Progressive difficulty swallowing, painful swallowing, persistent reflux symptoms or unexplained weight loss should be discussed with a clinician. These symptoms can have causes other than cancer."],
       ["Endoscopy and biopsy", "Upper GI endoscopy allows the oesophagus to be examined and suspicious tissue to be sampled. Biopsy is used to establish the tissue diagnosis."],
@@ -438,7 +438,7 @@ const services: Record<string, Service> = {
     preparation: ["Endoscopy report and biopsy or histopathology result", "CT, PET or other imaging reports and images", "Previous treatment summaries", "Recent blood tests and medication list", "Referral letters and relevant medical history"],
     uniqueTitle: "Progressive swallowing difficulty needs assessment",
     uniqueText: "A worsening ability to swallow, especially when accompanied by weight loss, should not be ignored. Timely assessment helps identify the cause and determine whether specialist investigations are needed.",
-    related: ["surgical-oncology", "gastric-cancer-information", "colorectal-cancer-consultation", "research"],
+    related: ["surgical-oncology", "gastric-cancer-information", "colorectal-cancer-consultation"],
     sources: [
       ["NHS: Tests and Next Steps for Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/tests-and-next-steps/"],
       ["NHS: Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/"]
@@ -458,7 +458,7 @@ const services: Record<string, Service> = {
     title: "Sarcoma Information",
     short: "Patient information about soft tissue and bone sarcoma assessment",
     intro: "Sarcomas are uncommon cancers that arise in bone or soft tissues such as muscle, fat, nerves and connective tissue. A growing or unexplained lump needs appropriate assessment, particularly before any procedure to remove it.",
-    context: "This page is a general educational guide. Sarcoma diagnosis and treatment are specialised and often require referral to a multidisciplinary sarcoma team; it does not claim a dedicated sarcoma service by Dr. Zain Tayyab Abbas.",
+    context: "This is a patient guide to soft tissue and bone sarcoma assessment. A persistent or enlarging lump, unexplained deep pain or an abnormal scan may need specialist investigation. Biopsy planning is important and should be coordinated with the team responsible for definitive treatment. Suspected sarcoma is generally assessed through an appropriate specialist multidisciplinary team.",
     topics: [
       ["Why a growing lump should be assessed", "A lump that is enlarging, deep, painful or larger than expected should be reviewed by a clinician. Many lumps are benign, but clinical assessment determines whether imaging or referral is needed."],
       ["Imaging and biopsy planning", "MRI or other imaging may be used to define the location and extent of a suspected soft tissue tumour. Biopsy planning is important and should be coordinated with the team that may provide definitive treatment."],
@@ -468,7 +468,7 @@ const services: Record<string, Service> = {
     preparation: ["MRI, CT or other imaging reports and images", "Biopsy and pathology reports, if already performed", "Previous operation notes", "Referral letters and treatment summaries", "Current medicines and relevant medical history"],
     uniqueTitle: "Do not arrange removal of a suspicious lump without a plan",
     uniqueText: "For a suspected sarcoma, the location and route of a biopsy or operation can affect later treatment. Seek specialist advice before an unplanned excision of a deep or enlarging mass.",
-    related: ["surgical-oncology", "general-surgery", "research", "clinics"],
+    related: ["surgical-oncology", "general-surgery", "clinics"],
     sources: [
       ["NHS: Soft Tissue Sarcoma Symptoms", "https://www.nhs.uk/conditions/soft-tissue-sarcoma/symptoms/"],
       ["Cancer Research UK: Tests for Soft Tissue Sarcoma", "https://www.cancerresearchuk.org/about-cancer/soft-tissue-sarcoma/getting-diagnosed/tests-soft-tissue-sarcoma"]
@@ -488,7 +488,7 @@ const services: Record<string, Service> = {
     title: "Gallbladder Surgery Information",
     short: "Patient guide to gallstones, gallbladder symptoms, diagnosis and when gallbladder removal may be considered",
     intro: "Gallstones are common and may be found without causing symptoms. When stones cause repeated pain or complications, a clinician may discuss treatment, including an operation to remove the gallbladder (cholecystectomy). This guide explains common symptoms, the tests used in assessment, the difference between laparoscopic and open surgery, and questions to discuss with a surgeon. It is general information, not a diagnosis or a substitute for an individual consultation.",
-    context: "Dr. Zain Tayyab Abbas's CV lists cholecystectomy among his surgical skills and records a hands-on workshop on safe laparoscopic cholecystectomy. The CV also lists presentations involving laparoscopic procedures. This background should not be read as a separate fellowship qualification. Whether surgery is appropriate, and which approach is safest, depends on the patient's symptoms, medical history, investigations and clinical findings.",
+    context: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for patients with gallstones or gallbladder-related symptoms. Assessment may include the history of pain, examination, ultrasound and relevant blood tests. Some gallstones do not cause symptoms and may not need an operation; when treatment is needed, the options depend on symptoms, complications and individual health.",
     topics: [
       ["What are gallstones?", "Gallstones are hardened deposits that form in the gallbladder. Some people have no symptoms and discover stones during a scan for another reason. Others develop pain when a stone blocks the normal flow of bile. The presence of stones alone does not automatically mean that an operation is required."],
       ["Symptoms of gallbladder disease", "A gallbladder attack commonly causes pain in the upper right or upper middle abdomen. Pain may last from minutes to hours and can be accompanied by nausea or vomiting. Similar symptoms can arise from other conditions, so a clinical assessment is important rather than assuming that every episode of abdominal pain is caused by gallstones."],
@@ -533,7 +533,7 @@ const services: Record<string, Service> = {
     title: "Hernia Information",
     short: "Patient guide to hernia symptoms, types, diagnosis, watchful waiting and open or laparoscopic repair options",
     intro: "A hernia occurs when tissue, often part of the intestine or fatty tissue, pushes through a weak area in the muscle or surrounding tissue. It may appear as a lump in the groin, abdomen or around a previous surgical scar. Some hernias cause discomfort or become more noticeable with coughing and straining, while others cause few symptoms. Assessment helps identify the hernia type and whether monitoring, further investigation or repair should be discussed.",
-    context: "Dr. Zain Tayyab Abbas's CV documents experience in hernia repair and general surgery. The appropriate management plan depends on the hernia type, examination findings, patient health, previous operations and individual risks. This guide provides general information and does not determine whether a particular hernia needs surgery.",
+    context: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for patients seeking assessment of a suspected hernia. The consultation considers the location and size of the bulge, symptoms, examination findings, previous operations and general health. Some hernias can be monitored, while others may need repair. A painful or stuck bulge with vomiting or abdominal swelling needs urgent medical assessment.",
     topics: [
       ["Common hernia symptoms", "A hernia may appear as a bulge that becomes more noticeable when standing, coughing or straining and may reduce when lying down. Some people experience aching, heaviness, pressure or discomfort, while others have little pain. A new lump should be assessed because not every abdominal or groin lump is a hernia."],
       ["Types and locations of hernias", "Common types include inguinal hernias in the groin, femoral hernias near the upper thigh, umbilical hernias around the navel, incisional hernias at or near a previous surgical incision, and epigastric hernias in the upper abdominal wall. The location and type influence the assessment and treatment discussion."],
@@ -674,12 +674,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <section className="section section-white">
           <div className="container content-grid">
             <article className="prose">
-              <div className="eyebrow">Clinical context</div>
-              <h2>What this consultation covers</h2>
+              <div className="eyebrow">Patient information</div>
+              <h2>Understanding the condition and your care options</h2>
               <p>{service.context}</p>
-              <h3>Individual assessment and diagnosis</h3>
+              <h3>Symptoms, diagnosis and assessment</h3>
               <p>{service.topics[0][1]}</p>
-              <h3>Understanding available treatment pathways</h3>
+              <h3>Treatment options and next steps</h3>
               <p>{service.topics[1][1]}</p>
               <h2>Clinical topics patients may need to understand</h2>
               <h3>{service.topics[2][0]}</h3>
@@ -714,7 +714,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   <ul>{service.sources.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a></li>)}</ul>
                 </>
               )}
-              <h2>Specialist information and clinic access in Lahore</h2>
+              <h2>Consultation and specialist care in Lahore</h2>
               {educationalOnly ? (
                 <>
                   <h3>Using this guide to plan the next step</h3>
@@ -735,10 +735,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>Related clinical information</h2>
               <h3>Explore connected consultation topics</h3>
               <p>Explore related areas to understand how different surgical consultations connect. Each patient's care pathway is based on their own clinical findings.</p>
-              <h3>Academic and clinic information</h3>
-              <p>Review the doctor's <Link href="/research">research and publications</Link> or check the <Link href="/clinics">clinic locations and timings</Link> before requesting an appointment.</p>
+              <h3>Clinic locations and appointment information</h3>
+              <p>Check the <Link href="/clinics">clinic locations and timings</Link> before requesting an appointment.</p>
               <ul>{service.related.map((item) => <li key={item}><Link href={item === "research" || item === "clinics" ? "/" + item : "/specialties/" + item}>{linkLabels[item] ?? item}</Link></li>)}</ul>
-              <p className="small-note">This page provides general educational information and describes professional background documented in the doctor's CV. It does not establish a diagnosis, guarantee that a procedure is available or suitable, or replace an individual medical consultation. In an emergency, seek urgent medical care.</p>
+              <p className="small-note">This page provides general patient information and does not replace an individual medical assessment, diagnosis or treatment. Not every condition described is a dedicated clinic service, and a procedure may not be suitable for every patient. In an emergency, seek urgent medical care.</p>
             </article>
             <aside className="contact-aside">
               <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
