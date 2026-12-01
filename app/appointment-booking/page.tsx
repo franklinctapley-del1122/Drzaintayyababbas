@@ -5,7 +5,7 @@ export const metadata = {
   title: "Book a Surgical Consultation in Lahore | Dr. Zain Tayyab Abbas",
   description: "Request an appointment with Dr. Zain Tayyab Abbas in Lahore. Contact the clinic on WhatsApp to confirm availability, consultation location and timings.",
   keywords: ["Book Surgeon Appointment Lahore", "Surgical Consultation Lahore", "Dr Zain Tayyab Abbas Appointment", "Cancer Surgeon Appointment Lahore"],
-  alternates: { canonical: "/appointment-booking" },
+  alternates: { canonical: "https://drzaintayyab.com/appointment-booking" },
   openGraph: {
     title: "Book an Appointment in Lahore | Dr. Zain Tayyab Abbas",
     description: "Contact the clinic to confirm appointment availability and consultation timings in Johar Town or Valencia Town, Lahore.",
