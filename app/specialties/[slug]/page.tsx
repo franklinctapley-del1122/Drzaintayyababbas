@@ -55,30 +55,47 @@ const services: Record<string, Service> = {
 
   "breast-cancer-consultation": {
     title: "Breast Cancer Consultation",
-    short: "Breast cancer surgical assessment in Lahore",
-    intro: "Breast cancer assessment brings together clinical examination, breast imaging and tissue diagnosis. When a surgical opinion is needed, the consultation helps review the available findings and explain the options that may be relevant to the individual case.",
-    context: "Dr. Zain Tayyab Abbas's CV documents experience in breast malignancies and mastectomy, as well as participation in breast cancer research. He is a co-author of a published study examining Ki-67 proliferation index and axillary lymph node metastasis in early breast cancer. This background is presented as professional experience and academic contribution, not as a promise that a particular procedure is suitable for every patient.",
+    short: "Breast cancer consultation in Lahore for breast lump assessment, biopsy and pathology review, and discussion of surgical options",
+    intro: "A breast cancer consultation helps patients understand a breast lump, an abnormal scan or a confirmed diagnosis and decide what assessment may be needed next. Dr. Zain Tayyab Abbas provides breast cancer-related surgical consultation in Lahore. The appointment may include review of breast examination findings, ultrasound or mammogram reports, biopsy results and previous treatment records. A breast lump does not automatically mean cancer, and treatment decisions should only be made after the appropriate clinical assessment.",
+    context: "Dr. Zain Tayyab Abbas's professional CV documents experience involving breast malignancies and mastectomy, as well as participation in breast cancer research. He is a co-author of a published study examining Ki-67 proliferation index and axillary lymph node metastasis in early breast cancer. This information describes documented clinical and academic experience; it does not mean that every breast condition requires surgery or that a particular procedure is appropriate for every patient.",
     topics: [
-      ["Breast lump and diagnostic assessment", "A breast lump may require clinical examination, imaging and sometimes a tissue sample. The meaning of a finding depends on the combined assessment rather than symptoms or imaging alone."],
-      ["Understanding biopsy and pathology reports", "A pathology report can describe the type of cells found and relevant tumour features. The report should be reviewed alongside imaging and the clinical examination."],
-      ["Surgical options for breast cancer", "Depending on the diagnosis and extent of disease, surgical discussions may include breast-conserving surgery or mastectomy and assessment of lymph nodes. The appropriate option is individual and requires specialist assessment."],
-      ["Research and lymph node assessment", "Published research involving Dr. Abbas includes work on Ki-67 and axillary lymph node metastasis in early breast cancer. Research findings provide context for clinical questions but do not determine an individual's diagnosis or treatment."]
+      ["Breast lump and abnormal breast findings", "A new lump, thickening, nipple change, nipple discharge or change in the skin of the breast should be assessed by a qualified healthcare professional. Many breast changes are not cancer, but symptoms alone cannot reliably identify the cause. Assessment may include medical history, clinical examination and imaging such as ultrasound or diagnostic mammography, depending on the person's age and presentation."],
+      ["Breast imaging and biopsy", "Ultrasound, mammography and, in selected situations, MRI can help assess an abnormal area. If imaging or examination identifies a finding that needs tissue diagnosis, a biopsy may be recommended. A core needle biopsy is commonly used, although the appropriate method depends on the location and features of the finding. A pathologist examines the sample and issues a report. Imaging and biopsy results should be interpreted together with the clinical examination."],
+      ["Understanding breast pathology and biomarkers", "If cancer is diagnosed, the pathology report helps identify the cancer type and relevant features. Testing may include hormone receptors such as oestrogen receptor and progesterone receptor, and HER2; other markers may be considered in selected cases. These findings, together with tumour size, grade, lymph node status and stage, help the cancer team discuss treatment options. Bring the full pathology report, including any additional test results."],
+      ["Surgical options for breast cancer", "Depending on the diagnosis and extent of disease, surgical options may include breast-conserving surgery or mastectomy. The choice depends on tumour location and size, whether there are multiple areas, imaging and pathology findings, genetic or personal factors where relevant, and the wider treatment plan. Some patients may receive chemotherapy or other treatment before surgery. The surgeon should explain the purpose, potential benefits, risks and alternatives for the individual case."],
+      ["Lymph node assessment", "Lymph nodes in the armpit may be assessed as part of breast cancer staging. Depending on the clinical findings, this may involve examination, ultrasound, needle sampling or a surgical procedure such as sentinel lymph node biopsy. The appropriate approach depends on the cancer type, stage and treatment plan. Not every patient needs the same lymph node procedure."],
+      ["Multidisciplinary breast cancer care", "Breast cancer treatment may involve more than one specialty. Depending on the diagnosis, the care team may include a breast or surgical oncologist, medical oncologist, radiation oncologist, radiologist, pathologist and other healthcare professionals. Surgery may be one part of treatment rather than the only treatment. The sequence is planned according to the patient's clinical findings and preferences."]
     ],
-    preparation: ["Breast ultrasound, mammogram or MRI reports and images", "Core biopsy or histopathology report", "Receptor and tumour marker results, if performed", "Previous breast operation notes or treatment summaries", "A list of medicines and relevant family or personal medical history"],
-    uniqueTitle: "Bring the complete breast assessment record",
-    uniqueText: "Breast decisions often depend on matching the imaging findings with the biopsy location and pathology result. Bring the reports and images together, including receptor results when available. This helps avoid interpreting one result without its clinical context.",
-    related: ["surgical-oncology", "colorectal-cancer-consultation", "general-surgery", "research"],
+    preparation: [
+      "Breast ultrasound, mammogram or MRI reports and original images, if available",
+      "Core needle biopsy, fine needle aspiration or surgical biopsy report",
+      "Full histopathology report and receptor or biomarker results, if performed",
+      "Previous breast or lymph node operation notes and discharge summaries",
+      "Records of chemotherapy, radiotherapy, hormone therapy or other treatment, if applicable",
+      "Current medicines, allergies, relevant medical history and referral letter"
+    ],
+    uniqueTitle: "Why breast imaging and pathology should be reviewed together",
+    uniqueText: "The imaging report describes what an area looks like, while the pathology report describes the tissue sample examined under a microscope. These findings need to be checked against each other and the clinical examination. Bring the original imaging where possible, not only a written summary, and include any receptor or biomarker addendum. If a report is still pending, contact the clinic to ask whether to attend with the records already available.",
+    related: ["surgical-oncology", "colorectal-cancer-consultation", "general-surgery", "research", "clinics"],
+    sources: [
+      ["National Cancer Institute: How Breast Cancer Is Diagnosed", "https://www.cancer.gov/types/breast/diagnosis"],
+      ["National Cancer Institute: Breast Cancer Treatment (PDQ)", "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq"],
+      ["World Health Organization: Breast Cancer Fact Sheet", "https://www.who.int/news-room/fact-sheets/detail/breast-Cancer"]
+    ],
     faqs: [
-      ["When should a breast lump be checked?", "A new, persistent or changing breast lump should be assessed by a qualified healthcare professional. The need for imaging or biopsy depends on age, examination findings and clinical history."],
-      ["Does every breast lump mean cancer?", "No. Many breast lumps are benign, but examination and appropriate investigations are needed to understand the cause. Do not rely on touch or symptoms alone to determine whether a lump is cancerous."],
-      ["What tests are used to assess a breast lump?", "Assessment may include clinical examination, ultrasound, mammography and, when indicated, a core needle biopsy. The appropriate tests depend on the individual presentation."],
-      ["Why is a biopsy report important?", "A biopsy can identify the tissue diagnosis and provide information used in treatment planning. It should be interpreted together with imaging and the clinical findings."],
-      ["What is the difference between breast-conserving surgery and mastectomy?", "Breast-conserving surgery removes the cancer with a margin of surrounding tissue while retaining much of the breast. Mastectomy removes the breast tissue. Suitability depends on tumour features, extent, patient factors and the treatment plan."],
-      ["Are lymph nodes assessed in breast cancer?", "Lymph node assessment may be part of staging and treatment planning. The method depends on the clinical situation and findings from examination and investigations."],
-      ["Should I bring my mammogram images to the appointment?", "Yes. Bring the written report and original images where possible, along with ultrasound, MRI and biopsy records. Having the complete record supports a more informed review."],
-      ["How do I arrange a breast surgery consultation in Lahore?", "Use the clinic's WhatsApp appointment link to confirm the current schedule, clinic location and availability before visiting."]
+      ["When should a breast lump be checked?", "A new, persistent or changing breast lump should be assessed by a qualified healthcare professional. The need for imaging or biopsy depends on the clinical examination, age, medical history and other findings."],
+      ["Does every breast lump mean cancer?", "No. Many breast lumps and breast changes are benign. However, examination and appropriate investigations are needed to identify the cause; symptoms or touch alone cannot confirm or rule out cancer."],
+      ["Which tests are used to assess a breast lump?", "Assessment may include a clinical breast examination, ultrasound and diagnostic mammography. MRI or a biopsy may be recommended in selected cases depending on the findings."],
+      ["Is a biopsy always needed for a breast lump?", "No. The decision depends on the clinical and imaging findings. If a suspicious area needs tissue diagnosis, a needle biopsy or another sampling method may be recommended."],
+      ["What is the difference between a core biopsy and a fine needle aspiration?", "Fine needle aspiration uses a thin needle to collect cells or fluid. A core needle biopsy uses a wider needle to remove small tissue samples. The clinician chooses the method based on the finding and the information needed."],
+      ["What do ER, PR and HER2 mean in a breast pathology report?", "ER, PR and HER2 are biomarkers that help describe features of some breast cancers. Their results can influence which treatments may be considered and should be interpreted with the full pathology report and clinical findings."],
+      ["What is the difference between breast-conserving surgery and mastectomy?", "Breast-conserving surgery removes the cancer with a margin of surrounding tissue while retaining much of the breast. Mastectomy removes breast tissue. Suitability depends on the tumour, imaging, pathology, patient factors and the overall treatment plan."],
+      ["Are lymph nodes assessed in breast cancer?", "They may be. Assessment can include examination, ultrasound, needle sampling or a surgical procedure such as sentinel lymph node biopsy. The approach depends on the individual diagnosis and treatment plan."],
+      ["Should I bring my mammogram and biopsy reports to the appointment?", "Yes. Bring the written reports and original images where possible, along with the full pathology report and any receptor or biomarker results. Previous treatment and operation records are also useful."],
+      ["How can I arrange a breast cancer consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
+
   "colorectal-cancer-consultation": {
     title: "Colorectal Cancer Consultation",
     short: "Colorectal and gastrointestinal surgical consultation in Lahore",
@@ -459,7 +476,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
+    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "breast-cancer-consultation" ? "Breast Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
     description: service.short + ".",
     alternates: { canonical: "/specialties/" + slug }
   };
