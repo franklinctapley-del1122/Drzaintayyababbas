@@ -9,7 +9,7 @@ export const metadata={
   title:"Surgical Oncologist in Lahore",
   description:"Meet Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore. View his qualifications, consultation areas and clinic locations.",
   keywords:["Dr Zain Tayyab Abbas","Surgical Oncologist in Lahore","Endocrine Surgeon in Lahore","Cancer Surgeon Lahore","Breast Cancer Surgeon Lahore","Thyroid Surgeon Lahore","Surgical Oncologist Johar Town"],
-  alternates:{canonical:"/"},
+  alternates:{canonical:"https://drzaintayyab.com/"},
   openGraph:{title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Consult Dr. Zain Tayyab Abbas for surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",url:"/",type:"website",images:[{url:"/images/dr-zain-tayyab-abbas-main.webp",width:1200,height:630,alt:"Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore"}]},
   twitter:{card:"summary_large_image",title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",images:["/images/dr-zain-tayyab-abbas-main.webp"]}
 };
