@@ -1809,3 +1809,83 @@ html,body{overflow-x:clip!important}
  .surgical-faq-section .faq-list details{padding:0 15px}
  .surgical-faq-section .faq-list summary{font-size:14px;min-height:62px}
 }
+
+
+/* About page — premium editorial profile and responsive cards */
+.about-premium>.page-hero{
+ position:relative;overflow:hidden;padding:clamp(62px,8vw,108px) 0;
+ background:radial-gradient(circle at 85% 18%,rgba(185,148,90,.18),transparent 25%),linear-gradient(118deg,#102f3a 0%,#174b52 58%,#e8efea 58%,#e8efea 100%);
+}
+.about-premium>.page-hero:before{content:"PROFESSIONAL PROFILE";position:absolute;right:3%;bottom:-22px;color:#ffffff0c;font-size:clamp(42px,8vw,118px);font-weight:850;letter-spacing:-4px;white-space:nowrap}
+.about-premium>.page-hero .container{position:relative;z-index:1}
+.about-premium>.page-hero .site-breadcrumb{color:#d4e2de}
+.about-premium>.page-hero .site-breadcrumb a{color:#e4c78f}
+.about-premium>.page-hero .site-breadcrumb [aria-current=page]{color:#d8e5e1}
+.about-premium>.page-hero .eyebrow{color:#e0c28c}
+.about-premium>.page-hero h1{max-width:850px;color:#fff;font-size:clamp(40px,6vw,72px);font-weight:750;line-height:1.05;letter-spacing:-2px;margin:20px 0}
+.about-premium>.page-hero p{max-width:780px;color:#dce8e5;font-size:clamp(14px,1.4vw,17px);line-height:1.85}
+.about-premium .section{position:relative}
+.about-profile-section{background:#fff}
+.about-profile-grid{grid-template-columns:minmax(300px,.78fr) minmax(0,1.22fr);gap:clamp(32px,5vw,72px);align-items:center}
+.about-profile-image{height:clamp(440px,52vw,650px);border-radius:20px;overflow:hidden;background:#e6eee8;box-shadow:0 24px 60px rgba(16,44,53,.16)}
+.about-profile-image:after{content:"";position:absolute;inset:0;border:9px solid rgba(255,255,255,.28);border-radius:20px;pointer-events:none}
+.about-profile-grid>div:last-child{min-width:0}
+.about-profile-grid h2{font-size:clamp(32px,3.7vw,46px);font-weight:760;line-height:1.12;letter-spacing:-1.2px;color:#153b45;margin:12px 0 20px}
+.about-profile-grid p{color:#5b7073;font-size:14px;line-height:1.9}
+.about-profile-grid p.large-copy{font-size:16px;color:#344f53;line-height:1.85}
+.about-fact-list{margin-top:27px;border-top:1px solid #e1e9e3}
+.about-fact-list>div{display:grid;grid-template-columns:minmax(130px,.65fr) minmax(0,1.35fr);gap:15px;padding:15px 0;border-bottom:1px solid #e1e9e3}
+.about-fact-list span{font-size:11px;color:#748486;letter-spacing:.3px}
+.about-fact-list strong{font-size:12px;line-height:1.6;color:#244c50}
+.about-credentials-section{background:#f0f5f1}
+.about-premium .about-section-container{max-width:1120px}
+.about-credentials-section>.container>.eyebrow,.about-specialties-section>.container>.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px}
+.about-credentials-section h2,.about-specialties-section h2{font-size:clamp(30px,4vw,44px);font-weight:760;line-height:1.15;letter-spacing:-1.1px;color:#153b45;margin:12px 0 30px}
+.about-credential-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.about-credential-grid .related-card{position:relative;min-height:158px;padding:27px 28px;border:1px solid #dfe9e2;border-radius:15px;background:#fff;box-shadow:0 10px 28px rgba(16,44,53,.045);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.about-credential-grid .related-card strong{font-size:18px;line-height:1.35;color:#183f47}
+.about-credential-grid .related-card span{float:none;color:#718184;font-size:12px;line-height:1.7}
+.about-specialties-section{background:#fff}
+.about-specialty-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.about-specialty-grid .related-card{min-height:175px;padding:25px 23px;border:1px solid #e0e9e3;border-radius:14px;background:linear-gradient(145deg,#fff,#f7faf7);box-shadow:0 8px 24px rgba(16,44,53,.04)}
+.about-specialty-grid .related-card strong{display:block;float:none;color:#1b4850;font-size:16px;line-height:1.4;margin-bottom:12px}
+.about-specialty-grid .related-card span{float:none;color:#6a7b7d;font-size:12px;line-height:1.75}
+.about-specialties-section .under-link{color:#176d68;margin-top:24px}
+.about-approach-section{background:#eef3ef}
+.about-approach-grid{grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,80px);align-items:center}
+.about-approach-grid h2,.about-visit-grid h2{font-size:clamp(30px,3.8vw,45px);line-height:1.13;letter-spacing:-1.1px;font-weight:760;color:#153b45;margin:13px 0}
+.about-approach-grid>div:last-child{padding:clamp(24px,3vw,36px);border:1px solid #dce7df;border-radius:16px;background:#fff;box-shadow:0 12px 30px rgba(16,44,53,.045)}
+.about-approach-grid p,.about-visit-grid p{font-size:14px;line-height:1.9;color:#5d7274}
+.about-approach-grid p:last-child{margin-bottom:0}
+.about-visit-section{background:#fff}
+.about-visit-grid{grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,76px);align-items:center}
+.about-visit-facts{margin-top:22px;padding:20px 24px;border:1px solid #dfe9e2;border-radius:15px;background:#f5f8f5}
+.about-visit-facts>div{padding:13px 0;border-bottom:1px solid #e1e9e3}
+.about-visit-facts>div:last-child{border-bottom:0}
+.about-visit-facts span{font-size:11px;color:#758586}
+.about-visit-facts strong{font-size:13px;color:#244c50;line-height:1.6}
+.about-visit-grid .under-link{color:#176d68}
+@media(max-width:900px){
+ .about-profile-grid{grid-template-columns:minmax(260px,.75fr) minmax(0,1.25fr);gap:28px}
+ .about-specialty-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .about-premium>.page-hero{padding:50px 0 58px;background:linear-gradient(155deg,#102f3a 0%,#174b52 74%,#e8efea 74%,#e8efea 100%)}
+ .about-premium>.page-hero:before{font-size:42px;right:-8px;bottom:-8px;letter-spacing:-2px}
+ .about-premium>.page-hero h1{font-size:clamp(37px,9.5vw,54px);letter-spacing:-1.4px}
+ .about-premium>.page-hero p{font-size:14px}
+ .about-premium .section{padding:54px 0}
+ .about-profile-grid{grid-template-columns:1fr;gap:27px}
+ .about-profile-image{height:clamp(360px,112vw,520px);max-width:520px;width:100%;margin:auto;border-radius:15px}
+ .about-profile-grid h2{font-size:34px}
+ .about-profile-grid p{font-size:13px}
+ .about-fact-list>div{grid-template-columns:1fr;gap:4px}
+ .about-credentials-section h2,.about-specialties-section h2{font-size:32px;margin-bottom:22px}
+ .about-credential-grid,.about-specialty-grid{grid-template-columns:1fr;gap:12px}
+ .about-credential-grid .related-card{min-height:130px;padding:23px}
+ .about-specialty-grid .related-card{min-height:0;padding:22px}
+ .about-approach-grid,.about-visit-grid{grid-template-columns:1fr;gap:20px}
+ .about-approach-grid>div:last-child{padding:22px}
+ .about-approach-grid h2,.about-visit-grid h2{font-size:33px}
+ .about-visit-facts{padding:16px 19px}
+}
