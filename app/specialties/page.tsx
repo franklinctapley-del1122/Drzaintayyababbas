@@ -2,9 +2,21 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "Surgical & Endocrine Services",
-  description: "Explore Surgical Oncology and Endocrine Surgery consultation information with Dr. Zain Tayyab Abbas in Lahore, plus patient guides for related conditions.",
-  alternates: { canonical: "/specialties" }
+  title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
+  description: "Explore surgical consultation areas and patient guides from Dr. Zain Tayyab Abbas in Lahore, including cancer care, general surgery and related conditions.",
+  alternates: { canonical: "https://drzaintayyab.com/specialties" },
+  openGraph: {
+    title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
+    description: "Explore surgical consultation areas and patient guides from Dr. Zain Tayyab Abbas in Lahore, including cancer care, general surgery and related conditions.",
+    url: "https://drzaintayyab.com/specialties",
+    type: "website",
+    siteName: "Dr. Zain Tayyab Abbas"
+  },
+  twitter: {
+    card: "summary",
+    title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
+    description: "Explore surgical consultation areas and patient guides from Dr. Zain Tayyab Abbas in Lahore, including cancer care, general surgery and related conditions."
+  }
 };
 
 const data = [
@@ -51,7 +63,7 @@ export default function Specialties() {
   return (
     <Shell>
       <main>
-        <PageHero eyebrow="Consultation areas & patient education" title="Surgical Oncology & Endocrine Surgery in Lahore" lead="Explore Dr. Zain Tayyab Abbas’s Surgical Oncology and Endocrine Surgery consultation areas in Lahore, alongside patient education on related conditions and referral pathways. The appropriate evaluation and management plan is determined individually after clinical assessment." />
+        <PageHero eyebrow="Consultation areas & patient education" title="Surgical Consultations & Patient Guides in Lahore" lead="Explore Dr. Zain Tayyab Abbas’s documented surgical consultation areas and patient education guides for related conditions. Educational pages explain investigations and referral pathways; they do not imply that every condition is a dedicated clinic service. Individual assessment determines the appropriate next step." />
         <section className="section section-white specialties-cards-section">
           <div className="container">
             <h2 className="specialties-directory-title">Areas of Specialty</h2>
@@ -63,6 +75,7 @@ export default function Specialties() {
                   </div>
                   <div className="specialty-tile-copy">
                     <h2>{title}</h2>
+                    <p>{description}</p>
                     <span className="specialty-tile-link">Explore <b>↗</b></span>
                   </div>
                 </Link>
