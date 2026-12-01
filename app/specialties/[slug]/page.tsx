@@ -617,11 +617,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
     "sarcoma-information": "Sarcoma Information | Lahore Patient Guide",
     "gallbladder-surgery-information": "Gallbladder Surgery Information | Lahore Guide",
-    "hernia-information": "Hernia Assessment & Repair | Lahore Patient Guide"
+    "hernia-information": "Hernia Information | Lahore Patient Guide"
   };
-  const description = service.short.length > 145
-    ? service.short.slice(0, 142).replace(/[ ,;:]+$/, "") + "…"
-    : service.short;
+  const description = service.short;
   const title = titles[slug] ?? service.title + " in Lahore | Dr Zain Tayyab Abbas";
   const canonical = "https://drzaintayyab.com/specialties/" + slug;
   return {
@@ -658,6 +656,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "gallbladder-surgery-information": "gallbladder surgery information",
     "hernia-information": "hernia assessment and repair information",
     "thyroid-cancer-information": "thyroid cancer patient information",
+    "gastric-cancer-information": "stomach cancer patient information",
+    "ovarian-cancer-information": "ovarian cancer patient information",
+    "uterine-cancer-information": "uterine cancer patient information",
+    "testicular-cancer-information": "testicular cancer patient information",
+    "esophageal-cancer-information": "oesophageal cancer patient information",
+    "sarcoma-information": "sarcoma patient information",
     "laparoscopic-surgery": "advanced laparoscopic surgery consultation",
     "research": "research and publications",
     "clinics": "clinic locations and timings"
