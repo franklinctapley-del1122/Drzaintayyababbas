@@ -507,28 +507,47 @@ const services: Record<string, Service> = {
   },
   "hernia-information": {
     title: "Hernia Information",
-    short: "Patient information about hernia symptoms, assessment and repair options",
-    intro: "A hernia occurs when tissue pushes through a weak area in the muscle or connective tissue. The type, size, symptoms and risk of complications help determine whether monitoring or surgical repair should be discussed.",
-    context: "Dr. Zain Tayyab Abbas's CV documents experience in hernia repair and general surgery. The appropriate management plan depends on examination, patient health and the specific hernia.",
+    short: "Patient guide to hernia symptoms, types, diagnosis, watchful waiting and open or laparoscopic repair options",
+    intro: "A hernia occurs when tissue, often part of the intestine or fatty tissue, pushes through a weak area in the muscle or surrounding tissue. It may appear as a lump in the groin, abdomen or around a previous surgical scar. Some hernias cause discomfort or become more noticeable with coughing and straining, while others cause few symptoms. Assessment helps identify the hernia type and whether monitoring, further investigation or repair should be discussed.",
+    context: "Dr. Zain Tayyab Abbas's CV documents experience in hernia repair and general surgery. The appropriate management plan depends on the hernia type, examination findings, patient health, previous operations and individual risks. This guide provides general information and does not determine whether a particular hernia needs surgery.",
     topics: [
-      ["Common hernia symptoms", "A hernia may appear as a bulge that becomes more noticeable when standing, coughing or straining. Some hernias cause discomfort, while others may have few symptoms."],
-      ["Clinical examination and imaging", "Many hernias can be assessed by examination. Ultrasound or other imaging may be requested when the diagnosis or anatomy is unclear."],
-      ["When repair may be considered", "Surgery may be discussed for symptomatic hernias or where there is concern about complications. The decision depends on hernia type, symptoms, health and individual risks."],
-      ["Open and minimally invasive repair", "Hernia repair may be performed using open or minimally invasive techniques in selected cases. The best approach depends on the hernia, previous operations, anatomy and surgeon assessment."]
+      ["Common hernia symptoms", "A hernia may appear as a bulge that becomes more noticeable when standing, coughing or straining and may reduce when lying down. Some people experience aching, heaviness, pressure or discomfort, while others have little pain. A new lump should be assessed because not every abdominal or groin lump is a hernia."],
+      ["Types and locations of hernias", "Common types include inguinal hernias in the groin, femoral hernias near the upper thigh, umbilical hernias around the navel, incisional hernias at or near a previous surgical incision, and epigastric hernias in the upper abdominal wall. The location and type influence the assessment and treatment discussion."],
+      ["Clinical examination and imaging", "Many hernias can be diagnosed through a medical history and physical examination, sometimes with the patient standing or coughing. Ultrasound may help when the diagnosis is uncertain, and CT or other imaging may be considered for complex cases or to assess anatomy. The need for imaging depends on the clinical findings."],
+      ["When monitoring or repair may be discussed", "Not every hernia needs immediate surgery. For some people with a minimally symptomatic hernia, a clinician may discuss watchful waiting and explain what symptoms should prompt reassessment. Repair may be considered when a hernia causes pain, affects daily activities, enlarges or carries a concern about complications. The decision depends on the hernia type, symptoms, health and individual risks."],
+      ["Open hernia repair", "Open repair uses an incision over or near the hernia. The surgeon returns the protruding tissue to the appropriate position and repairs the weakened area, sometimes using surgical mesh. Whether mesh is appropriate depends on the hernia and the operative plan. The surgeon should explain the expected benefits, risks, alternatives and recovery."],
+      ["Laparoscopic and other minimally invasive repair", "Some hernias can be repaired using keyhole surgery through small incisions with a camera and instruments. This approach is not suitable for every hernia or every patient. The choice depends on the hernia type, size, previous operations, anatomy, medical conditions and surgical assessment. A minimally invasive approach does not remove all risks."],
+      ["Anaesthesia, recovery and return to activity", "Hernia repair may involve general, regional or local anaesthesia depending on the operation and patient circumstances. Recovery varies with the type of repair, whether it is open or laparoscopic, the person's health and any complications. The treating team provides advice about wound care, pain relief, lifting, work, driving and gradually returning to activity."],
+      ["Possible risks and recurrence", "Potential complications include bleeding, infection, fluid collection, persistent pain, injury to nearby structures, mesh-related problems where mesh is used, and recurrence of the hernia. Individual risks differ by hernia type and patient factors. Discuss the specific risks and expected outcomes with the operating surgeon before making a decision."],
+      ["When a hernia may be an emergency", "A hernia can become trapped or its blood supply can be compromised. Sudden or worsening pain, a bulge that becomes firm or cannot be pushed back, skin colour change, vomiting, abdominal swelling or inability to pass stool or gas can be warning signs. Seek urgent emergency medical assessment if these occur; do not wait for a routine appointment."]
     ],
-    preparation: ["Previous ultrasound or CT reports, if available", "Previous hernia or abdominal operation notes", "Current medicines and allergies", "Relevant medical conditions", "A note of symptoms and when the bulge appears"],
-    uniqueTitle: "A painful, stuck hernia can be an emergency",
-    uniqueText: "A hernia bulge that becomes suddenly painful, firm or cannot be pushed back, especially with vomiting or abdominal swelling, needs urgent emergency assessment.",
+    preparation: [
+      "Previous ultrasound, CT or other imaging reports and images, if available",
+      "Previous hernia repair or abdominal operation notes",
+      "Current medicines, supplements and known allergies",
+      "Relevant medical conditions, including heart or lung conditions",
+      "A note of symptoms, when the bulge appears and whether it changes when lying down",
+      "Details of work, exercise or daily activities affected by the hernia"
+    ],
+    uniqueTitle: "A painful, stuck hernia needs urgent assessment",
+    uniqueText: "A hernia bulge that becomes suddenly painful, firm or cannot be pushed back, especially with vomiting, abdominal swelling or inability to pass stool or gas, may indicate a complication. Seek urgent emergency medical care rather than waiting for a scheduled clinic appointment. Do not try to force a painful bulge back into place.",
     related: ["general-surgery", "laparoscopic-surgery", "clinics"],
+    sources: [
+      ["NHS: Hernia", "https://www.nhs.uk/conditions/hernia/"],
+      ["NIDDK: Inguinal Hernia", "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"],
+      ["American College of Surgeons: Adult Inguinal and Femoral Groin Hernia Repair", "https://www.facs.org/for-patients/the-day-of-your-surgery/adult-inguinal-and-femoral-groin-hernia-repair/"]
+    ],
     faqs: [
-      ["What causes a hernia?", "A hernia develops when tissue pushes through a weak area in the muscle or connective tissue. Factors vary by hernia type."],
-      ["Does every hernia need an operation?", "Not every hernia requires immediate surgery. Management depends on the type, symptoms, risk and individual circumstances."],
-      ["Can a hernia disappear on its own?", "A hernia generally does not repair itself. A clinician can explain whether monitoring or surgery should be considered."],
-      ["What are warning signs of a complication?", "Sudden pain, a firm or stuck bulge, vomiting or abdominal swelling requires urgent medical assessment."],
-      ["Is laparoscopic hernia repair possible?", "It may be an option for selected hernias. Suitability depends on the hernia, anatomy, previous surgery and patient factors."],
-      ["What should I bring to a hernia consultation?", "Bring previous imaging, operation notes, medication details and information about symptoms."],
-      ["Can exercise make a hernia worse?", "Activity advice depends on the hernia and symptoms. Ask a clinician for guidance specific to your condition."],
-      ["How can I arrange a consultation in Lahore?", "Contact the clinic using the WhatsApp appointment link to confirm timings and availability."]
+      ["What causes a hernia?", "A hernia develops when tissue pushes through a weak area in muscle or connective tissue. Causes and contributing factors vary by hernia type and may include a natural weak area, ageing, previous surgery or increased pressure in the abdomen."],
+      ["What are common signs of a hernia?", "A hernia may cause a visible or palpable bulge in the groin, abdomen or near a previous surgical scar. It may become more noticeable with coughing or straining and may be associated with aching or pressure."],
+      ["Does every hernia need an operation?", "No. Some minimally symptomatic hernias may be monitored after an individual clinical assessment. Surgery may be discussed for pain, activity limitation, enlargement or concern about complications."],
+      ["Can a hernia disappear on its own?", "A hernia in an adult generally does not close or repair itself. Symptoms may vary, and a bulge may become less noticeable when lying down, but medical assessment is still important."],
+      ["What is the difference between open and laparoscopic hernia repair?", "Open repair uses an incision near the hernia. Laparoscopic repair uses small incisions, a camera and instruments. The safest suitable approach depends on the hernia type, previous surgery, anatomy and patient factors."],
+      ["Is mesh always used in hernia repair?", "No single approach is suitable for every patient. Mesh is used in many repairs, but whether it is appropriate depends on the hernia, operation and clinical circumstances. Discuss the options with the surgeon."],
+      ["How long does recovery take after hernia surgery?", "Recovery depends on the type of hernia, open or laparoscopic approach, work and activity demands, general health and whether complications occur. Follow the specific lifting, driving and activity advice provided by the treating team."],
+      ["Can exercise make a hernia worse?", "Activity advice depends on the type of hernia and symptoms. Avoid activities that cause significant pain and ask a clinician for guidance on safe movement and lifting while awaiting assessment or recovering from repair."],
+      ["What are warning signs of a hernia complication?", "Sudden or worsening pain, a firm or stuck bulge, vomiting, abdominal swelling, skin colour change or inability to pass stool or gas needs urgent emergency medical assessment."],
+      ["How can I arrange a hernia consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 };
