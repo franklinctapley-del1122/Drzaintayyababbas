@@ -5,11 +5,11 @@ export const metadata = {
   title: "Surgical Oncologist in Lahore",
   description: "Surgical oncology consultations with Dr. Zain Tayyab Abbas in Lahore. View his qualifications, consultation areas and clinic locations.",
   keywords: ["Surgical Oncologist in Lahore","Cancer Surgeon in Lahore","Surgical Oncology Lahore","Dr Zain Tayyab Abbas","Cancer Surgery Consultation Lahore"],
-  alternates: { canonical: "/surgical-oncologist-in-lahore" },
+  alternates: { canonical: "https://drzaintayyab.com/surgical-oncologist-in-lahore" },
   openGraph: {
     title: "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",
     description: "Professional background, surgical oncology consultation information and clinic details in Lahore, Pakistan.",
-    url: "/surgical-oncologist-in-lahore",
+    url: "https://drzaintayyab.com/surgical-oncologist-in-lahore",
     type: "website"
   }
 };
