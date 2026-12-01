@@ -2,12 +2,12 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "Surgical Specialties & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
+  title: "Surgical Specialties & Patient Guides in Lahore",
   description: "Explore surgical consultation services and patient guides from Dr. Zain Tayyab Abbas in Lahore, including surgical oncology, breast and colorectal cancer consultations, general surgery and laparoscopic surgery.",
   alternates: { canonical: "https://drzaintayyab.com/specialties" },
   openGraph: {
-    title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
-    description: "Explore surgical consultation areas and patient guides from Dr. Zain Tayyab Abbas in Lahore, including cancer care, general surgery and related conditions.",
+    title: "Surgical Specialties & Patient Guides in Lahore",
+    description: "Explore surgical consultation services and patient guides from Dr. Zain Tayyab Abbas in Lahore, including surgical oncology, breast and colorectal cancer consultations, general surgery and laparoscopic surgery.",
     url: "https://drzaintayyab.com/specialties",
     type: "website",
     siteName: "Dr. Zain Tayyab Abbas"
