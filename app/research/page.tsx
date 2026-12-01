@@ -2,8 +2,9 @@ import {Shell,PageHero,CTA} from "../components";
 
 export const metadata = {
   title: "Research & Publications",
-  description: "Selected peer-reviewed research publications co-authored by Dr. Zain Tayyab Abbas, with verified PubMed records and DOI links.",
-  alternates: { canonical: "/research" },
+  description: "Explore selected peer-reviewed research publications co-authored by Dr. Zain Tayyab Abbas, with PubMed records and DOI links.",
+  openGraph: { title: "Research & Publications | Dr. Zain Tayyab Abbas", description: "Selected peer-reviewed research publications and indexed records.", url: "/research", type: "website" },
+  alternates: { canonical: "https://drzaintayyab.com/research" },
 };
 
 const papers = [
