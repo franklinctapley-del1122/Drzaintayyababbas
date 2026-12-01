@@ -576,6 +576,24 @@ const services: Record<string, Service> = {
   },
 };
 
+const localPatientNotes: Record<string, string> = {
+  "surgical-oncology": "For a cancer surgery opinion in Lahore, bring the biopsy or pathology report, staging scans and the actual scan images where available. If chemotherapy or radiotherapy has already been discussed, bring those notes too so the surgical question can be considered in the wider treatment plan.",
+  "breast-cancer-consultation": "For a breast concern in Lahore, bring previous breast ultrasound or mammogram reports and images, biopsy slides or reports if available, and any ER, PR or HER2 results. A new lump or abnormal scan needs assessment; it should not be assumed to be cancer before appropriate investigation.",
+  "colorectal-cancer-consultation": "For a colon or rectal cancer opinion in Lahore, bring colonoscopy and biopsy reports, CT or MRI reports and images, and any previous treatment summaries. The exact tumour site and stage influence which specialist opinions and treatment discussions may be needed.",
+  "endocrine-surgery": "For a thyroid or parathyroid opinion in Lahore, bring thyroid ultrasound images and report, thyroid function tests, calcium and parathyroid hormone results if performed, and any fine needle aspiration cytology. Not every nodule or abnormal blood result requires an operation.",
+  "general-surgery": "For a general surgical assessment in Lahore, bring a brief symptom timeline, current medication list, relevant blood tests and any ultrasound or CT images. Sudden severe abdominal pain, collapse, persistent vomiting or rapidly worsening symptoms need urgent medical assessment rather than a routine clinic booking.",
+  "laparoscopic-surgery": "If you are seeking an opinion about keyhole surgery in Lahore, bring the diagnosis, previous operation notes and relevant imaging. Laparoscopy is suitable for selected conditions and patients; the safest approach may be open surgery or a change of plan during an operation.",
+  "gastric-cancer-information": "For suspected or confirmed stomach cancer, a Lahore-based surgical opinion should be coordinated with the appropriate gastroenterology, oncology and imaging teams. Bring the endoscopy and biopsy reports, staging scans and treatment recommendations; this educational page does not mean every stomach cancer case is suitable for surgery at these clinics.",
+  "thyroid-cancer-information": "For a thyroid nodule or thyroid cancer opinion in Lahore, bring the ultrasound report and images, cytology or biopsy report, thyroid blood tests and any previous neck operation details. The need for surgery depends on the complete assessment, not on the presence of a nodule alone.",
+  "ovarian-cancer-information": "A suspected ovarian cancer needs assessment by the appropriate gynaecology or gynaecological oncology team. If a surgical oncology opinion is requested in Lahore, bring pelvic ultrasound or CT/MRI reports, blood test results and any pathology. This page is educational and is not a substitute for specialist referral.",
+  "uterine-cancer-information": "Abnormal bleeding, particularly after menopause, should be assessed by a gynaecology service. For a further surgical opinion in Lahore, bring ultrasound findings, endometrial sampling or biopsy reports and any imaging. The appropriate specialist pathway depends on the confirmed diagnosis and pathology.",
+  "testicular-cancer-information": "A new testicular lump should first be assessed promptly by an appropriate clinician, commonly a urology service. Bring any ultrasound report and tumour marker results to a referred consultation in Lahore. Sudden severe testicular pain is an emergency and should not wait for a clinic appointment.",
+  "esophageal-cancer-information": "For suspected oesophageal cancer, bring endoscopy and biopsy reports, staging scans and any dietitian or oncology notes to the appropriate specialist team. If swallowing becomes impossible or you cannot keep fluids down, seek urgent medical care rather than waiting for a routine appointment.",
+  "sarcoma-information": "A growing or unexplained soft-tissue lump should be assessed before anyone attempts an unplanned removal or biopsy. Bring previous scan images and reports, pathology material and referral notes to the appropriate sarcoma service. A specialist team can advise on the safest diagnostic sequence.",
+  "gallbladder-surgery-information": "For recurring upper abdominal pain or known gallstones, bring the ultrasound report and images, liver function tests if performed, and details of previous attacks. Fever, jaundice or severe persistent pain needs prompt medical assessment and may require emergency care rather than a routine appointment.",
+  "hernia-information": "For a hernia assessment in Lahore, note when the bulge appears, whether it changes when lying down and which activities cause discomfort. Bring previous scan reports and operation notes. A painful, firm or stuck bulge with vomiting or abdominal swelling needs emergency assessment."
+};
+
 export function generateStaticParams() {
   return Object.keys(services).map((slug) => ({ slug }));
 }
@@ -695,6 +713,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 </>
               )}
               <p><Link href="/clinics">View clinic addresses and timings</Link> or <Link href="/appointment-booking">read how to prepare for an appointment</Link>. For general cancer-related surgical assessment, see <Link href="/specialties/surgical-oncology">surgical oncology consultation in Lahore</Link>.</p>
+              <p>{localPatientNotes[slug] ?? "Bring relevant medical records and imaging to an appointment, and contact the clinic before travelling to confirm the appropriate service and current schedule."}</p>
               <h2>Related clinical information</h2>
               <h3>Explore connected consultation topics</h3>
               <p>Explore related areas to understand how different surgical consultations connect. Each patient's care pathway is based on their own clinical findings.</p>
@@ -710,8 +729,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>}
               <hr />
               <strong>Clinic locations</strong>
-              <p>Iqraa Medical Complex<br />Johar Town, Lahore</p>
-              <p>Tayyab Medical &amp; Dental Complex<br />Valencia Town, Lahore</p>
+              <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
+              <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore, Pakistan</p>
               <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
             </aside>
           </div>
