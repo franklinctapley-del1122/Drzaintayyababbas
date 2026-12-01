@@ -10,7 +10,8 @@ export const metadata={
   description:"Meet Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore. View his qualifications, consultation areas and clinic locations.",
   keywords:["Dr Zain Tayyab Abbas","Surgical Oncologist in Lahore","Endocrine Surgeon in Lahore","Cancer Surgeon Lahore","Breast Cancer Surgeon Lahore","Thyroid Surgeon Lahore","Surgical Oncologist Johar Town"],
   alternates:{canonical:"/"},
-  openGraph:{title:"Surgical Oncologist & Advanced Laparoscopic Surgeon in Lahore | Dr. Zain Tayyab Abbas",description:"Professional credentials, surgical consultation areas and clinic information in Lahore, Pakistan.",url:"/",type:"website"}
+  openGraph:{title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Consult Dr. Zain Tayyab Abbas for surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",url:"/",type:"website",images:[{url:"/images/dr-zain-tayyab-abbas-main.webp",width:1200,height:630,alt:"Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore"}]},
+  twitter:{card:"summary_large_image",title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",images:["/images/dr-zain-tayyab-abbas-main.webp"]}
 };
 
 const specialties=[
@@ -39,7 +40,17 @@ function SectionHead({kicker,title,desc}:{kicker:string,title:string,desc?:strin
 }
 
 export default function Home(){
+  const homeFaqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map(([question, answer]) => ({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text: answer }
+    }))
+  };
  return <Shell><main>
+  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(homeFaqSchema)}}/>
   {/* 01 */}
   <HeroBanner/>
   {/* 02 */}
