@@ -8,7 +8,7 @@ import ServicesCarousel from "./components/ServicesCarousel";
 export const metadata={
   title:"Surgical Oncologist in Lahore",
   description:"Meet Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore. View his qualifications, consultation areas and clinic locations.",
-  keywords:["Dr Zain Tayyab Abbas","Surgical Oncologist in Lahore","Endocrine Surgeon in Lahore","Cancer Surgeon Lahore","Breast Cancer Surgeon Lahore","Thyroid Surgeon Lahore","Surgical Oncologist Johar Town"],
+  keywords:["Dr Zain Tayyab Abbas","Surgical Oncologist in Lahore","Cancer Surgeon Lahore","Breast Cancer Surgeon Lahore","Thyroid Surgeon Lahore","Surgical Oncologist Johar Town"],
   alternates:{canonical:"https://drzaintayyab.com/"},
   openGraph:{title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Consult Dr. Zain Tayyab Abbas for surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",url:"/",type:"website",images:[{url:"/images/dr-zain-tayyab-abbas-main.webp",width:1200,height:630,alt:"Dr. Zain Tayyab Abbas, Surgical Oncologist in Lahore"}]},
   twitter:{card:"summary_large_image",title:"Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas",description:"Surgical oncology, general surgery and advanced laparoscopic surgery consultations in Lahore, Pakistan.",images:["/images/dr-zain-tayyab-abbas-main.webp"]}
@@ -54,7 +54,7 @@ export default function Home(){
   {/* 01 */}
   <HeroBanner/>
   {/* 02 */}
-  <section className="credential-strip"><div className="container strip-grid"><div><span>QUALIFICATION</span><strong>MBBS · FCPS General Surgery</strong></div><div><span>SPECIALTIES</span><strong>Surgical Oncology · Endocrine Surgery · Advanced Laparoscopic Surgery</strong></div><div><span>LOCATION</span><strong>Lahore, Pakistan</strong></div></div></section>
+  <section className="credential-strip"><div className="container strip-grid"><div><span>QUALIFICATION</span><strong>MBBS · FCPS General Surgery</strong></div><div><span>CONSULTATION AREAS</span><strong>Surgical Oncology · General Surgery · Advanced Laparoscopic Surgery</strong></div><div><span>LOCATION</span><strong>Lahore, Pakistan</strong></div></div></section>
   {/* 04 */}
   <section className="doctor-intro-showcase"><div className="container">
     <div className="doctor-intro-heading"><span>MEET YOUR SURGEON</span><p>MBBS · FCPS (General Surgery) · Fellowship in Surgical Oncology · Fellowship in Advanced Laparoscopic Surgery</p><h2>Dr. Zain Tayyab Abbas <em>Surgical Oncologist &amp; Advanced Laparoscopic Surgeon</em></h2></div>
