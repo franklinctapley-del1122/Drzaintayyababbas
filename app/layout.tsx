@@ -46,7 +46,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     url: "https://drzaintayyab.com",
     sameAs: [
       "https://oladoc.com/pakistan/lahore/dr/laparoscopic-surgeon/zain-tayyab-abbas/939412",
-      "https://www.marham.pk/doctors/lahore/general-surgeon/asst-prof-dr-zain-tayyab-abbas",
     ],
     workLocation: [
       {
