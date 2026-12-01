@@ -2,20 +2,20 @@ import Link from "next/link";
 import { Shell, CTA } from "../components";
 
 export const metadata = {
-  title: "Patient Education Blog in Lahore",
-  description: "Patient-friendly guides to surgical oncology, breast and colorectal health, thyroid conditions and general surgery.",
-  keywords: ["Surgical Oncology Blog Lahore", "Endocrine Surgery Articles Lahore", "Cancer Patient Education Pakistan", "Thyroid Surgery Information Lahore"],
+  title: "Patient Education Blog | Surgical & Cancer Care Lahore",
+  description: "Read patient-friendly guides from Dr. Zain Tayyab Abbas about surgical oncology, breast health, thyroid conditions, colorectal health, hernias and preparing for a surgical consultation.",
+  keywords: ["Patient Education Blog Lahore", "Surgical Oncology Articles", "Breast Health Information", "Thyroid Nodule Guide", "Colorectal Health", "Surgical Consultation Preparation"],
   alternates: { canonical: "/blog" },
   openGraph: {
     title: "Patient Education Blog | Dr. Zain Tayyab Abbas",
-    description: "Clear, patient-friendly information about surgical oncology, endocrine surgery and general surgical conditions.",
+    description: "Patient-friendly educational guides about surgical oncology, breast health, thyroid conditions and general surgery.",
     url: "/blog",
     type: "website"
   }
 };
 
 const articles = [
-  { category: "Breast Health", read: "5-step patient guide", title: "Breast self-assessment: how to check your breasts and recognize early changes", excerpt: "Understand breast awareness, notice unusual changes and learn when to seek a professional assessment.", href: "/blog/breast-self-assessment", tone: "blog-art-breast", tag: "Breast awareness" },
+  { category: "Breast Health", read: "Patient guide", title: "Breast self-assessment: how to check your breasts and recognize early changes", excerpt: "Understand breast awareness, notice unusual changes and learn when to seek a professional assessment.", href: "/blog/breast-self-assessment", tone: "blog-art-breast", tag: "Breast awareness" },
   { category: "Surgical Oncology", read: "Patient guide", title: "Understanding a surgical oncology consultation", excerpt: "What to expect during an appointment, which reports may be useful and how treatment discussions are approached.", href: "/blog/surgical-oncology-consultation", tone: "blog-art-oncology", tag: "Cancer care" },
   { category: "Endocrine Surgery", read: "Patient guide", title: "Thyroid nodules: understanding the assessment", excerpt: "Learn about common investigations used to evaluate thyroid nodules and when specialist review may be recommended.", href: "/blog/thyroid-nodules-assessment", tone: "blog-art-thyroid", tag: "Thyroid" },
   { category: "Colorectal Health", read: "Patient guide", title: "Preparing for a colorectal specialist appointment", excerpt: "A checklist of medical history, symptoms and reports that can help make a consultation more useful.", href: "/blog/colorectal-consultation-preparation", tone: "blog-art-colorectal", tag: "Colorectal" },
@@ -23,14 +23,39 @@ const articles = [
   { category: "Patient Resources", read: "Checklist", title: "What to bring to your surgical consultation", excerpt: "A simple preparation list covering previous prescriptions, imaging, pathology and laboratory reports.", href: "/blog/prepare-for-surgical-consultation", tone: "blog-art-checklist", tag: "Appointments" }
 ];
 
-const categories = ["All topics", "Surgical Oncology", "Breast Health", "Endocrine Surgery", "Colorectal Health", "General Surgery", "Patient Resources"];
+const blogSchema = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  name: "Patient Education Blog | Dr. Zain Tayyab Abbas",
+  description: "General patient education about surgical oncology, breast health, endocrine surgery and general surgical conditions.",
+  url: "https://dr-zain-tayyab-abbas.vercel.app/blog",
+  inLanguage: "en",
+  publisher: { "@type": "Organization", name: "Dr. Zain Tayyab Abbas - Patient Education" },
+  blogPost: articles.map((article) => ({
+    "@type": "BlogPosting",
+    headline: article.title,
+    description: article.excerpt,
+    url: "https://dr-zain-tayyab-abbas.vercel.app" + article.href
+  }))
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://dr-zain-tayyab-abbas.vercel.app/" },
+    { "@type": "ListItem", position: 2, name: "Patient Education Blog", item: "https://dr-zain-tayyab-abbas.vercel.app/blog" }
+  ]
+};
 
 export default function BlogPage() {
   return <Shell><main className="blog-page">
-    <section className="blog-hero"><div className="container blog-hero-grid"><div className="blog-hero-copy"><div className="eyebrow">The patient education journal · Lahore</div><h1>Clear information.<br/><em>More confident conversations.</em></h1><p>Explore accessible guides about surgical oncology, endocrine surgery and general surgical conditions. Our aim is to help patients prepare for informed discussions with their healthcare team.</p><div className="blog-hero-meta"><span>MEDICAL EDUCATION</span><i/> <span>GENERAL PATIENT EDUCATION</span></div></div><div className="blog-hero-art" aria-hidden="true"><div className="blog-orbit blog-orbit-one"/><div className="blog-orbit blog-orbit-two"/><div className="blog-hero-symbol">+</div><div className="blog-hero-note"><span>READ · LEARN · PREPARE</span><strong>Patient-first<br/>health information</strong></div></div></div></section>
-    <section className="blog-intro"><div className="container blog-intro-inner"><div><span className="eyebrow">Explore the journal</span><h2>Health topics, explained simply.</h2></div><p>These educational resources are intended to support—not replace—a consultation, diagnosis or treatment advice from a qualified healthcare professional.</p></div></section>
-    <section className="blog-listing"><div className="container"><div className="blog-listing-head"><div><span className="eyebrow">Browse articles</span><h2>Latest patient guides</h2></div><span className="blog-count">06 PATIENT GUIDES</span></div><div className="blog-category-list" aria-label="Article topics">{categories.map((c,i)=><span className={i===0?"blog-category active":"blog-category"} key={c}>{c}</span>)}</div><div className="blog-card-grid">{articles.map((a,i)=><article className="blog-card" key={a.title}><Link href={a.href} className={"blog-card-art "+a.tone} aria-label={"Read "+a.title}><span className="blog-card-index">0{i+1}</span>{i===0 || a.href === "/blog/surgical-oncology-consultation" ? <img className="blog-card-cover-image" src={i===0 ? "/images/file_0000000001bc8211ab422f0824e461ed.png" : "/images/file_00000000302c8211976d7af899c2483d.png"} alt={a.title + " cover"} loading="lazy"/> : <span className="blog-art-mark">{i===1?"♡":i===2?"◇":i===3?"◎":i===4?"＋":"✓"}</span>}<span className="blog-art-caption">DR. ZAIN TAYYAB ABBAS <b>·</b> LAHORE</span></Link><div className="blog-card-body"><div className="blog-card-meta"><span>{a.category}</span><span>{a.read}</span></div><h3><Link href={a.href}>{a.title}</Link></h3><p>{a.excerpt}</p><Link className="blog-read-link" href={a.href}>Read patient guide <b>↗</b></Link></div></article>)}</div></div></section>
-    <section className="blog-disclaimer"><div className="container blog-disclaimer-inner"><span className="blog-disclaimer-icon">i</span><div><strong>Important medical information</strong><p>Articles on this website provide general educational information. They do not establish a doctor–patient relationship and should not be used to self-diagnose or delay urgent medical care. Your care plan should be based on an individual assessment.</p></div></div></section>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(blogSchema)}}/>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/>
+    <section className="blog-hero"><div className="container blog-hero-grid"><div className="blog-hero-copy"><div className="eyebrow">Patient education journal · Lahore</div><h1>Clear information.<br/><em>More confident conversations.</em></h1><p>Explore accessible guides about surgical oncology, breast health, endocrine surgery and general surgical conditions. These resources can help you prepare informed questions for conversations with your healthcare team.</p><div className="blog-hero-meta"><span>MEDICAL EDUCATION</span><i/> <span>GENERAL PATIENT INFORMATION</span></div></div><div className="blog-hero-art" aria-hidden="true"><div className="blog-orbit blog-orbit-one"/><div className="blog-orbit blog-orbit-two"/><div className="blog-hero-symbol">+</div><div className="blog-hero-note"><span>READ · LEARN · PREPARE</span><strong>Patient-first<br/>health information</strong></div></div></div></section>
+    <section className="blog-intro"><div className="container blog-intro-inner"><div><span className="eyebrow">Explore health topics</span><h2>Health information, explained simply.</h2></div><p>These articles provide general educational information. They do not replace a consultation, diagnosis, screening recommendation or treatment advice from a qualified healthcare professional.</p></div></section>
+    <section className="blog-listing"><div className="container"><div className="blog-listing-head"><div><span className="eyebrow">Browse the library</span><h2>Patient guides and resources</h2></div><span className="blog-count">{String(articles.length).padStart(2,"0")} ARTICLES</span></div><div className="blog-category-list" aria-label="Topics covered in the patient education library">{["Surgical Oncology","Breast Health","Endocrine Surgery","Colorectal Health","General Surgery","Patient Resources"].map((category)=><span className="blog-category" key={category}>{category}</span>)}</div><div className="blog-card-grid">{articles.map((a,i)=><article className="blog-card" key={a.href}><Link href={a.href} className={"blog-card-art "+a.tone} aria-label={"Read "+a.title}><span className="blog-card-index">{String(i+1).padStart(2,"0")}</span>{i===0 || a.href === "/blog/surgical-oncology-consultation" ? <img className="blog-card-cover-image" src={i===0 ? "/images/file_0000000001bc8211ab422f0824e461ed.png" : "/images/file_00000000302c8211976d7af899c2483d.png"} alt={a.title + " cover"} loading="lazy"/> : <span className="blog-art-mark">{i===1?"♡":i===2?"◇":i===3?"◎":i===4?"＋":"✓"}</span>}<span className="blog-art-caption">DR. ZAIN TAYYAB ABBAS <b>·</b> LAHORE</span></Link><div className="blog-card-body"><div className="blog-card-meta"><span>{a.category}</span><span>{a.read}</span></div><h3><Link href={a.href}>{a.title}</Link></h3><p>{a.excerpt}</p><Link className="blog-read-link" href={a.href}>Read patient guide <b>↗</b></Link></div></article>)}</div></div></section>
+    <section className="blog-disclaimer"><div className="container blog-disclaimer-inner"><span className="blog-disclaimer-icon">i</span><div><strong>Important medical information</strong><p>Articles on this website are for general education. They do not establish a doctor–patient relationship and should not be used to self-diagnose or delay urgent medical care. Diagnosis and treatment decisions require an individual assessment by an appropriate healthcare professional.</p></div></div></section>
     <CTA/>
   </main></Shell>;
 }
