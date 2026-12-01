@@ -13,30 +13,46 @@ type Service = {
 const services: Record<string, Service> = {
   "surgical-oncology": {
     title: "Surgical Oncology",
-    short: "Surgical oncologist consultation in Lahore for cancer-related surgical assessment and treatment planning",
-    intro: "Surgical oncology is the branch of surgery concerned with assessing cancers that may require an operation and considering surgery within the wider treatment plan. Patients in Lahore may seek a surgical oncology opinion after a cancer diagnosis, an abnormal biopsy or a referral for specialist review. Decisions depend on cancer type, site, stage, pathology, imaging, general health and the wider treatment plan.",
-    context: "Dr. Zain Tayyab Abbas has fellowship training in Surgical Oncology at Shaukat Khanum Memorial Cancer Hospital & Research Centre. His CV documents clinical and operative experience involving breast, gastrointestinal and hepatobiliary malignancies, as well as oncological resections and lymph node dissection.",
+    short: "Surgical oncologist consultation in Lahore for cancer-related assessment, pathology and imaging review, and discussion of surgical treatment options",
+    intro: "A surgical oncology consultation helps patients understand whether an operation may form part of their cancer care. Dr. Zain Tayyab Abbas provides Surgical Oncology consultation in Lahore. Patients may seek an opinion after a cancer diagnosis, an abnormal biopsy, a scan finding or a referral for specialist review. The consultation brings together the diagnosis, histopathology, imaging, previous treatment and general health before discussing appropriate next steps. Not every cancer requires surgery, and an operation is not suitable for every patient.",
+    context: "Dr. Zain Tayyab Abbas has fellowship training in Surgical Oncology at Shaukat Khanum Memorial Cancer Hospital & Research Centre. His documented clinical and operative experience includes breast, gastrointestinal and hepatobiliary malignancies, oncological resections and lymph node dissection. His professional profile also records research involvement in breast cancer, colorectal carcinoma and small bowel tumours. These details describe documented training and experience; the appropriate service or procedure for an individual patient must be confirmed after review of the diagnosis and clinical records.",
     topics: [
-      ["Understanding a surgical oncology consultation", "A consultation reviews the diagnosis, biopsy or pathology findings, imaging, previous treatment and the reason surgery is being considered. The aim is to understand the clinical picture and discuss appropriate next steps."],
-      ["Cancer surgery and treatment planning", "Surgery may be one part of cancer treatment. Depending on the diagnosis, care planning may also involve medical oncology, radiation oncology, radiology and pathology. The sequence and suitability of treatments are individual decisions."],
-      ["Breast and gastrointestinal oncology", "Dr. Abbas's CV records experience in breast and gastrointestinal malignancies, including research contributions relating to breast cancer, colorectal carcinoma and small bowel tumours. A patient's own diagnosis and records determine the appropriate consultation pathway."],
-      ["What influences a surgical decision?", "The site and extent of disease, histopathology, imaging, fitness for surgery, prior treatment and the goals of care all influence whether an operation is appropriate and which approach may be considered."]
+      ["What happens during a surgical oncology consultation?", "The surgeon reviews the reason for referral, symptoms, biopsy or histopathology results, imaging, previous operations and any cancer treatment already received. The consultation helps clarify the diagnosis and identify whether surgery, further tests, another specialist opinion or a multidisciplinary discussion may be appropriate."],
+      ["How cancer surgery fits into the wider treatment plan", "Surgery is one type of cancer treatment and is most often used for selected solid tumours that can be treated locally. Some patients may also need chemotherapy, radiotherapy, targeted treatment, immunotherapy or other care. The sequence depends on the cancer type, site, stage, pathology and the patient's overall health. Coordination with medical oncology, radiation oncology, radiology and pathology may be important."],
+      ["Breast, gastrointestinal and hepatobiliary cancer assessment", "Dr. Abbas's documented experience includes breast, gastrointestinal and hepatobiliary malignancies. Patients referred with these diagnoses can bring their biopsy reports, endoscopy or colonoscopy findings, imaging and previous treatment summaries for review. The exact scope of assessment and any proposed operation depend on the individual diagnosis and available clinical facilities."],
+      ["Understanding pathology, staging and imaging", "A pathology report helps identify the type of cancer and may include features that influence treatment decisions. Imaging such as CT, MRI, ultrasound or PET may help assess the location and extent of disease, depending on the cancer. A scan or biopsy should not be interpreted in isolation; the clinical history, examination and specialist review all contribute to treatment planning."],
+      ["When surgery may not be the first step", "Some cancers are treated initially with medicines or radiotherapy, while others may need surgery first or a combination of treatments. In some situations, an operation may not offer a benefit or may carry unacceptable risk. The treating team should explain the purpose of any proposed operation, reasonable alternatives and how the recommendation relates to the patient's own results."],
+      ["Preparing for surgery and recovery discussions", "If an operation is being considered, the team may discuss the intended procedure, anaesthesia, possible risks, expected hospital stay, recovery, wound care and follow-up. Risks vary with the operation and the patient's health. Patients should receive specific pre-operative and discharge instructions from their treating team."]
     ],
-    preparation: ["Biopsy or histopathology reports, if available", "CT, MRI, ultrasound or PET scan reports and image discs", "Previous discharge summaries and operation notes", "Current medicines, allergies and relevant medical history", "A referral letter or oncology treatment summary, if available"],
-    uniqueTitle: "Surgical oncology consultation in Lahore: why complete records matter",
-    uniqueText: "A useful consultation does not rely on a scan or a biopsy result in isolation. The clinical history, pathology, imaging and previous treatment need to be considered together. Bring the actual reports and images where possible, so the treating team can review the available evidence and identify whether further assessment is needed.",
-    related: ["breast-cancer-consultation", "colorectal-cancer-consultation", "endocrine-surgery", "general-surgery"],
+    preparation: [
+      "Biopsy or histopathology reports, including any addendum or immunohistochemistry results",
+      "CT, MRI, ultrasound or PET scan reports and the original images where available",
+      "Endoscopy, colonoscopy or other procedure reports relevant to the diagnosis",
+      "Previous operation notes, discharge summaries and cancer treatment records",
+      "Current medicines, allergies and relevant medical history",
+      "Referral letter, oncology summary and a written list of questions, if available"
+    ],
+    uniqueTitle: "Surgical oncology consultation in Lahore: bring the complete diagnostic record",
+    uniqueText: "Cancer decisions are rarely based on one report alone. The biopsy identifies tissue findings, imaging helps assess the extent and location of disease, and previous treatment records explain what has already been tried. Bringing the original reports and images can help the surgeon review the case in context. If some documents are missing, contact the clinic before the appointment to ask which records would be most useful. Do not delay urgent medical care while collecting paperwork.",
+    related: ["breast-cancer-consultation", "colorectal-cancer-consultation", "endocrine-surgery", "general-surgery", "clinics"],
+    sources: [
+      ["National Cancer Institute: Surgery to Treat Cancer", "https://www.cancer.gov/about-cancer/treatment/types/surgery"],
+      ["Shaukat Khanum Memorial Cancer Hospital: Surgical Oncology, Lahore", "https://shaukatkhanum.org.pk/clinical-services/surgical-oncology-at-skmchrc-lahore/"]
+    ],
     faqs: [
-      ["What does a surgical oncologist do?", "A surgical oncologist assesses cancers that may require an operation and considers surgery within the wider cancer treatment plan. The decision depends on the diagnosis, stage, pathology, imaging and the patient's overall health."],
-      ["When should I seek a surgical oncology consultation?", "A consultation may be appropriate after a cancer diagnosis, an abnormal biopsy, or a referral recommending a surgical opinion. Bring available reports so the doctor can understand the reason for referral."],
-      ["Do I need a biopsy report before my appointment?", "A biopsy or pathology report is helpful when one has already been performed. If you do not have it, contact the clinic to ask what records are useful for your particular appointment."],
-      ["Should I bring CT or MRI scans?", "Yes. Bring the written radiology reports and, where possible, the scan images on disc or through the original imaging portal. Reports alone may not contain every detail needed for clinical review."],
-      ["Does every cancer need surgery?", "No. Treatment depends on the cancer type, stage, location and individual circumstances. Some cancers are treated with medicines or radiation, while others may involve surgery or a combination of treatments."],
-      ["Can surgery be combined with chemotherapy or radiotherapy?", "For some cancers, surgery is planned before or after other treatments. The sequence is determined by the diagnosis and a coordinated clinical assessment."],
-      ["What should I ask during a cancer surgery consultation?", "Ask about the purpose of the proposed operation, alternatives, expected recovery, possible risks, further treatment and follow-up. The answers should relate to your own diagnosis and clinical findings."],
-      ["How can I book a consultation in Lahore?", "Contact the clinic through the appointment WhatsApp link on this website to confirm the current clinic schedule, location and availability before travelling."]
+      ["What does a surgical oncologist do?", "A surgical oncologist assesses cancers where surgery may be part of treatment and discusses the role of an operation within the wider cancer care plan. The recommendation depends on the cancer type, site, stage, pathology, imaging and the patient's health."],
+      ["When should I book a surgical oncology consultation in Lahore?", "A consultation may be useful after a cancer diagnosis, an abnormal biopsy or a referral for a surgical opinion. Contact the clinic to confirm the current appointment schedule and bring the available diagnostic records."],
+      ["Does every cancer patient need surgery?", "No. Some cancers are treated with medicines or radiotherapy, some with surgery, and others with a combination of treatments. The appropriate plan depends on the individual diagnosis and clinical assessment."],
+      ["Can I book an appointment before my biopsy report is ready?", "You can contact the clinic to ask whether an appointment is appropriate before the report is available. If a biopsy has already been performed, bring the report when you receive it."],
+      ["Which reports should I bring to a surgical oncologist?", "Bring biopsy or histopathology reports, scan reports and images, endoscopy or colonoscopy reports if relevant, previous operation notes, treatment summaries, current medicines and referral letters."],
+      ["Will the surgeon review my CT or MRI images?", "Bring both the written radiology report and the original images or access to the imaging portal, if available. The surgeon can advise whether the material is sufficient or whether further review is needed."],
+      ["Does surgical oncology treatment involve chemotherapy or radiotherapy?", "Surgical oncology focuses on the role of surgery. Some patients also need medical or radiation oncology input, and the treatment sequence is planned according to the cancer type and stage."],
+      ["Can I get a second opinion about a proposed cancer operation?", "You may request a consultation to review the diagnosis, pathology, imaging and proposed treatment. Bring the original records and details of any treatment already received."],
+      ["What questions should I ask before cancer surgery?", "Ask about the goal of the operation, expected benefits, important risks, alternatives, whether other treatments are needed before or after surgery, recovery and follow-up."],
+      ["Where can I arrange a surgical oncology consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm availability and timings at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
+
   "breast-cancer-consultation": {
     title: "Breast Cancer Consultation",
     short: "Breast cancer surgical assessment in Lahore",
@@ -443,7 +459,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncology Consultation in Lahore" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
+    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
     description: service.short + ".",
     alternates: { canonical: "/specialties/" + slug }
   };
