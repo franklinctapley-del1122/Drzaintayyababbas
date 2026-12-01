@@ -16,16 +16,16 @@ export const metadata={
 
 const specialties=[
   ["01","Surgical Oncology","Cancer-related surgical assessment and treatment planning.","/specialties/surgical-oncology","✳"],
-  ["02","Breast Cancer Consultation","Breast lump assessment, biopsy review and surgical consultation information.","/specialties/breast-cancer-consultation","♡"],
-  ["03","Colorectal Cancer Consultation","Colorectal and gastrointestinal cancer assessment information.","/specialties/colorectal-cancer-consultation","◎"],
+  ["02","Breast Cancer Consultation","Consultation for breast lumps, review of biopsy and imaging reports, and discussion of appropriate next steps.","/specialties/breast-cancer-consultation","♡"],
+  ["03","Colorectal Cancer Consultation","Consultation to review colorectal and gastrointestinal symptoms, investigation findings and available treatment pathways.","/specialties/colorectal-cancer-consultation","◎"],
   ["04","Endocrine Surgery","Consultation for selected thyroid and parathyroid conditions, based on individual assessment.","/specialties/endocrine-surgery","◇"],
   ["05","General Surgery","Assessment for abdominal, hernia, gallbladder and appendix concerns.","/specialties/general-surgery","＋"],
-  ["06","Laparoscopic Surgery Information","Patient information about minimally invasive approaches and surgical assessment.","/specialties/laparoscopic-surgery","⌕"]
+  ["06","Laparoscopic Surgery Information","Assessment and consultation about minimally invasive surgical approaches for selected conditions.","/specialties/laparoscopic-surgery","⌕"]
 ];
 const focus=[
   ["Breast conditions","Breast lump assessment, diagnostic reports and discussion of treatment options.","/specialties/breast-cancer-consultation"],
-  ["Colorectal conditions","Information for patients with colorectal symptoms, diagnoses or referral questions.","/specialties/colorectal-cancer-consultation"],
-  ["Thyroid & parathyroid conditions","Endocrine surgery consultation and information about investigations, assessment and treatment discussions.","/specialties/endocrine-surgery"],
+  ["Colorectal conditions","Consultation for patients with colorectal symptoms, diagnoses or referral questions.","/specialties/colorectal-cancer-consultation"],
+  ["Thyroid & parathyroid conditions","Endocrine surgery consultation for selected thyroid and parathyroid conditions, guided by clinical assessment.","/specialties/endocrine-surgery"],
   ["General surgical concerns","Hernia, gallbladder, appendix and other common general surgery topics.","/specialties/general-surgery"]
 ];
 const faqs=[
