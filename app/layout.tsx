@@ -35,7 +35,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "Physician",
     name: "Dr. Zain Tayyab Abbas",
     jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
-    medicalSpecialty: ["Surgical Oncology", "General Surgery", "Endocrine Surgery", "Advanced Laparoscopic Surgery"],
+    medicalSpecialty: ["Surgical Oncology", "General Surgery"],
+    knowsAbout: ["Advanced laparoscopic surgery"],
     alumniOf: [
       "University College of Medicine and Dentistry, Lahore",
       "College of Physicians and Surgeons Pakistan",
