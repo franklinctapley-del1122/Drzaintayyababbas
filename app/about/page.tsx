@@ -86,7 +86,7 @@ export default function About() {
           </div>
         </section>
         <CTA />
-        <p className="small-note container">Website information is for general educational purposes and does not replace an individual medical assessment, diagnosis or treatment. Consultation availability and clinic timings may change; please confirm with the clinic.</p>
+        
       </main>
     </Shell>
   );
