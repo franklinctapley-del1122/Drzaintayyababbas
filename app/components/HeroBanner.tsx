@@ -5,8 +5,8 @@ import {useEffect,useState} from "react";
 import {wa} from "../components";
 
 const slides=[
+  {src:"/images/IMG-20261126-WA0024.jpg",alt:"Dr. Zain Tayyab Abbas wearing green surgical scrubs"},
   {src:"/images/unnamed%20(4).webp",alt:"Surgical oncology care at Dr. Zain Tayyab Abbas clinic"},
-  {src:"/images/IMG-20261126-WA0024.jpg",alt:"Dr. Zain Tayyab Abbas medical practice"},
   {src:"/images/file_000000006cf88211849a3b77ef72c585.png",alt:"Surgical oncology patient care and consultation"}
 ];
 
