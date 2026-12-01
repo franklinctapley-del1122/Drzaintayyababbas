@@ -74,7 +74,7 @@ export default function Home(){
         <article className="patient-review-card">
           <div className="review-platform">Google · Google Business Profile</div>
           <div className="review-rating"><strong>Google Reviews</strong><span>Iqraa Medical Complex · Johar Town</span></div>
-          <div className="review-stars" aria-label="Google patient reviews">★★★★★</div>
+          <p className="review-current-note">View the current Google rating and patient feedback directly on the Google Business Profile.</p>
           <blockquote>Read feedback shared by patients on the Google Business Profile for Dr. Zain Tayyab Abbas.</blockquote>
           <p className="review-attribution">Google Business Profile · Iqraa Medical Complex, Lahore</p>
           <a href="https://maps.app.goo.gl/xFE5oPY5ThHMyjmz9" target="_blank" rel="noopener noreferrer">Read patient reviews on Google ↗</a>
