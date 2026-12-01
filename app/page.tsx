@@ -72,6 +72,14 @@ export default function Home(){
           <a href="https://oladoc.com/pakistan/lahore/dr/laparoscopic-surgeon/zain-tayyab-abbas/939412" target="_blank" rel="noopener noreferrer">Read patient reviews on oladoc ↗</a>
         </article>
         <article className="patient-review-card">
+          <div className="review-platform">Google · Google Business Profile</div>
+          <div className="review-rating"><strong>Google Reviews</strong><span>Iqraa Medical Complex · Johar Town</span></div>
+          <div className="review-stars" aria-label="Google patient reviews">★★★★★</div>
+          <blockquote>Read feedback shared by patients on the Google Business Profile for Dr. Zain Tayyab Abbas.</blockquote>
+          <p className="review-attribution">Google Business Profile · Iqraa Medical Complex, Lahore</p>
+          <a href="https://maps.app.goo.gl/xFE5oPY5ThHMyjmz9" target="_blank" rel="noopener noreferrer">Read patient reviews on Google ↗</a>
+        </article>
+        <article className="patient-review-card">
           <div className="review-platform">Marham · Patient reviews</div>
           <div className="review-rating"><strong>5.0/5</strong><span>13 reviews</span></div>
           <div className="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
