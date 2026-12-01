@@ -45,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         name: "Dr. Zain Tayyab Abbas",
         description: "Lahore-based surgeon with FCPS General Surgery and fellowship training in Surgical Oncology and Advanced Laparoscopic Surgery.",
         image: "https://drzaintayyab.com/images/dr-zain-tayyab-abbas-main.webp",
-        medicalSpecialty: "Surgical",
+        medicalSpecialty: "https://schema.org/Surgical",
         knowsAbout: ["General Surgery", "Surgical Oncology", "Advanced Laparoscopic Surgery"],
         hasCredential: [
           { "@type": "EducationalOccupationalCredential", credentialCategory: "MBBS", recognizedBy: { "@type": "CollegeOrUniversity", name: "University College of Medicine and Dentistry, Lahore" } },
