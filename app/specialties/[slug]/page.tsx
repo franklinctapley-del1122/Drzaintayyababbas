@@ -622,10 +622,24 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const description = service.short.length > 145
     ? service.short.slice(0, 142).replace(/[ ,;:]+$/, "") + "…"
     : service.short;
+  const title = titles[slug] ?? service.title + " in Lahore | Dr Zain Tayyab Abbas";
+  const canonical = "https://drzaintayyab.com/specialties/" + slug;
   return {
-    title: titles[slug] ?? service.title + " in Lahore | Dr Zain Tayyab Abbas",
+    title,
     description,
-    alternates: { canonical: "/specialties/" + slug }
+    alternates: { canonical },
+    openGraph: {
+      title,
+      description,
+      url: canonical,
+      type: "website",
+      siteName: "Dr. Zain Tayyab Abbas"
+    },
+    twitter: {
+      card: "summary",
+      title,
+      description
+    }
   };
 }
 
