@@ -33,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const schema = {
     "@context": "https://schema.org",
     "@type": "Physician",
+    "@id": "https://drzaintayyab.com/#physician",
     name: "Dr. Zain Tayyab Abbas",
     jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
     medicalSpecialty: ["Surgical Oncology", "General Surgery"],
