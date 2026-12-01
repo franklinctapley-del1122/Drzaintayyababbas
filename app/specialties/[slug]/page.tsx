@@ -670,17 +670,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <Shell>
       <main>
         <PageHero eyebrow={educationalOnly ? "Patient information · Lahore" : "Clinical consultation · Lahore"} title={service.title + (educationalOnly ? "" : " in Lahore")} lead={service.intro} />
-        <section className="section section-white">
-          <div className="container content-grid">
-            <article className="prose">
-              <div className="eyebrow">Patient information</div>
-              <h2>Understanding the condition and your care options</h2>
+        <section className="section specialty-detail-section">
+          <div className="container content-grid specialty-detail-grid">
+            <article className="prose specialty-article">
+              <div className="specialty-article-kicker">PATIENT GUIDE <span>·</span> LAHORE</div>
+              <h2 className="specialty-section-title">Understanding the condition and your care options</h2>
               <p>{service.context}</p>
               <h3>Symptoms, diagnosis and assessment</h3>
               <p>{service.topics[0][1]}</p>
               <h3>Treatment options and next steps</h3>
               <p>{service.topics[1][1]}</p>
-              <h2>Clinical topics patients may need to understand</h2>
+              <h2 className="specialty-section-title">What patients should know</h2>
               <h3>{service.topics[2][0]}</h3>
               <p>{service.topics[2][1]}</p>
               <h3>{service.topics[3][0]}</h3>
@@ -691,7 +691,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   <p>{body}</p>
                 </div>
               ))}
-              <h2>Preparing for a specialist consultation</h2>
+              <h2 className="specialty-section-title">Preparing for your consultation</h2>
               <h3>Records and reports to bring</h3>
               <ul>{service.preparation.map((item) => <li key={item}>{item}</li>)}</ul>
               <h3>Questions to discuss with the doctor</h3>
@@ -701,19 +701,19 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <li>What options are relevant to my individual condition?</li>
                 <li>What are the expected benefits, risks and follow-up requirements?</li>
               </ul>
-              <h2>{service.uniqueTitle}</h2>
+              <h2 className="specialty-section-title">{service.uniqueTitle}</h2>
               <h3>Why this information is relevant</h3>
               <p>{service.uniqueText}</p>
               <h3>How to use this information during your appointment</h3>
               <p>Use these points to organise your reports and questions before meeting the doctor. The consultation should focus on your own diagnosis, findings and preferences.</p>
               {service.sources && (
                 <>
-                  <h2>Trusted medical information</h2>
+                  <h2 className="specialty-section-title">Trusted medical information</h2>
                   <p>For further reading, these recognised medical organisations provide patient guidance and clinical information relevant to this consultation:</p>
                   <ul>{service.sources.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a></li>)}</ul>
                 </>
               )}
-              <h2>Consultation and specialist care in Lahore</h2>
+              <h2 className="specialty-section-title">Consultation and specialist care in Lahore</h2>
               {educationalOnly ? (
                 <>
                   <h3>Using this guide to plan the next step</h3>
@@ -739,7 +739,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <ul>{service.related.map((item) => <li key={item}><Link href={item === "research" || item === "clinics" ? "/" + item : "/specialties/" + item}>{linkLabels[item] ?? item}</Link></li>)}</ul>
               <p className="small-note">This page provides general patient information and does not replace an individual medical assessment, diagnosis or treatment. Not every condition described is a dedicated clinic service, and a procedure may not be suitable for every patient. In an emergency, seek urgent medical care.</p>
             </article>
-            <aside className="contact-aside">
+            <aside className="contact-aside specialty-appointment-card">
               <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
               <h3>{educationalOnly ? "Finding the right specialist" : "Arrange a consultation"}</h3>
               <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
@@ -762,7 +762,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             "acceptedAnswer":{"@type":"Answer","text":answer}
           }))
         })}} />
-        <section className="section faq-section">
+        <section className="section faq-section specialty-faq-section">
           <div className="container">
             <div className="eyebrow">Frequently asked questions</div>
             <h2>Common questions about {service.title.toLowerCase()}</h2>
