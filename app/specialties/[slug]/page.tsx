@@ -519,6 +519,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <p>{service.topics[2][1]}</p>
               <h3>{service.topics[3][0]}</h3>
               <p>{service.topics[3][1]}</p>
+              {service.topics.slice(4).map(([heading, body]) => (
+                <div key={heading}>
+                  <h3>{heading}</h3>
+                  <p>{body}</p>
+                </div>
+              ))}
               <h2>Preparing for a specialist consultation</h2>
               <h3>Records and reports to bring</h3>
               <ul>{service.preparation.map((item) => <li key={item}>{item}</li>)}</ul>
