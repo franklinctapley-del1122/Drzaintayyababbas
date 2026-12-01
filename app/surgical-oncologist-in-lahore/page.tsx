@@ -52,21 +52,21 @@ const faqs = [
 export default function SurgicalOncologistLahorePage() {
   return (
     <Shell>
-      <main>
+      <main className="surgical-landing">
         <PageHero
           eyebrow="Surgical Oncology · Lahore, Pakistan"
           title="Surgical Oncologist in Lahore"
           lead="Consultation information, professional background and clinic details for patients seeking a surgical oncology assessment with Dr. Zain Tayyab Abbas."
         />
 
-        <section className="section section-white">
+        <section className="section section-white surgical-profile-section">
           <div className="container">
             <div className="premium-section-head">
               <div className="eyebrow">Meet the surgeon</div>
               <h2>Dr. Zain Tayyab Abbas</h2>
               <p>MBBS · FCPS (General Surgery) · Fellowship in Surgical Oncology · Fellowship in Advanced Laparoscopic Surgery</p>
             </div>
-            <div className="doctor-about-column">
+            <div className="doctor-about-column surgical-profile-card">
               <p>Dr. Zain Tayyab Abbas is a Lahore-based surgeon with postgraduate training in General Surgery and fellowship training in Surgical Oncology at Shaukat Khanum Memorial Cancer Hospital &amp; Research Centre, Lahore. He completed his MBBS at University College of Medicine and Dentistry, Lahore, and FCPS in General Surgery through the College of Physicians and Surgeons Pakistan.</p>
               <p>He currently serves as Senior Registrar, Surgical Unit 1, Jinnah Hospital, Lahore. His clinical experience includes the assessment and surgical management of general surgical conditions and oncological cases, including breast, gastrointestinal and hepatobiliary malignancies.</p>
               <p>A consultation provides an opportunity to review the patient's history and available investigations, discuss relevant options and identify whether further assessment or input from another specialist is appropriate.</p>
@@ -75,14 +75,14 @@ export default function SurgicalOncologistLahorePage() {
           </div>
         </section>
 
-        <section className="section">
+        <section className="section surgical-focus-section">
           <div className="container">
             <div className="premium-section-head">
               <div className="eyebrow">Consultation focus</div>
               <h2>Surgical oncology consultation areas</h2>
               <p>The areas below describe topics that may be discussed during an appointment. The suitability of any investigation or treatment depends on an individual clinical assessment.</p>
             </div>
-            <div className="approach-grid">
+            <div className="approach-grid surgical-focus-grid">
               {consultationAreas.map((item, index) => (
                 <article key={item.title}>
                   <span>{String(index + 1).padStart(2, "0")}</span>
@@ -95,15 +95,15 @@ export default function SurgicalOncologistLahorePage() {
           </div>
         </section>
 
-        <section className="section section-white">
-          <div className="container visit-grid">
+        <section className="section section-white surgical-visit-section">
+          <div className="container visit-grid surgical-visit-grid">
             <div>
               <div className="eyebrow">Prepare for your visit</div>
               <h2>What to bring to a consultation</h2>
               <p>Having relevant records available can help make the discussion more focused.</p>
               <a className="button" href={wa}>Confirm an appointment ↗</a>
             </div>
-            <div className="visit-checks">
+            <div className="visit-checks surgical-checklist">
               <p><b>✓</b> Biopsy or histopathology reports, if available</p>
               <p><b>✓</b> CT, MRI, ultrasound or other imaging reports and films</p>
               <p><b>✓</b> Recent laboratory results and previous prescriptions</p>
@@ -113,14 +113,14 @@ export default function SurgicalOncologistLahorePage() {
           </div>
         </section>
 
-        <section className="section clinic-section">
+        <section className="section clinic-section surgical-clinics-section">
           <div className="container">
             <div className="premium-section-head">
               <div className="eyebrow">Clinic locations</div>
               <h2>Surgical oncology consultations in Lahore</h2>
               <p>Please contact the clinic before travelling to confirm the latest appointment schedule and availability.</p>
             </div>
-            <div className="clinic-grid">
+            <div className="clinic-grid surgical-clinic-grid">
               <article className="clinic-card premium-clinic">
                 <span className="clinic-index">01 · JOHAR TOWN</span>
                 <h3>Iqraa Medical Complex</h3>
@@ -149,7 +149,7 @@ export default function SurgicalOncologistLahorePage() {
             }))
           })}}
         />
-        <section className="section faq-section">
+        <section className="section faq-section surgical-faq-section">
           <div className="container">
             <div className="premium-section-head">
               <div className="eyebrow">Patient information</div>
@@ -166,14 +166,14 @@ export default function SurgicalOncologistLahorePage() {
           </div>
         </section>
 
-        <section className="section section-white">
+        <section className="section section-white surgical-related-section">
           <div className="container">
             <div className="premium-section-head">
               <div className="eyebrow">Explore related information</div>
               <h2>More about surgical care</h2>
               <p>Read more about the consultation process and related areas of care.</p>
             </div>
-            <div className="approach-grid">
+            <div className="approach-grid surgical-related-grid">
               <article><h3>Surgical oncology</h3><p>Overview of surgical oncology services and patient information.</p><Link className="under-link" href="/specialties/surgical-oncology">Explore surgical oncology ↗</Link></article>
               <article><h3>Preparing for consultation</h3><p>Practical guidance on organising your medical records and questions.</p><Link className="under-link" href="/blog/prepare-for-surgical-consultation">Read the patient guide ↗</Link></article>
               <article><h3>Clinic locations</h3><p>Find the clinic details and appointment contact information.</p><Link className="under-link" href="/clinics">View clinic locations ↗</Link></article>
