@@ -199,16 +199,36 @@ export function generateStaticParams() {
   return Object.keys(articles).map((slug) => ({ slug }));
 }
 
+const articleSeoTitles: Record<string, string> = {
+  "breast-self-assessment": "Breast Awareness & Self-Assessment Guide | Lahore",
+  "surgical-oncology-consultation": "Surgical Oncology Consultation: Patient Guide | Lahore",
+  "thyroid-nodules-assessment": "Thyroid Nodule Assessment & Tests | Patient Guide",
+  "colorectal-consultation-preparation": "Preparing for a Colorectal Consultation | Patient Guide",
+  "when-to-have-a-hernia-assessed": "When to Have a Hernia Assessed | Patient Guide",
+  "prepare-for-surgical-consultation": "What to Bring to a Surgical Consultation | Checklist"
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const article = articles[slug];
-  if (!article) return { title: "Patient Education Blog" };
+  if (!article) return { title: "Patient Education Blog | Dr. Zain Tayyab Abbas" };
+  const title = articleSeoTitles[slug] || article.title + " | Dr. Zain Tayyab Abbas";
   return {
-    title: slug === "breast-self-assessment" ? "Breast Self-Assessment Guide" : slug === "surgical-oncology-consultation" ? "Surgical Oncology Consultation" : slug === "thyroid-nodules-assessment" ? "Thyroid Nodule Tests & Biopsy" : slug === "colorectal-consultation-preparation" ? "Colorectal Consultation Prep" : slug === "prepare-for-surgical-consultation" ? "Surgical Consultation Checklist" : slug === "when-to-have-a-hernia-assessed" ? "When to Assess a Hernia" : article.title,
+    title,
     description: article.excerpt,
     alternates: { canonical: "/blog/" + slug },
-    openGraph: { title: article.title, description: article.excerpt, type: "article", images: article.cover ? [{ url: article.cover, alt: article.title }] : undefined },
-    twitter: { card: "summary_large_image", title: article.title, description: article.excerpt, images: article.cover ? [article.cover] : undefined }
+    openGraph: {
+      title,
+      description: article.excerpt,
+      type: "article",
+      images: article.cover ? [{ url: article.cover, alt: article.title }] : undefined
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: article.excerpt,
+      images: article.cover ? [article.cover] : undefined
+    }
   };
 }
 
@@ -222,7 +242,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     <div className="container blog-article-wrap">
       <nav className="blog-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/blog">Blog</Link><span>/</span><span>{article.category}</span></nav>
 {article.cover && <figure className="blog-article-cover"><img src={article.cover} alt={article.title + " – Dr. Zain Tayyab Abbas patient guide"} width="1600" height="900" fetchPriority="high"/><figcaption>{article.title} · Patient education by Dr. Zain Tayyab Abbas</figcaption></figure>}
-      <header className="blog-article-header"><span className="eyebrow">{article.category} · PATIENT EDUCATION</span><h1>{article.title}</h1><p>{article.excerpt}</p><div className="blog-article-byline">Patient education <span>•</span> Prepared for clinical review <span>•</span> General patient education</div></header>
+      <header className="blog-article-header"><span className="eyebrow">{article.category} · PATIENT EDUCATION</span><h1>{article.title}</h1><p>{article.excerpt}</p><div className="blog-article-byline">Patient education <span>•</span> General health information <span>•</span> Lahore</div></header>
       <article className="blog-article-content">
         <p className="blog-article-lead">{article.intro}</p>
         {article.sections.map((section) => <section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs?.map((p) => <p key={p}>{p.split(/(\[[^\]]+\]\([^\)]+\))/g).map((part) => { const match = part.match(/^\[([^\]]+)\]\(([^\)]+)\)$/); return match ? <Link key={part} href={match[2]}>{match[1]}</Link> : part; })}</p>)}{section.bullets && <ul>{section.bullets.map((item) => <li key={item}>{item}</li>)}</ul>}{section.table && <div className="blog-comparison-table-wrap"><table className="blog-comparison-table"><thead><tr>{section.table.headers.map((head) => <th key={head} scope="col">{head}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{cell}</td>)}</tr>)}</tbody></table></div>}</section>)}
