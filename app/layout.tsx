@@ -25,12 +25,14 @@ export const metadata: Metadata = {
     description:
       "Surgical Oncology, General Surgery and specialist consultation information in Lahore, Pakistan, with online consultation enquiries for overseas patients.",
     url: "https://drzaintayyab.com",
+    images: [{ url: "/images/IMG-20261126-WA0024.jpg", alt: "Dr. Zain Tayyab Abbas in green surgical scrubs" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Dr. Zain Tayyab Abbas | Surgical Oncologist in Lahore",
     description:
       "Explore surgical consultation services, clinic appointments and online consultation enquiries.",
+    images: ["/images/IMG-20261126-WA0024.jpg"],
   },
   robots: { index: true, follow: true },
 };
@@ -44,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         "@id": "https://drzaintayyab.com/#physician",
         name: "Dr. Zain Tayyab Abbas",
         description: "Lahore-based surgeon with FCPS General Surgery and fellowship training in Surgical Oncology and Advanced Laparoscopic Surgery.",
-        image: "https://drzaintayyab.com/images/dr-zain-tayyab-abbas-main.webp",
+        image: "https://drzaintayyab.com/images/IMG-20261126-WA0024.jpg",
         medicalSpecialty: "https://schema.org/Surgical",
         jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
         knowsAbout: ["General Surgery", "Surgical Oncology", "Advanced Laparoscopic Surgery"],
