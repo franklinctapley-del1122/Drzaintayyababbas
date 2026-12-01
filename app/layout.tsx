@@ -7,6 +7,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  verification: { google: "lE7cpOJf0fQ-GcQuwCliavVz6EJC9HgBzHjZEZgl00s" },
   metadataBase: new URL("https://drzaintayyab.com"),
   title: {
     default: "Dr. Zain Tayyab Abbas | Surgical Oncologist in Lahore",
