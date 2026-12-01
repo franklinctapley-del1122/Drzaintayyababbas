@@ -20,7 +20,7 @@ export default function HeroBanner(){
   },[]);
   return <section className="home-hero premium-hero reference-hero">
     <div className="reference-hero-image" aria-label="Clinic and surgical oncology photographs">
-      {slides.map((slide,index)=><Image key={slide.src} className={`hero-banner-slide hero-banner-slide-${index+1} ${index===active?"is-active":""}`} src={slide.src} alt={slide.alt} fill sizes="100vw" priority={index===0} loading={index===0?"eager":"lazy"} quality={78} style={{objectFit:"cover",objectPosition:"center 42%",transform:index===1?"scaleX(-1)":undefined}}/>)}
+      {slides.map((slide,index)=><Image key={slide.src} className={`hero-banner-slide hero-banner-slide-${index+1} ${index===active?"is-active":""}`} src={slide.src} alt={slide.alt} fill sizes="100vw" priority={index===0} loading={index===0?"eager":"lazy"} quality={78} style={{objectFit:"cover",objectPosition:"center 42%",transform:index===0?"scaleX(-1)":undefined}}/>)}
     </div>
     <div className="container reference-hero-inner"><div className="hero-copy">
       <div className="eyebrow">Dr. Zain Tayyab Abbas · Lahore</div>
