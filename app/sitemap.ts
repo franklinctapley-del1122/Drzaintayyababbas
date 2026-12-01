@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://dr-zain-tayyab-abbas.vercel.app";
+  const base = "https://drzaintayyab.com";
   const paths = [
     "",
     "/surgical-oncologist-in-lahore",
+    "/online-consultation",
     "/blog",
     "/blog/surgical-oncology-consultation",
     "/blog/breast-self-assessment",
@@ -39,6 +40,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return paths.map((path) => ({
     url: base + path,
     changeFrequency: path === "" ? "weekly" : "monthly",
-    priority: path === "" ? 1 : path.startsWith("/specialties/") ? 0.8 : 0.7,
+    priority: path === "" ? 1 : path === "/online-consultation" ? 0.9 : path.startsWith("/specialties/") ? 0.8 : 0.7,
   }));
 }
