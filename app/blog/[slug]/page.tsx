@@ -53,7 +53,7 @@ const articles: Record<string, Article> = {
       {label:"American Cancer Society – Getting ready for cancer surgery",url:"https://www.cancer.org/cancer/treatment-types/surgery/getting-ready-for-cancer-surgery.html"},
       {label:"American Cancer Society – Questions to ask about treatment",url:"https://www.cancer.org/cancer/making-treatment-decisions/questions-to-ask-about-treatment.html"}
     ],
-    related: ["/specialties/surgical-oncology","/clinics","/contact","/blog/prepare-for-surgical-consultation"]
+    related: ["/specialties/surgical-oncology","/blog/prepare-for-surgical-consultation","/appointment-booking","/contact"]
   },
   "thyroid-nodules-assessment": {
     title: "Thyroid Nodules: A Patient-Friendly Guide to Investigations",
@@ -96,7 +96,7 @@ const articles: Record<string, Article> = {
       {label:"NICE – Thyroid disease: assessment and management",url:"https://www.nice.org.uk/guidance/ng145/chapter/recommendations"},
       {label:"NIDDK – Thyroid tests",url:"https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid"}
     ],
-    related: ["/specialties/endocrine-surgery","/specialties/thyroid-cancer-information","/clinics","/contact"]
+    related: ["/specialties/endocrine-surgery","/specialties/thyroid-cancer-information","/appointment-booking","/contact"]
   },
   "colorectal-consultation-preparation": {
     title: "Preparing for a Colorectal Specialist Appointment",
@@ -109,8 +109,8 @@ const articles: Record<string, Article> = {
       { heading: "What may be discussed?", paragraphs: ["The clinician may review the symptoms, examination findings and test results, then explain whether further investigation or another specialist opinion is needed. If a condition requiring surgery is identified, the purpose, possible approaches, risks and recovery considerations should be discussed in relation to the individual case."] },
       { heading: "Questions to ask", paragraphs: [], bullets: ["What do my endoscopy and pathology results show?", "Do I need additional imaging or tests?", "What are the possible management options?", "What symptoms should lead me to seek urgent care?", "When should I expect follow-up?"] }
     ],
-    sources: [{label:"NHS – Bowel cancer",url:"https://www.nhs.uk/conditions/bowel-cancer/"}],
-    related: ["/specialties/colorectal-cancer-consultation","/specialties/surgical-oncology","/clinics"]
+    sources: [{label:"NHS – Bowel cancer symptoms",url:"https://www.nhs.uk/conditions/bowel-cancer/symptoms/"}],
+    related: ["/specialties/colorectal-cancer-consultation","/specialties/surgical-oncology","/blog/surgical-oncology-consultation","/appointment-booking"]
   },
   "when-to-have-a-hernia-assessed": {
     title: "When Should a Hernia Be Assessed by a Surgeon?",
@@ -124,7 +124,7 @@ const articles: Record<string, Article> = {
       { heading: "What to bring to a consultation", bullets: ["Previous ultrasound or CT reports", "Previous abdominal or hernia operation notes", "Current medicines and allergies", "A note of when the bulge appears and what makes it worse", "Relevant medical conditions"], paragraphs: ["Not every hernia requires immediate surgery. Monitoring or repair may be discussed depending on the hernia type, symptoms, health and clinical findings."] }
     ],
     sources: [{label:"NHS – Hernia",url:"https://www.nhs.uk/conditions/hernia/"},{label:"NIDDK – Inguinal hernia",url:"https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"}],
-    related: ["/specialties/hernia-information","/specialties/general-surgery","/clinics"]
+    related: ["/specialties/hernia-information","/specialties/general-surgery","/blog/prepare-for-surgical-consultation","/appointment-booking"]
   },
   "prepare-for-surgical-consultation": {
     title: "What to Bring to Your Consultation",
@@ -138,7 +138,7 @@ const articles: Record<string, Article> = {
       { heading: "Confirm clinic details before travelling", paragraphs: ["Contact the clinic to confirm the appointment time, location and any specific instructions. Clinic schedules can change, so check before setting out."] }
     ],
     sources: [{label:"NHS – Preparing for an appointment",url:"https://www.nhs.uk/nhs-services/gps/"}],
-    related: ["/clinics","/contact","/specialties/surgical-oncology"]
+    related: ["/appointment-booking","/specialties/surgical-oncology","/clinics","/contact"]
   },
 
   "breast-self-assessment": {
@@ -191,7 +191,7 @@ const articles: Record<string, Article> = {
       {label:"NHS - How to check your breasts or chest",url:"https://www.nhs.uk/tests-and-treatments/how-to-check-your-breasts-or-chest/"},
       {label:"Pakistan National Cancer Screening and Early Diagnosis Guidelines",url:"https://www.iccp-portal.org/sites/default/files/2026-04/National_Cancer_Screening_Guidelines_2024_1%20%281%29.pdf"},
     ],
-    related: ["/blog/breast-self-assessment","/specialties/breast-cancer-consultation","/specialties/surgical-oncology","/contact"]
+    related: ["/specialties/breast-cancer-consultation","/specialties/surgical-oncology","/blog/surgical-oncology-consultation","/appointment-booking"]
   },
 };
 
@@ -250,7 +250,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         {article.faqs && <section className="blog-faq-section"><h2>Frequently asked questions</h2>{article.faqs.map((faq) => <details className="blog-faq-item" key={faq.question}><summary><span>{faq.question}</span><span className="blog-faq-toggle" aria-hidden="true">+</span></summary><div className="blog-faq-answer"><p>{faq.answer}</p></div></details>)}</section>}
         <section className="blog-source-list"><h2>Further reading</h2><p>These external resources provide additional general information. They do not replace individual medical advice.</p><ul>{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>)}</ul></section>
         <p className="blog-medical-note"><strong>Medical note:</strong> This article is general patient education and has not been represented as an individually reviewed diagnosis or treatment plan. It cannot replace assessment by a qualified healthcare professional. Seek urgent medical care for severe or rapidly worsening symptoms.</p>
-        <div className="blog-article-related"><h2>Related information</h2>{article.related.map((href) => <Link key={href} href={href}>{href === "/clinics" ? "Clinic locations" : href === "/contact" ? "Contact the clinic" : href === "/research" ? "Research and publications" : "Explore related information"} ↗</Link>)}</div>
+        <div className="blog-article-related"><h2>Related information</h2>{article.related.map((href) => <Link key={href} href={href}>{href === "/clinics" ? "Clinic locations" : href === "/contact" ? "Contact the clinic" : href === "/research" ? "Research and publications" : href === "/appointment-booking" ? "Appointment booking instructions" : href === "/specialties/surgical-oncology" ? "Surgical oncology consultation" : href === "/specialties/breast-cancer-consultation" ? "Breast cancer consultation" : href === "/specialties/endocrine-surgery" ? "Endocrine surgery consultation" : href === "/specialties/thyroid-cancer-information" ? "Thyroid cancer information" : href === "/specialties/colorectal-cancer-consultation" ? "Colorectal consultation" : href === "/specialties/hernia-information" ? "Hernia information" : href === "/specialties/general-surgery" ? "General surgery" : href === "/blog/prepare-for-surgical-consultation" ? "Surgical consultation checklist" : href === "/blog/surgical-oncology-consultation" ? "Surgical oncology patient guide" : "Explore related information"} ↗</Link>)}</div>
       </article>
       <div className="blog-back-link"><Link href="/blog">← Back to all patient guides</Link></div>
     </div>
