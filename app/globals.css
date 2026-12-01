@@ -1670,3 +1670,59 @@ html,body{overflow-x:clip!important}
  .contact-info-panel{padding:24px 21px}
  .contact-visual-section .contact-box{padding:23px 20px}
 }
+
+
+/* Specialty detail pages: clear heading hierarchy and refined patient-first layout */
+.specialty-detail-section{background:#f3f6fa!important;padding:64px 0 76px}
+.specialty-detail-grid{grid-template-columns:minmax(0,1fr) 340px!important;gap:34px!important;align-items:start!important}
+.specialty-article{max-width:none!important;background:#fff;border:1px solid #e3eaf1;border-radius:18px;padding:clamp(26px,4vw,54px);box-shadow:0 16px 44px rgba(18,63,121,.07)}
+.specialty-article-kicker{display:flex;align-items:center;gap:9px;margin:0 0 18px;color:#147c86;font-size:11px;font-weight:800;letter-spacing:1.8px}
+.specialty-article-kicker span{color:#c39a55}
+.specialty-article h2.specialty-section-title,
+.specialty-article>h2{display:block;margin:46px 0 19px;padding:0 0 13px;border-bottom:1px solid #e4ebf1;color:#153b63;font-size:clamp(25px,2.4vw,32px);font-weight:750;line-height:1.2;letter-spacing:-.7px}
+.specialty-article h2:first-of-type{margin-top:0}
+.specialty-article h3{margin:28px 0 10px;color:#167b83;font-size:clamp(18px,1.6vw,22px);font-weight:700;line-height:1.35;letter-spacing:-.25px}
+.specialty-article h4{margin:22px 0 8px;color:#294c6d;font-size:17px;font-weight:700;line-height:1.4}
+.specialty-article p,.specialty-article li{color:#53677b;font-size:15px;line-height:1.85}
+.specialty-article p{margin:0 0 17px}
+.specialty-article ul{margin:10px 0 24px;padding-left:23px}
+.specialty-article li{padding:4px 0 4px 4px}
+.specialty-article li::marker{color:#16858b}
+.specialty-article a:not(.button){color:#126f91;font-weight:650;text-decoration:underline;text-decoration-color:#b9d5df;text-underline-offset:3px}
+.specialty-article a:not(.button):hover{color:#0b496d;text-decoration-color:#0b496d}
+.specialty-article>div:has(>h3){margin:0 0 20px}
+.specialty-article .small-note{margin-top:28px;padding:16px 18px;background:#f4f7fa;border-left:3px solid #d1a65d;border-radius:0 8px 8px 0;color:#627589;font-size:12px}
+.specialty-appointment-card{position:sticky;top:24px;padding:30px!important;background:#153f68!important;color:#fff;border:0!important;border-radius:16px;box-shadow:0 18px 42px rgba(13,48,80,.17)!important}
+.specialty-appointment-card .clinic-index{color:#b9dce6!important;font-size:10px;letter-spacing:1.8px;font-weight:800}
+.specialty-appointment-card h3{margin:15px 0 12px!important;color:#fff!important;font-size:25px!important;line-height:1.2}
+.specialty-appointment-card p{color:#e0eaf2!important;font-size:13px!important;line-height:1.75}
+.specialty-appointment-card strong{display:block;color:#fff;font-size:14px;margin-bottom:10px}
+.specialty-appointment-card hr{border-color:#ffffff35!important}
+.specialty-appointment-card .button{display:flex;justify-content:center;width:100%;margin:18px 0;padding:14px 16px;background:#fff;color:#153f68;border-radius:8px;font-weight:750}
+.specialty-appointment-card .under-link{display:inline-block;color:#d6eaf0;margin-top:12px;font-weight:700}
+.specialty-faq-section{background:#edf3f8!important;padding:68px 0 78px}
+.specialty-faq-section .container{max-width:1040px}
+.specialty-faq-section .eyebrow{color:#147c86;font-size:11px;font-weight:800;letter-spacing:1.8px}
+.specialty-faq-section h2{max-width:760px;margin:12px 0 30px;color:#153b63;font-size:clamp(30px,4vw,46px);font-weight:750;line-height:1.13;letter-spacing:-1px}
+.specialty-faq-section .faq-list{max-width:none;border-top:1px solid #d4e0e9}
+.specialty-faq-section .faq-list details{padding:0 20px;background:#fff;border:1px solid #dce6ee;border-top:0}
+.specialty-faq-section .faq-list details:first-child{border-top:1px solid #dce6ee;border-radius:10px 10px 0 0}
+.specialty-faq-section .faq-list details:last-child{border-radius:0 0 10px 10px}
+.specialty-faq-section .faq-list summary{min-height:70px;padding:18px 0;color:#1b4266;font-size:16px;font-weight:700}
+.specialty-faq-section .faq-list details p{max-width:850px;padding:0 0 20px;color:#566c80;font-size:14px;line-height:1.8}
+@media(max-width:900px){
+ .specialty-detail-grid{grid-template-columns:minmax(0,1fr)!important}
+ .specialty-appointment-card{position:relative;top:auto;order:-1}
+}
+@media(max-width:640px){
+ .specialty-detail-section{padding:32px 0 42px}
+ .specialty-article{padding:23px 19px;border-radius:12px}
+ .specialty-article h2.specialty-section-title,.specialty-article>h2{font-size:25px;margin:34px 0 15px}
+ .specialty-article h3{font-size:19px;margin:23px 0 8px}
+ .specialty-article h4{font-size:16px}
+ .specialty-article p,.specialty-article li{font-size:14px;line-height:1.78}
+ .specialty-appointment-card{padding:24px!important}
+ .specialty-faq-section{padding:44px 0 50px}
+ .specialty-faq-section .faq-list details{padding:0 14px}
+ .specialty-faq-section .faq-list summary{font-size:14px;min-height:64px}
+}
