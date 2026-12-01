@@ -35,9 +35,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "Physician",
     "@id": "https://drzaintayyab.com/#physician",
     name: "Dr. Zain Tayyab Abbas",
+    description: "Lahore-based surgeon with FCPS General Surgery and fellowship training in Surgical Oncology and Advanced Laparoscopic Surgery.",
+    image: "https://drzaintayyab.com/images/dr-zain-tayyab-abbas-main.webp",
     jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
     medicalSpecialty: ["Surgical Oncology", "General Surgery"],
-    knowsAbout: ["Advanced laparoscopic surgery"],
+    knowsAbout: ["General Surgery", "Surgical Oncology", "Advanced Laparoscopic Surgery"],
+    hasCredential: [
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "MBBS", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "University College of Medicine and Dentistry, Lahore" } },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "FCPS (General Surgery)", "recognizedBy": { "@type": "Organization", "name": "College of Physicians and Surgeons Pakistan" } },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "Fellowship in Surgical Oncology", "recognizedBy": { "@type": "Hospital", "name": "Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore" } },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "Fellowship in Advanced Laparoscopic Surgery" }
+    ],
     alumniOf: [
       "University College of Medicine and Dentistry, Lahore",
       "College of Physicians and Surgeons Pakistan",
