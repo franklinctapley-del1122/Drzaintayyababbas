@@ -28,14 +28,14 @@ const blogSchema = {
   "@type": "Blog",
   name: "Patient Education Blog | Dr. Zain Tayyab Abbas",
   description: "General patient education about surgical oncology, breast health, endocrine surgery and general surgical conditions.",
-  url: "https://dr-zain-tayyab-abbas.vercel.app/blog",
+  url: "https://drzaintayyab.com/blog",
   inLanguage: "en",
   publisher: { "@type": "Organization", name: "Dr. Zain Tayyab Abbas - Patient Education" },
   blogPost: articles.map((article) => ({
     "@type": "BlogPosting",
     headline: article.title,
     description: article.excerpt,
-    url: "https://dr-zain-tayyab-abbas.vercel.app" + article.href
+    url: "https://drzaintayyab.com" + article.href
   }))
 };
 
@@ -43,8 +43,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://dr-zain-tayyab-abbas.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Patient Education Blog", item: "https://dr-zain-tayyab-abbas.vercel.app/blog" }
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://drzaintayyab.com/" },
+    { "@type": "ListItem", position: 2, name: "Patient Education Blog", item: "https://drzaintayyab.com/blog" }
   ]
 };
 
