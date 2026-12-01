@@ -183,30 +183,48 @@ const services: Record<string, Service> = {
   },
   "general-surgery": {
     title: "General Surgery",
-    short: "General surgery consultation in Lahore",
-    intro: "General surgery covers the assessment and operative management of a range of conditions involving the abdomen, digestive system, abdominal wall and soft tissues. A consultation helps clarify the problem, review investigations and discuss whether surgery or another pathway may be appropriate.",
-    context: "Dr. Zain Tayyab Abbas holds FCPS in General Surgery. His CV documents experience in elective and emergency general surgical care, including hernia repair, appendectomy, cholecystectomy, laparotomy, wound debridement and post-operative management.",
+    short: "General surgery consultation in Lahore for abdominal, hernia, gallbladder, appendix and soft tissue concerns, with review of investigations and treatment options",
+    intro: "General surgery consultation helps assess a range of conditions involving the abdomen, digestive system, abdominal wall and soft tissues. Dr. Zain Tayyab Abbas provides General Surgery consultation in Lahore. Patients may seek an opinion about a hernia, gallbladder or appendix problem, abdominal symptoms, a wound concern or another condition that may need surgical assessment. The consultation reviews symptoms, examination findings, medical history and relevant investigations before discussing whether surgery, further tests, observation or another referral may be appropriate.",
+    context: "Dr. Zain Tayyab Abbas holds FCPS in General Surgery. His CV documents experience in elective and emergency general surgical care, including hernia repair, appendectomy, cholecystectomy, laparotomy, wound debridement and post-operative management. The specific treatment or operation recommended for an individual patient depends on the diagnosis, clinical findings, health status and available facilities.",
     topics: [
-      ["Abdominal and digestive surgical concerns", "Abdominal pain and digestive symptoms can have many causes. The history, examination and relevant investigations help determine whether a surgical opinion or further assessment is needed."],
-      ["Hernia assessment", "A hernia occurs when tissue pushes through a weakened area in the surrounding muscle or connective tissue. Assessment considers the site, symptoms, examination and risk of complications."],
-      ["Gallbladder and appendix conditions", "Gallstones, gallbladder inflammation and appendicitis may require medical or surgical assessment. The appropriate pathway depends on symptoms, examination and investigation results."],
-      ["Wound care and post-operative review", "Wound concerns and recovery after an operation should be assessed in context, including the type of procedure, healing progress, symptoms and any signs of infection."]
+      ["Abdominal and digestive surgical concerns", "Abdominal pain, swelling, vomiting and changes in bowel habits can have many causes, some of which are not surgical. Assessment begins with the history and examination and may include blood tests, ultrasound, CT or other investigations. The urgency and next steps depend on the symptoms and findings. Sudden severe or rapidly worsening symptoms should be assessed urgently rather than waiting for a routine appointment."],
+      ["Hernia assessment and treatment discussion", "A hernia occurs when tissue pushes through a weak area in the surrounding muscle or connective tissue. It may appear as a bulge that becomes more noticeable when standing, coughing or straining. Assessment considers the hernia's location, size, symptoms, examination findings and the patient's health. Some hernias may be monitored, while others may need repair. A suddenly painful, firm or stuck bulge, particularly with vomiting or abdominal swelling, needs urgent medical assessment."],
+      ["Gallbladder and gallstone concerns", "Gallstones may be found incidentally or cause episodes of abdominal pain. Ultrasound is commonly used to look for gallstones, and blood tests may be requested when inflammation or bile duct problems are suspected. Not every gallstone requires surgery. If symptoms or complications make treatment necessary, the surgeon can discuss the options and whether gallbladder removal may be appropriate. Severe pain, fever, repeated vomiting or yellowing of the skin or eyes requires urgent medical assessment."],
+      ["Appendix and suspected appendicitis", "Appendicitis can cause abdominal pain that may worsen and move towards the lower right side, although symptoms vary and other conditions can cause similar pain. Assessment may include examination, blood tests and imaging. Suspected appendicitis needs prompt medical evaluation because delay can lead to complications. Severe or worsening abdominal pain should not wait for a routine clinic appointment."],
+      ["Wound care and post-operative review", "A surgical wound should be assessed in the context of the operation and stage of healing. Increasing redness, swelling, worsening pain, discharge, fever or wound separation may indicate a problem and should be reviewed promptly. Post-operative advice about dressing changes, bathing, activity and follow-up depends on the procedure and the treating team's instructions."],
+      ["Open and minimally invasive surgical approaches", "Some general surgical procedures may be performed laparoscopically, while others require an open operation. The approach depends on the condition, anatomy, previous surgery, inflammation, patient health and operative findings. A minimally invasive approach is not suitable in every case, and the safest plan should take priority over incision size."],
+      ["Elective and emergency surgical assessment", "Some conditions can be assessed in a planned clinic appointment, while others need urgent or emergency care. Severe or rapidly worsening abdominal pain, persistent vomiting, fainting, significant bleeding, fever with worsening abdominal symptoms, or a painful hernia that cannot be reduced are warning signs. If these occur, seek urgent medical care instead of waiting for a scheduled consultation."]
     ],
-    preparation: ["Previous consultation notes and discharge summaries", "Ultrasound, CT or other imaging reports", "Blood test results and relevant investigation reports", "Previous operation details, if applicable", "Current medicines, allergies and relevant medical history"],
-    uniqueTitle: "Know when a problem needs urgent assessment",
-    uniqueText: "Some surgical symptoms can worsen quickly. Severe or rapidly worsening abdominal pain, fainting, persistent vomiting, significant bleeding, or a painful hernia with vomiting or abdominal swelling should not wait for a routine appointment. Seek urgent medical assessment.",
-    related: ["laparoscopic-surgery", "surgical-oncology", "endocrine-surgery", "clinics"],
+    preparation: [
+      "Previous consultation notes, referral letters and hospital discharge summaries",
+      "Ultrasound, CT or other relevant imaging reports and original images",
+      "Blood test results and other investigations already performed",
+      "Previous operation notes and details of any implants or mesh, if applicable",
+      "Current medicines, supplements, allergies and relevant medical conditions",
+      "A short note describing symptoms, when they started and what makes them better or worse"
+    ],
+    uniqueTitle: "When a general surgery concern needs urgent attention",
+    uniqueText: "Some symptoms should not wait for a routine appointment. Seek urgent medical assessment for sudden severe or rapidly worsening abdominal pain, persistent vomiting, fainting, significant bleeding, fever with worsening abdominal symptoms, or a hernia bulge that becomes painful, firm or stuck. Yellowing of the eyes or skin with abdominal pain also needs prompt assessment. This page cannot determine the cause of symptoms or replace emergency evaluation.",
+    related: ["laparoscopic-surgery", "hernia-information", "gallbladder-surgery-information", "surgical-oncology", "endocrine-surgery", "clinics"],
+    sources: [
+      ["NHS: Appendicitis", "https://www.nhs.uk/conditions/appendicitis/"],
+      ["NHS: Gallstones", "https://www.nhs.uk/conditions/gallstones/"],
+      ["NHS: Hernia", "https://www.nhs.uk/conditions/hernia/"]
+    ],
     faqs: [
-      ["What conditions does general surgery cover?", "General surgery includes assessment of several conditions involving the abdomen, digestive tract, abdominal wall and soft tissues. The exact scope of an appointment depends on the symptoms and referral."],
-      ["When should abdominal pain be assessed by a surgeon?", "Persistent, severe or worsening abdominal pain needs prompt medical assessment. Sudden severe pain or pain with fainting, fever, repeated vomiting or bleeding may require urgent care."],
-      ["What is a hernia?", "A hernia occurs when tissue pushes through a weak area in the muscle or connective tissue. A clinician assesses its location, symptoms and whether treatment or surgery should be considered."],
-      ["Do all gallstones require surgery?", "No. Management depends on symptoms, complications, imaging and the patient's overall health. A clinician can explain whether observation, further assessment or surgery is appropriate."],
-      ["What should I bring to a general surgery consultation?", "Bring previous medical notes, imaging and laboratory reports, operation records if relevant, and a list of medicines and allergies."],
-      ["What is laparotomy?", "Laparotomy is an operation that uses an incision in the abdominal wall to access the abdominal cavity. Whether it is needed depends on the condition being treated."],
-      ["When should I seek emergency care instead of waiting for an appointment?", "Seek urgent care for severe or rapidly worsening pain, persistent vomiting, fainting, major bleeding, breathing difficulty or other serious acute symptoms. Do not wait for a routine clinic appointment in an emergency."],
-      ["How do I arrange a general surgery appointment in Lahore?", "Contact the clinic through the appointment WhatsApp link to confirm the current schedule, location and availability."]
+      ["What conditions does a general surgeon assess?", "General surgery covers a range of conditions involving the abdomen, digestive system, abdominal wall and soft tissues. The exact scope of an appointment depends on the symptoms, examination and referral."],
+      ["When should abdominal pain be assessed by a surgeon?", "Persistent or worsening abdominal pain should be assessed by a healthcare professional. Sudden severe pain, pain with repeated vomiting, fainting, fever or bleeding may require urgent medical care."],
+      ["What is a hernia?", "A hernia occurs when tissue pushes through a weak area in muscle or connective tissue. A clinician assesses its location, symptoms and whether monitoring or repair should be discussed."],
+      ["Do all hernias need surgery?", "Not every hernia requires immediate surgery. The decision depends on the hernia type, symptoms, risk of complications and the patient's overall health. A painful stuck hernia or one associated with vomiting needs urgent assessment."],
+      ["Do all gallstones require gallbladder surgery?", "No. Gallstones that cause no symptoms may not need treatment. Management depends on symptoms, complications, ultrasound findings and the patient's health."],
+      ["What are the warning signs of appendicitis?", "Appendicitis may cause abdominal pain that worsens or moves to the lower right side, sometimes with nausea, vomiting or fever. Symptoms can vary, and other conditions can look similar, so suspected appendicitis needs prompt medical assessment."],
+      ["What is laparotomy?", "Laparotomy is an operation that uses an incision in the abdominal wall to access the abdominal cavity. Whether it is needed depends on the condition and the safest surgical approach."],
+      ["Can general surgery be performed laparoscopically?", "Some procedures, such as selected gallbladder, appendix and hernia operations, may be performed laparoscopically. Suitability depends on the diagnosis, anatomy, previous operations, patient health and surgical assessment."],
+      ["What should I bring to a general surgery consultation?", "Bring previous medical notes, imaging and laboratory reports, operation records if relevant, a list of medicines and allergies, and a note of your symptoms."],
+      ["How can I arrange a general surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
+
   "laparoscopic-surgery": {
     title: "Advanced Laparoscopic Surgery",
     short: "Consultation in Lahore about minimally invasive surgical options for selected abdominal conditions, including gallbladder, appendix and hernia concerns",
