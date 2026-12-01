@@ -26,7 +26,7 @@ export default function ServicesCarousel(){
               <Link href={service.href} aria-label={`Read about ${service.title} consultation in Lahore`}>Explore {service.title} <span aria-hidden="true">↗</span></Link>
             </div>
             <div className="service-stack-image">
-              <img src={service.image} alt={service.alt} loading={index===0?"eager":"lazy"} decoding="async"/>
+              <img src={service.image} alt={service.alt} width={1200} height={900} loading={index===0?"eager":"lazy"} fetchPriority={index===0?"high":"auto"} decoding="async"/>
               <span aria-hidden="true">{service.number}</span>
             </div>
           </article>
