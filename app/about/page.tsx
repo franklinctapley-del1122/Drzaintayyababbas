@@ -12,20 +12,20 @@ export const metadata = {
 export default function About() {
   return (
     <Shell>
-      <main>
+      <main className="about-premium">
         <PageHero eyebrow="Meet your surgeon" title="About Dr. Zain Tayyab Abbas" lead="MBBS · FCPS (General Surgery) · Fellowship in Surgical Oncology · Fellowship in Advanced Laparoscopic Surgery" />
-        <section className="section section-white">
-          <div className="container profile-grid">
-            <div className="profile-image">
+        <section className="section section-white about-profile-section">
+          <div className="container profile-grid about-profile-grid">
+            <div className="profile-image about-profile-image">
               <Image src="/images/dr-zain-tayyab-abbas-main.webp" alt="Dr. Zain Tayyab Abbas, specialist surgeon in Lahore" fill sizes="(max-width: 800px) 100vw, 40vw" style={{ objectFit: "cover", objectPosition: "center 22%" }} />
             </div>
             <div>
-              <div className="eyebrow">Meet Dr. Zain Tayyab Abbas</div>
+              <div className="eyebrow">Professional profile</div>
               <h2>Specialist Surgeon in Lahore</h2>
               <p className="large-copy">Dr. Zain Tayyab Abbas is a Lahore-based surgeon providing consultations in Surgical Oncology, Endocrine Surgery, General Surgery and Advanced Laparoscopic Surgery. He holds an MBBS degree and FCPS in General Surgery, with fellowship training in Surgical Oncology and Advanced Laparoscopic Surgery.</p>
               <p>His specialist training in Surgical Oncology includes training at Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore. His clinical interests include the assessment and surgical management of breast, gastrointestinal and other cancer-related conditions, as well as common and complex general surgical problems.</p>
               <p>Dr. Abbas aims to help patients understand their condition, diagnostic findings and available treatment options. Each consultation is guided by the patient's symptoms, medical history and individual clinical needs.</p>
-              <div className="fact-list">
+              <div className="fact-list about-fact-list">
                 <div><span>Qualifications</span><strong>MBBS · FCPS (General Surgery)</strong></div>
                 <div><span>Specialist fellowships</span><strong>Surgical Oncology · Advanced Laparoscopic Surgery</strong></div>
                 <div><span>Consultation specialties</span><strong>Surgical Oncology · Endocrine Surgery · General Surgery</strong></div>
@@ -34,11 +34,11 @@ export default function About() {
             </div>
           </div>
         </section>
-        <section className="section">
+        <section className="section about-credentials-section">
           <div className="container">
             <div className="eyebrow">Qualifications & specialist training</div>
             <h2>Medical Qualifications</h2>
-            <div className="related-grid">
+            <div className="related-grid about-credential-grid">
               <article className="related-card"><strong>MBBS</strong><span>University College of Medicine and Dentistry, Lahore</span></article>
               <article className="related-card"><strong>FCPS (General Surgery)</strong><span>College of Physicians and Surgeons Pakistan</span></article>
               <article className="related-card"><strong>Fellowship in Surgical Oncology</strong><span>Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore</span></article>
@@ -46,11 +46,11 @@ export default function About() {
             </div>
           </div>
         </section>
-        <section className="section section-white">
+        <section className="section section-white about-specialties-section">
           <div className="container">
             <div className="eyebrow">Areas of consultation</div>
             <h2>Surgical Specialties</h2>
-            <div className="related-grid">
+            <div className="related-grid about-specialty-grid">
               <article className="related-card"><strong>Surgical Oncology</strong><span>Consultation for suspected or diagnosed cancers and cancer-related surgical conditions.</span></article>
               <article className="related-card"><strong>Breast Cancer Consultation</strong><span>Assessment of breast lumps, suspicious breast changes and breast cancer-related concerns.</span></article>
               <article className="related-card"><strong>Colorectal Cancer Consultation</strong><span>Surgical evaluation for conditions affecting the colon and rectum.</span></article>
@@ -62,7 +62,7 @@ export default function About() {
           </div>
         </section>
         <section className="section">
-          <div className="container two-col">
+          <div className="container two-col about-visit-grid">
             <div><div className="eyebrow">Patient-centred care</div><h2>A Clear and Individual Approach to Surgical Care</h2></div>
             <div>
               <p>Every patient and surgical condition is different. A consultation includes listening to the patient's concerns, reviewing relevant medical records and investigations, and discussing suitable next steps.</p>
@@ -70,12 +70,12 @@ export default function About() {
             </div>
           </div>
         </section>
-        <section className="section section-white">
+        <section className="section section-white about-visit-section">
           <div className="container two-col">
             <div><div className="eyebrow">Appointments in Lahore</div><h2>Visit Dr. Zain Tayyab Abbas</h2></div>
             <div>
               <p>Patients looking for a specialist surgeon in Lahore can contact the clinic to arrange a consultation in Johar Town or Valencia Town. Please confirm appointment availability and timings before visiting.</p>
-              <div className="fact-list">
+              <div className="fact-list about-visit-facts">
                 <div><span>Johar Town</span><strong>Iqraa Medical Complex · 5:00 PM – 8:00 PM</strong></div>
                 <div><span>Valencia Town</span><strong>Tayyab Medical & Dental Complex · 9:00 PM – 10:00 PM</strong></div>
                 <div><span>Appointments</span><strong>+92 370 5978093</strong></div>
