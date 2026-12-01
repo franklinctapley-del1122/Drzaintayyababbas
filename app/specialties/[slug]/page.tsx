@@ -603,12 +603,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
   const titles: Record<string, string> = {
-    "surgical-oncology": "Surgical Oncology in Lahore | Dr Zain Tayyab Abbas",
-    "breast-cancer-consultation": "Breast Cancer Consultation Lahore | Dr Zain Tayyab Abbas",
-    "colorectal-cancer-consultation": "Colorectal Cancer Consultation Lahore | Dr Zain Tayyab Abbas",
-    "endocrine-surgery": "Endocrine Surgery Consultation in Lahore | Dr Zain Tayyab Abbas",
-    "general-surgery": "General Surgeon in Lahore | Dr Zain Tayyab Abbas",
-    "laparoscopic-surgery": "Laparoscopic Surgery Lahore | Dr Zain Tayyab Abbas",
+    "surgical-oncology": "Surgical Oncology in Lahore",
+    "breast-cancer-consultation": "Breast Cancer Consultation Lahore",
+    "colorectal-cancer-consultation": "Colorectal Cancer Consultation Lahore",
+    "endocrine-surgery": "Endocrine Surgery Consultation in Lahore",
+    "general-surgery": "General Surgeon in Lahore",
+    "laparoscopic-surgery": "Laparoscopic Surgery Lahore",
     "gastric-cancer-information": "Stomach Cancer Information | Lahore Patient Guide",
     "thyroid-cancer-information": "Thyroid Cancer Information | Lahore Patient Guide",
     "ovarian-cancer-information": "Ovarian Cancer Information | Lahore Patient Guide",
@@ -620,7 +620,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "hernia-information": "Hernia Information | Lahore Patient Guide"
   };
   const description = service.short;
-  const title = titles[slug] ?? service.title + " in Lahore | Dr Zain Tayyab Abbas";
+  const title = titles[slug] ?? service.title + " in Lahore";
   const canonical = "https://drzaintayyab.com/specialties/" + slug;
   return {
     title,
