@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 export const wa="https://wa.me/923705978093";
-const links=[["Home","/"],["About","/about"],["Specialties","/specialties"],["Blog","/blog"],["Research","/research"],["Clinics","/clinics"],["Contact","/contact"]];
+const links=[["Home","/"],["About","/about"],["Specialties","/specialties"],["Blog","/blog"],["Research","/research"],["Clinics","/clinics"],["Contact","/contact"],["Book Appointment","/appointment-booking"]];
 const specialtyLinks=[["Surgical Oncology","/specialties/surgical-oncology"],["Breast Cancer Consultation","/specialties/breast-cancer-consultation"],["Colorectal Cancer Consultation","/specialties/colorectal-cancer-consultation"],["Endocrine Surgery","/specialties/endocrine-surgery"],["General Surgery","/specialties/general-surgery"],["Advanced Laparoscopy","/specialties/laparoscopic-surgery"],["Gastric Cancer Information","/specialties/gastric-cancer-information"],["Thyroid Cancer Information","/specialties/thyroid-cancer-information"],["Ovarian Cancer Information","/specialties/ovarian-cancer-information"],["Uterine Cancer Information","/specialties/uterine-cancer-information"],["Testicular Cancer Information","/specialties/testicular-cancer-information"],["Esophageal Cancer Information","/specialties/esophageal-cancer-information"],["Sarcoma Information","/specialties/sarcoma-information"],["Gallbladder Surgery Information","/specialties/gallbladder-surgery-information"],["Hernia Information","/specialties/hernia-information"]];
 export function Header(){
  const [menuOpen,setMenuOpen]=useState(false);
@@ -19,7 +19,7 @@ export function Header(){
   <div className="doctor-nav-row"><div className="container nav">
    <button className="mobile-menu-toggle" type="button" aria-label={menuOpen?"Close navigation":"Open navigation"} aria-expanded={menuOpen} onClick={()=>setMenuOpen(v=>!v)}><span></span><span></span><span></span></button>
    <nav className={menuOpen?"is-open":""} aria-label="Main navigation">{links.map(([n,u])=>n==="Specialties"?<div className="nav-dropdown" key={u}><div className="nav-dropdown-row"><Link className="nav-dropdown-trigger" href={u} onClick={()=>setMenuOpen(false)}>Cancer Care</Link><button type="button" className="mobile-submenu-toggle" aria-label="Toggle cancer care submenu" aria-expanded={specialtiesOpen} onClick={()=>setSpecialtiesOpen(v=>!v)}>⌄</button></div><div className={specialtiesOpen?"nav-dropdown-menu is-open":"nav-dropdown-menu"}><Link href={u} className="nav-dropdown-all" onClick={()=>setMenuOpen(false)}>All Services</Link>{specialtyLinks.map(([label,path])=><Link key={path} href={path} onClick={()=>setMenuOpen(false)}>{label}</Link>)}</div></div>:<Link key={u} href={u} onClick={()=>setMenuOpen(false)}>{n==="Clinics"?"Clinic Locations":n==="Blog"?"Blog":n}</Link>)}</nav>
-   <a className="button button-small nav-booking" href={wa}>Book Appointment</a>
+   <Link className="button button-small nav-booking" href="/appointment-booking">Book Appointment</Link>
   </div></div>
  </header>
  </>;
