@@ -3,8 +3,9 @@ import { Shell, PageHero, CTA } from "../components";
 
 export const metadata: Metadata = {
   title: "Clinical & Professional Gallery",
-  description: "A visual gallery of clinical environments and healthcare settings related to surgical care in Lahore.",
-  alternates: { canonical: "/gallery" },
+  description: "View the clinical and professional gallery associated with Dr. Zain Tayyab Abbas and surgical care in Lahore, Pakistan.",
+  openGraph: { title: "Clinical & Professional Gallery | Dr. Zain Tayyab Abbas", description: "Clinical and professional gallery associated with surgical care in Lahore.", url: "/gallery", type: "website" },
+  alternates: { canonical: "https://drzaintayyab.com/gallery" },
 };
 
 const images = [
