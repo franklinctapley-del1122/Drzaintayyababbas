@@ -5,7 +5,8 @@ import { Shell, PageHero, CTA } from "../components";
 export const metadata = {
   title: "About Dr. Zain Tayyab Abbas | Specialist Surgeon in Lahore",
   description: "Meet Dr. Zain Tayyab Abbas, FCPS General Surgeon in Lahore, with fellowships in Surgical Oncology and Advanced Laparoscopic Surgery. Book a consultation.",
-  alternates: { canonical: "/about" },
+  openGraph: { title: "About Dr. Zain Tayyab Abbas | Surgeon in Lahore", description: "Professional profile, qualifications and specialist training of Dr. Zain Tayyab Abbas in Lahore, Pakistan.", url: "/about", type: "profile", images: [{ url: "/images/dr-zain-tayyab-abbas-main.webp", width: 1200, height: 630, alt: "Dr. Zain Tayyab Abbas" }] },
+  alternates: { canonical: "https://drzaintayyab.com/about" },
 };
 
 export default function About() {
