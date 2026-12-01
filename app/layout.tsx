@@ -46,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         description: "Lahore-based surgeon with FCPS General Surgery and fellowship training in Surgical Oncology and Advanced Laparoscopic Surgery.",
         image: "https://drzaintayyab.com/images/dr-zain-tayyab-abbas-main.webp",
         medicalSpecialty: "https://schema.org/Surgical",
+        jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
         knowsAbout: ["General Surgery", "Surgical Oncology", "Advanced Laparoscopic Surgery"],
         hasCredential: [
           { "@type": "EducationalOccupationalCredential", credentialCategory: "MBBS", recognizedBy: { "@type": "CollegeOrUniversity", name: "University College of Medicine and Dentistry, Lahore" } },
@@ -53,27 +54,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           { "@type": "EducationalOccupationalCredential", credentialCategory: "Fellowship in Surgical Oncology", recognizedBy: { "@type": "Hospital", name: "Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore" } },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "Fellowship in Advanced Laparoscopic Surgery" }
         ],
-        employee: { "@id": "https://drzaintayyab.com/#doctor-profile" },
         telephone: "+923705978093",
         url: "https://drzaintayyab.com/",
         sameAs: ["https://oladoc.com/pakistan/lahore/dr/laparoscopic-surgeon/zain-tayyab-abbas/939412"],
         address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
-        areaServed: { "@type": "City", name: "Lahore" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://drzaintayyab.com/#doctor-profile",
-        name: "Dr. Zain Tayyab Abbas",
-        jobTitle: "Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore",
-        alumniOf: [
-          { "@type": "CollegeOrUniversity", name: "University College of Medicine and Dentistry, Lahore" },
-          { "@type": "Organization", name: "College of Physicians and Surgeons Pakistan" }
-        ],
+        areaServed: { "@type": "City", name: "Lahore" },
         workLocation: [
           { "@id": "https://drzaintayyab.com/#iqraa-medical-complex" },
           { "@id": "https://drzaintayyab.com/#tayyab-medical-complex" }
-        ],
-        knowsAbout: ["General Surgery", "Surgical Oncology", "Advanced Laparoscopic Surgery"]
+        ]
       },
       {
         "@type": "MedicalClinic",
