@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
-  description: "Explore surgical consultation areas and patient guides from Dr. Zain Tayyab Abbas in Lahore, including cancer care, general surgery and related conditions.",
+  title: "Surgical Specialties & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
+  description: "Explore surgical consultation services and patient guides from Dr. Zain Tayyab Abbas in Lahore, including surgical oncology, breast and colorectal cancer consultations, general surgery and laparoscopic surgery.",
   alternates: { canonical: "https://drzaintayyab.com/specialties" },
   openGraph: {
     title: "Surgical Consultations & Patient Guides in Lahore | Dr Zain Tayyab Abbas",
@@ -63,10 +63,10 @@ export default function Specialties() {
   return (
     <Shell>
       <main>
-        <PageHero eyebrow="Consultation areas & patient education" title="Surgical Consultations & Patient Guides in Lahore" lead="Explore Dr. Zain Tayyab Abbas’s documented surgical consultation areas and patient education guides for related conditions. Educational pages explain investigations and referral pathways; they do not imply that every condition is a dedicated clinic service. Individual assessment determines the appropriate next step." />
+        <PageHero eyebrow="Consultation areas & patient education" title="Surgical Consultations & Patient Guides in Lahore" lead="Explore the surgical consultations available with Dr. Zain Tayyab Abbas in Lahore, along with patient guides explaining related conditions, symptoms, investigations and treatment pathways. Guide pages are educational and do not mean that every condition is a dedicated clinic service. Contact the clinic to confirm whether your concern is suitable for consultation." />
         <section className="section section-white specialties-cards-section">
           <div className="container">
-            <h2 className="specialties-directory-title">Areas of Specialty</h2>
+            <h2 className="specialties-directory-title">Surgical Consultation Areas & Patient Guides</h2>
             <div className="specialties-card-grid">
               {data.map(([title, description, url], index) => (
                 <Link className="specialty-tile" href={url} key={url}>
