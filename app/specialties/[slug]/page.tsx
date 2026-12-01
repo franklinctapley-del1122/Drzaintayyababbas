@@ -358,10 +358,10 @@ const services: Record<string, Service> = {
       ["Which scans are used to assess an ovarian mass?", "Ultrasound is commonly used initially; CT or MRI may be considered depending on the findings and clinical question."],
       ["Can a blood test diagnose ovarian cancer?", "Blood tests may support assessment but cannot independently confirm or exclude ovarian cancer."],
       ["Why is the exact tumour type important?", "Different ovarian tumours behave differently and may require different management. Pathology is important in establishing the diagnosis."],
-      ["Which specialist should assess suspected ovarian cancer?", "The appropriate specialist pathway depends on the clinical findings and local referral arrangements. A clinician can help coordinate referral."],
+      ["Which specialist should assess suspected ovarian cancer?", "A gynaecologist should assess an ovarian mass or concerning symptoms. If cancer is suspected, referral to a gynaecological oncology team is generally important so investigation and any operation can be planned by the appropriate specialist team. The exact pathway depends on the findings and local referral arrangements."],
       ["What records should I bring?", "Bring imaging reports and images, blood tests, previous operation notes and any pathology or referral documents."],
       ["Is ovarian cancer treatment always surgery?", "No. Treatment depends on tumour type, stage and the patient's circumstances and may involve more than one treatment modality."],
-      ["How can I request an appointment?", "Contact the clinic through WhatsApp to confirm whether the consultation pathway is appropriate and check availability."]
+      ["How can I request an appointment?", "For suspected ovarian cancer, contact a gynaecologist or gynaecological oncology service first. This page is educational and does not advertise a dedicated ovarian cancer service. If your treating clinician recommends a separate surgical oncology opinion, contact the clinic on WhatsApp to ask whether that referral is within the documented consultation scope."]
     ]
   },
   "uterine-cancer-information": {
