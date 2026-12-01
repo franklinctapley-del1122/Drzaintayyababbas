@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/specialties/hernia-information",
     "/research",
     "/clinics",
+    "/appointment-booking",
     "/gallery",
     "/contact",
   ];
