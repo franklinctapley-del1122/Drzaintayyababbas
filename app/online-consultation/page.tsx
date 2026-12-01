@@ -12,7 +12,7 @@ export const metadata = {
     "surgical oncologist online consultation",
     "online consultation for overseas Pakistanis",
   ],
-  alternates: { canonical: "/online-consultation" },
+  alternates: { canonical: "https://drzaintayyab.com/online-consultation" },
   openGraph: {
     title: "Online Consultation for Pakistan & Overseas Patients | Dr. Zain Tayyab Abbas",
     description:
