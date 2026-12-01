@@ -4,7 +4,7 @@ export const metadata={
   title:"Clinics in Lahore",
   description:"Find Dr. Zain Tayyab Abbas's clinics in Johar Town and Valencia Town, Lahore. Confirm appointment timings before visiting.",
   keywords:["Surgical Oncologist Johar Town Lahore","Endocrine Surgeon Lahore clinic","Cancer Surgeon Lahore clinic","Dr Zain Tayyab Abbas clinic Lahore"],
-  alternates:{canonical:"/clinics"},
+  alternates:{canonical:"https://drzaintayyab.com/clinics"},
   openGraph:{title:"Clinic Locations in Lahore | Dr. Zain Tayyab Abbas",description:"Appointment locations and consultation timings in Johar Town and Valencia Town, Lahore.",url:"/clinics",type:"website"}
 };
 
