@@ -282,6 +282,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "Keep endoscopy, pathology and staging records together",
     uniqueText: "The endoscopy report identifies where a sample was taken, while pathology describes the tissue and imaging helps assess the extent of disease. Reviewing these records together gives the clinical team a more complete starting point.",
     related: ["surgical-oncology", "colorectal-cancer-consultation", "laparoscopic-surgery", "research"],
+    sources: [
+      ["National Cancer Institute: Stomach Cancer Diagnosis", "https://www.cancer.gov/types/stomach/diagnosis"],
+      ["NHS: Stomach Cancer", "https://www.nhs.uk/conditions/stomach-cancer/"]
+    ],
     faqs: [
       ["What is gastric cancer?", "Gastric cancer is cancer that starts in the stomach. Diagnosis and treatment planning depend on biopsy findings, tumour location, stage and overall health."],
       ["Which test confirms stomach cancer?", "A biopsy taken during upper GI endoscopy is commonly used to establish the tissue diagnosis. Other tests may be needed to assess the extent of disease."],
@@ -345,6 +349,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "Ovarian masses are not all the same",
     uniqueText: "Ovarian masses include different benign, borderline and malignant conditions. Imaging, clinical history and pathology help distinguish these categories and guide appropriate specialist referral.",
     related: ["surgical-oncology", "general-surgery", "research", "clinics"],
+    sources: [
+      ["NHS: Ovarian Cancer Symptoms", "https://www.nhs.uk/conditions/ovarian-cancer/symptoms/"],
+      ["Cancer Research UK: Diagnosing Ovarian Cancer", "https://www.cancerresearchuk.org/about-cancer/ovarian-cancer/getting-diagnosed"]
+    ],
     faqs: [
       ["Does every ovarian cyst mean cancer?", "No. Many ovarian cysts and masses are benign. Their assessment depends on symptoms, age, imaging and clinical history."],
       ["Which scans are used to assess an ovarian mass?", "Ultrasound is commonly used initially; CT or MRI may be considered depending on the findings and clinical question."],
@@ -371,6 +379,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "Do not ignore postmenopausal bleeding",
     uniqueText: "Bleeding after menopause should always be discussed with a healthcare professional. It does not automatically mean cancer, but it requires appropriate assessment to identify the cause.",
     related: ["surgical-oncology", "research", "clinics"],
+    sources: [
+      ["NHS: Womb (Uterus) Cancer", "https://www.nhs.uk/conditions/womb-cancer/"],
+      ["Cancer Research UK: Womb Cancer Diagnosis", "https://www.cancerresearchuk.org/about-cancer/womb-cancer/getting-diagnosed"]
+    ],
     faqs: [
       ["What is uterine or endometrial cancer?", "Endometrial cancer begins in the lining of the uterus. Other uterine cancers are less common and have different features."],
       ["Is bleeding after menopause a warning sign?", "It can have several causes, but it should always be assessed by a healthcare professional."],
@@ -397,6 +409,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "A painless lump still needs medical review",
     uniqueText: "The absence of pain does not reliably establish that a testicular lump is harmless. Prompt assessment is important even when a lump is painless.",
     related: ["surgical-oncology", "general-surgery", "clinics"],
+    sources: [
+      ["NHS: Testicular Cancer Symptoms", "https://www.nhs.uk/conditions/testicular-cancer/symptoms/"],
+      ["NHS: Tests and Next Steps for Testicular Cancer", "https://www.nhs.uk/conditions/testicular-cancer/tests-and-next-steps/"]
+    ],
     faqs: [
       ["Can testicular cancer be painless?", "Yes. Some testicular cancers present as a painless lump or swelling, so a painless change should still be assessed."],
       ["What should I do if I find a testicular lump?", "Arrange prompt assessment by a qualified healthcare professional. Do not wait for pain to develop."],
@@ -423,6 +439,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "Progressive swallowing difficulty needs assessment",
     uniqueText: "A worsening ability to swallow, especially when accompanied by weight loss, should not be ignored. Timely assessment helps identify the cause and determine whether specialist investigations are needed.",
     related: ["surgical-oncology", "gastric-cancer-information", "colorectal-cancer-consultation", "research"],
+    sources: [
+      ["NHS: Tests and Next Steps for Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/tests-and-next-steps/"],
+      ["NHS: Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/"]
+    ],
     faqs: [
       ["What is oesophageal cancer?", "It is cancer arising in the oesophagus, the tube that carries food from the throat to the stomach."],
       ["What symptoms need assessment?", "Progressive difficulty swallowing, painful swallowing and unexplained weight loss should be assessed by a healthcare professional."],
@@ -449,6 +469,10 @@ const services: Record<string, Service> = {
     uniqueTitle: "Do not arrange removal of a suspicious lump without a plan",
     uniqueText: "For a suspected sarcoma, the location and route of a biopsy or operation can affect later treatment. Seek specialist advice before an unplanned excision of a deep or enlarging mass.",
     related: ["surgical-oncology", "general-surgery", "research", "clinics"],
+    sources: [
+      ["NHS: Soft Tissue Sarcoma Symptoms", "https://www.nhs.uk/conditions/soft-tissue-sarcoma/symptoms/"],
+      ["Cancer Research UK: Tests for Soft Tissue Sarcoma", "https://www.cancerresearchuk.org/about-cancer/soft-tissue-sarcoma/getting-diagnosed/tests-soft-tissue-sarcoma"]
+    ],
     faqs: [
       ["What is a sarcoma?", "A sarcoma is a cancer that begins in bone or soft tissues such as muscle, fat or connective tissue."],
       ["Are all soft tissue lumps sarcomas?", "No. Most lumps are not sarcomas, but a growing or concerning lump should be assessed."],
@@ -560,9 +584,29 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const service = services[slug];
   if (!service) return { title: "Surgical Consultation in Lahore" };
+  const titles: Record<string, string> = {
+    "surgical-oncology": "Surgical Oncology in Lahore | Dr Zain Tayyab Abbas",
+    "breast-cancer-consultation": "Breast Cancer Consultation Lahore | Dr Zain Tayyab Abbas",
+    "colorectal-cancer-consultation": "Colorectal Cancer Consultation Lahore | Dr Zain Tayyab Abbas",
+    "endocrine-surgery": "Endocrine Surgeon in Lahore | Dr Zain Tayyab Abbas",
+    "general-surgery": "General Surgeon in Lahore | Dr Zain Tayyab Abbas",
+    "laparoscopic-surgery": "Laparoscopic Surgery Lahore | Dr Zain Tayyab Abbas",
+    "gastric-cancer-information": "Stomach Cancer Information | Lahore Patient Guide",
+    "thyroid-cancer-information": "Thyroid Cancer Information | Lahore Patient Guide",
+    "ovarian-cancer-information": "Ovarian Cancer Information | Lahore Patient Guide",
+    "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
+    "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
+    "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
+    "sarcoma-information": "Sarcoma Information | Lahore Patient Guide",
+    "gallbladder-surgery-information": "Gallbladder Surgery Information | Lahore Guide",
+    "hernia-information": "Hernia Assessment & Repair | Lahore Patient Guide"
+  };
+  const description = service.short.length > 145
+    ? service.short.slice(0, 142).replace(/[ ,;:]+$/, "") + "…"
+    : service.short;
   return {
-    title: slug === "surgical-oncology" ? "Surgical Oncologist in Lahore | Dr. Zain Tayyab Abbas" : slug === "endocrine-surgery" ? "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "breast-cancer-consultation" ? "Breast Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "colorectal-cancer-consultation" ? "Colorectal Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas" : slug === "general-surgery" ? "General Surgeon in Lahore | Dr. Zain Tayyab Abbas" : slug === "gallbladder-surgery-information" ? "Gallbladder Surgery in Lahore | Patient Guide" : slug === "thyroid-cancer-information" ? "Thyroid Cancer Information | Patient Guide" : slug === "hernia-information" ? "Hernia Treatment in Lahore | Patient Guide" : slug.endsWith("-information") ? service.title : slug === "laparoscopic-surgery" ? "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas" : service.title.endsWith("Consultation") ? service.title.replace("Colorectal Cancer Consultation", "Colorectal Cancer Care") + " in Lahore" : service.title.replace("General Surgery", "General Surgery") + " in Lahore",
-    description: service.short + ".",
+    title: titles[slug] ?? service.title + " in Lahore | Dr Zain Tayyab Abbas",
+    description,
     alternates: { canonical: "/specialties/" + slug }
   };
 }
@@ -634,6 +678,23 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   <ul>{service.sources.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a></li>)}</ul>
                 </>
               )}
+              <h2>Specialist information and clinic access in Lahore</h2>
+              {educationalOnly ? (
+                <>
+                  <h3>Using this guide to plan the next step</h3>
+                  <p>This page is educational information for readers in Lahore and elsewhere in Pakistan. It does not mean that every cancer type described here is a dedicated service provided at either clinic. If you have a new symptom, scan finding or confirmed diagnosis, arrange assessment with the relevant specialist. If a surgical oncology opinion is requested, bring the original reports and images so the referral question and next steps can be discussed.</p>
+                  <h3>Clinic locations for an appropriate consultation</h3>
+                  <p>For a consultation that is within Dr. Zain Tayyab Abbas's documented surgical practice, contact the team first to confirm whether the appointment is appropriate, the current schedule and which clinic to attend. The listed locations are Iqraa Medical Complex in Johar Town and Tayyab Medical &amp; Dental Complex in Valencia Town, Lahore.</p>
+                </>
+              ) : (
+                <>
+                  <h3>Arranging a surgical consultation in Lahore</h3>
+                  <p>Patients considering this consultation can contact the clinic before travelling to confirm the current appointment schedule, location and whether the consultation fits their concern. Bring previous prescriptions, laboratory results, pathology reports and imaging reports. Where scans are available, bring the actual images as well as the written report.</p>
+                  <h3>Clinic locations</h3>
+                  <p>Consultations are listed at Iqraa Medical Complex, Johar Town, and Tayyab Medical &amp; Dental Complex, Valencia Town, Lahore. Contact the clinic to confirm the correct location and current appointment availability before visiting.</p>
+                </>
+              )}
+              <p><Link href="/clinics">View clinic addresses and timings</Link> or <Link href="/appointment-booking">read how to prepare for an appointment</Link>. For general cancer-related surgical assessment, see <Link href="/specialties/surgical-oncology">surgical oncology consultation in Lahore</Link>.</p>
               <h2>Related clinical information</h2>
               <h3>Explore connected consultation topics</h3>
               <p>Explore related areas to understand how different surgical consultations connect. Each patient's care pathway is based on their own clinical findings.</p>
