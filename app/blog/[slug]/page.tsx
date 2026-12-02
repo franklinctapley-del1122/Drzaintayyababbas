@@ -265,6 +265,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title,
       description: article.excerpt,
       type: "article",
+      url: "https://drzaintayyab.com/blog/" + slug,
+      siteName: "Dr. Zain Tayyab Abbas",
+      locale: "en_PK",
       images: (article.shareImage || article.cover) ? [{ url: article.shareImage || article.cover!, width: 1200, height: 630, type: "image/webp", alt: article.coverAlt || article.title }] : undefined
     },
     twitter: {
@@ -281,8 +284,9 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const article = articles[slug];
   if (!article) notFound();
   const articleSchema = {"@context":"https://schema.org","@type":"Article","headline":article.title,"description":article.excerpt,"author":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education"},"image":(article.shareImage || article.cover) ? ["https://drzaintayyab.com"+(article.shareImage || article.cover)] : undefined,"mainEntityOfPage":{"@type":"WebPage","@id":"https://drzaintayyab.com/blog/"+slug},"publisher":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education","url":"https://drzaintayyab.com"},"inLanguage":"en","dateModified":"2026-12-02","reviewedBy":slug === "cancer-second-opinion-lahore" ? {"@type":"Physician","name":"Dr. Zain Tayyab Abbas","url":"https://drzaintayyab.com/about"} : undefined};
+  const faqSchema = article.faqs ? {"@context":"https://schema.org","@type":"FAQPage","mainEntity":article.faqs.map((faq) => ({"@type":"Question","name":faq.question,"acceptedAnswer":{"@type":"Answer","text":faq.answer}}))} : undefined;
   const breadcrumbSchema = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drzaintayyab.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drzaintayyab.com/blog"},{"@type":"ListItem","position":3,"name":article.title,"item":"https://drzaintayyab.com/blog/"+slug}]};
-  return <Shell><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/><main className="blog-article-page">
+  return <Shell><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/>{faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}}/>}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/><main className="blog-article-page">
     <div className="container blog-article-wrap">
       <nav className="blog-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/blog">Blog</Link><span>/</span><span>{article.category}</span></nav>
 {article.cover && <figure className="blog-article-cover"><img src={article.cover} alt={article.coverAlt || article.title + " – Dr. Zain Tayyab Abbas patient guide"} width="1600" height="900" fetchPriority="high"/><figcaption>{article.title} · Patient education by Dr. Zain Tayyab Abbas</figcaption></figure>}
