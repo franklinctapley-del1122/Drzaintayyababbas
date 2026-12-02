@@ -1,0 +1,459 @@
+# SEO Master Strategy & Execution Plan
+## Dr. Zain Tayyab Abbas — https://drzaintayyab.com
+
+**Document status:** Working master plan  
+**Plan created:** 2 December 2026  
+**Primary market:** Lahore, Punjab, Pakistan  
+**Website repository:** https://github.com/franklinctapley-del1122/Drzaintayyababbas  
+**Production website:** https://drzaintayyab.com  
+**Purpose:** This is the persistent source of truth for SEO planning and execution. In future ChatGPT conversations, read this file before continuing SEO work. Update the execution log and this document as work is completed.
+
+---
+
+# 1. Executive strategy
+
+The website's SEO goal is to attract relevant patients searching for surgical consultation services in Lahore, establish accurate professional and clinic trust signals, and convert qualified organic visitors into appointment enquiries.
+
+The strategy has five connected workstreams:
+
+1. **Technical SEO and indexation:** ensure search engines can crawl, understand, index and correctly canonicalize the important pages.
+2. **Local SEO:** strengthen the doctor's and clinic locations' visibility for relevant Lahore searches.
+3. **On-page and service-page SEO:** map one clear search intent to each important landing page and avoid keyword cannibalization.
+4. **Medical content and E-E-A-T:** publish accurate, useful, source-backed patient education with transparent authorship and medical review.
+5. **Authority, reputation and AI search visibility:** build consistent, genuine professional references and make the website's entities and answers easy to understand.
+
+This is a medical/YMYL website. Accuracy, patient safety, verified credentials, transparent authorship and honest claims take priority over publishing volume or aggressive ranking tactics. No ranking, traffic, patient volume or rich-result outcome is guaranteed.
+
+## Primary conversion actions
+- Click-to-call.
+- WhatsApp appointment enquiry.
+- Contact/clinic directions and appointment information.
+- Online consultation enquiry, where appropriate.
+
+Track these as measurable events where analytics is available. A page view alone is not a patient conversion.
+
+# 2. Business and entity facts
+
+Use these details consistently, after checking them against the doctor's approved professional information and current clinic instructions.
+
+- **Doctor:** Dr. Zain Tayyab Abbas.
+- **Professional positioning:** Surgical Oncologist and General Surgeon in Lahore.
+- **Qualifications displayed on the website:** MBBS; FCPS (General Surgery); Fellowship in Surgical Oncology; Fellowship in Advanced Laparoscopic Surgery.
+- **Professional role displayed on the website:** Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore.
+- **Main clinical interests shown:** Surgical Oncology, General Surgery, Endocrine Surgery and Advanced Laparoscopic Surgery.
+- **Contact / WhatsApp:** +92 370 5978093.
+- **Website:** https://drzaintayyab.com/
+
+## Clinic locations currently represented on the website
+1. **Iqraa Medical Complex** — New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan.
+2. **Tayyab Medical & Dental Complex** — Plot 153, Valencia Main Blvd, Block A 2, Valencia Town, Lahore, Pakistan.
+
+Clinic hours currently displayed:
+- Iqraa Medical Complex: Monday–Saturday, 5:00 PM–8:00 PM.
+- Tayyab Medical & Dental Complex: Monday–Saturday, 9:00 PM–10:00 PM.
+
+**Verification rule:** clinic names, addresses, timings, availability, role, credentials and professional affiliations must be reconfirmed before changing or expanding them. Never invent appointment availability, treatment outcomes, success rates, fees, patient testimonials, credentials or experience duration.
+
+# 3. Audience and search intent
+
+## Main audience
+- People in Lahore seeking a consultation with a surgical oncologist or general surgeon.
+- Patients or caregivers seeking assessment and explanation of a diagnosis, scan, biopsy or referral.
+- People seeking consultation about breast, colorectal, thyroid/endocrine, hernia, gallbladder and other relevant surgical concerns represented by the doctor's actual practice.
+- Patients who need clinic location, appointment or contact information.
+
+## Secondary audience
+- Overseas Pakistanis seeking information about arranging an online consultation or obtaining a second opinion. Do not imply remote diagnosis or treatment where this is not clinically appropriate.
+
+## Intent groups
+- **Transactional/local:** find a surgeon, clinic, appointment or consultation in Lahore.
+- **Commercial investigation:** compare relevant specialist options, credentials, location and consultation process.
+- **Informational:** understand a condition, investigation, referral or consultation preparation.
+- **Navigational/branded:** find Dr. Zain Tayyab Abbas, contact details, clinic and reviews.
+
+The website should answer the user's need clearly before asking them to contact the clinic.
+
+# 4. Keyword and page architecture
+
+The following is the initial keyword-to-page hypothesis. These are target themes, not verified search-volume or ranking claims. Validate them with Google Search Console, keyword metrics and live SERPs before final prioritization.
+
+| Keyword / topic cluster | Preferred target URL | Intent |
+|---|---|---|
+| Surgical oncologist in Lahore | /surgical-oncologist-in-lahore | Local transactional |
+| Dr Zain Tayyab Abbas | / | Branded |
+| Cancer surgeon in Lahore | /surgical-oncologist-in-lahore | Local transactional |
+| General surgeon in Lahore | /specialties/general-surgery | Local transactional |
+| Surgical oncology consultation | /specialties/surgical-oncology | Transactional / informational |
+| Breast cancer consultation Lahore | /specialties/breast-cancer-consultation | Local transactional |
+| Breast lump assessment Lahore | /specialties/breast-cancer-consultation | Local transactional |
+| Colorectal cancer consultation Lahore | /specialties/colorectal-cancer-consultation | Local transactional |
+| Thyroid / parathyroid surgery consultation | /specialties/endocrine-surgery | Transactional |
+| Laparoscopic surgery consultation Lahore | /specialties/laparoscopic-surgery | Transactional |
+| Hernia assessment / consultation | /specialties/hernia-information | Informational / local |
+| Gallbladder surgery information | /specialties/gallbladder-surgery-information | Informational |
+| Gastric cancer information | /specialties/gastric-cancer-information | Informational |
+| Online consultation with surgeon | /online-consultation | Transactional |
+| Clinic location / appointment / contact | /clinics, /appointment-booking, /contact | Navigational / transactional |
+
+## Keyword mapping rules
+1. One primary search intent per page.
+2. Do not create multiple pages targeting the same phrase with near-identical content.
+3. Homepage represents the doctor and overall practice; the dedicated surgical-oncologist landing page provides focused service/location detail. Differentiate their titles, H1s, copy and internal links.
+4. Specialty pages should explain the actual scope of consultation, who may need assessment, what information to bring, what happens at consultation and how to arrange an appointment.
+5. Information pages must not pretend to be a service or procedure the doctor does not offer.
+6. Avoid city/neighbourhood doorway pages. Create a local page only when it contains genuinely useful, unique location information and a real service relationship.
+
+# 5. Technical SEO workstream
+
+## 5.1 Crawlability and indexation
+- Check /robots.txt and confirm important pages are not blocked.
+- Fetch /sitemap.xml and compare it with the intended canonical URL inventory.
+- Confirm sitemap URLs return successful status, are indexable and use canonical URLs.
+- Remove redirects, 404s, noindex pages and non-canonical URLs from the sitemap.
+- Use Google Search Console URL Inspection for priority URLs.
+- Distinguish "discovered", "crawled", "indexed" and "indexed with enhancements"; sitemap detection is not proof of indexing.
+- Review server-rendered HTML so important content and structured data are available without relying on client-only rendering.
+- Check internal links to all priority pages.
+
+## 5.2 Canonicals, redirects and metadata
+- Use one preferred hostname: https://drzaintayyab.com.
+- HTTP and www variants should redirect consistently to the preferred HTTPS hostname.
+- Each indexable page should have a self-referencing canonical unless a documented exception exists.
+- Every important page needs a unique title and meta description.
+- Avoid repeating the same SEO title across multiple specialty pages.
+- Keep Open Graph and Twitter metadata consistent with the page's actual content.
+- Use meaningful image filenames and alt text; do not keyword-stuff alt text.
+
+## 5.3 Mobile and performance
+Test mobile and desktop separately.
+- Core Web Vitals: LCP, INP and CLS.
+- Image dimensions, modern formats, compression and lazy loading below the fold.
+- Avoid oversized hero images and unnecessary third-party scripts.
+- Check font loading, layout shifts, navigation usability and tap target sizes.
+- Test the real production URLs, not only local or preview builds.
+
+## 5.4 Broken links and redirects
+- Crawl all sitemap URLs and internal links.
+- Fix broken internal links.
+- Redirect permanently moved pages with relevant 301 redirects.
+- Avoid redirect chains and irrelevant redirects to the homepage.
+- Keep old URLs mapped when content is consolidated.
+
+# 6. Structured data / schema workstream
+
+Schema is a machine-readable description of visible, factual page content. It does not guarantee a Google rich result or improved rankings.
+
+## Intended types by page
+- Global doctor identity: Physician (with stable @id).
+- Clinic entities: MedicalClinic where facts are accurate and attributable to each clinic.
+- BreadcrumbList: pages that visibly show the same breadcrumb hierarchy.
+- Article: genuine educational articles with accurate headline, author, image and publication/modification dates only when known.
+- FAQPage: only when the page visibly contains the same questions and answers; do not add solely to chase rich results.
+
+## Implementation guardrails
+- Reuse stable @id references for the same real-world entity across pages.
+- Keep credentials and specialty values accurate and supported.
+- Do not mark up reviews or ratings unless the source, attribution and eligibility are valid; never fabricate aggregate ratings.
+- Do not claim a clinic is owned by or operated by the doctor unless that relationship is true.
+- Do not label the doctor as the author or medical reviewer of an article without actual authorship/review.
+- Do not fabricate datePublished/dateModified. If reliable dates do not exist, omit them until confirmed.
+- Avoid duplicate or contradictory JSON-LD entities.
+- Validate JSON-LD syntax and Schema.org property/type compatibility.
+- Check the rendered production HTML after deployment.
+- Test with Schema.org Validator and Google's Rich Results Test where relevant; these tools have different purposes. A Schema.org-valid type is not necessarily eligible for a Google rich result.
+
+## Schema change already committed (deployment verification pending at plan creation)
+- Commit: 3aebbe33103c5dd2ae92b71b9cb4d8abb3fdd7d2.
+- Change: consolidated the global doctor profile into one Physician entity; removed a separate duplicate Person node and an incorrect employee relationship; moved the job title and clinic workLocation references into the Physician entity.
+- At the time of writing, Vercel reported the production deployment as BUILDING. Do not claim the change is live until deployment is READY and the live source has been fetched and checked.
+- Official Schema.org Validator results have not yet been obtained. Do not claim zero errors or zero warnings.
+
+# 7. Local SEO and Google Business Profile
+
+## 7.1 Clinic entity consistency
+For each real clinic location:
+- Confirm the exact public-facing clinic name.
+- Confirm address formatting, phone, appointment URL and current hours.
+- Use the correct map pin and location landing page.
+- Keep details consistent on the website and legitimate directories.
+- Do not create duplicate profiles for the same location.
+- Do not use a residential or virtual address as a clinic location.
+
+## 7.2 Google Business Profile
+Review and optimize each eligible profile:
+- Correct primary and additional categories based on actual practice.
+- Exact business/clinic name, address, phone and hours.
+- Appointment and website URLs.
+- Relevant, authentic clinic and professional photographs.
+- Accurate services and description; no keyword-stuffed business name.
+- Review responses that protect patient privacy.
+- Request honest feedback without incentives or review gating.
+- Do not disclose or confirm a person's patient status in public responses.
+- Add UTM parameters to website links so GBP traffic can be measured.
+
+## 7.3 Local content
+Prioritize the actual clinic areas: Johar Town and Valencia Town, Lahore. Mention neighbourhoods only where they are genuinely relevant to access and patient service. Avoid creating thin pages for every Lahore neighbourhood.
+
+# 8. On-page SEO SOP
+
+Apply this checklist to every priority page.
+
+1. Confirm the page's purpose and target intent.
+2. Select one primary keyword theme and a small set of close variants.
+3. Write a unique, descriptive title (not a keyword list).
+4. Write a useful meta description that reflects the page.
+5. Use one clear H1; organize sections with logical H2/H3 headings.
+6. Answer the user's main question near the beginning.
+7. Explain the consultation scope and what the doctor actually assesses.
+8. Add verified professional information where relevant.
+9. Add practical patient preparation information.
+10. Link to related specialty, clinic, contact and appointment pages.
+11. Add an appropriate CTA without making unsupported promises.
+12. Use relevant original images with accurate alt text.
+13. Add only appropriate structured data.
+14. Check mobile layout and page speed.
+15. Verify canonical, indexability, HTTP response and internal links after publishing.
+16. Record the change date and URL in the execution log.
+
+# 9. Medical content strategy
+
+Publish useful patient education, not generic high-volume AI text. Each article should be medically accurate, original, readable and reviewed by a qualified professional when presented as medically reviewed.
+
+## Content clusters
+
+### Cluster A — Surgical oncology
+- What Does a Surgical Oncologist Do?
+- Preparing for a Surgical Oncology Consultation.
+- Questions to Ask During a Surgical Second Opinion.
+- Understanding the Role of Surgery in Multidisciplinary Cancer Care.
+
+### Cluster B — Breast health
+- When Should a Breast Lump Be Assessed?
+- Understanding Breast Imaging and Biopsy Reports.
+- What to Bring to a Breast Consultation.
+- Breast Awareness: Recognizing Changes and Seeking Assessment.
+
+### Cluster C — Thyroid and endocrine surgery
+- Thyroid Nodules: What Assessment May Involve.
+- Understanding a Thyroid Ultrasound Report.
+- What Is a Thyroid Biopsy?
+- When Is Thyroid Surgery Considered?
+
+### Cluster D — Colorectal and gastrointestinal
+- Preparing for a Colorectal Consultation.
+- Symptoms That Should Be Discussed With a Clinician.
+- Understanding Colonoscopy and Biopsy Reports.
+- Questions to Ask About a Colorectal Diagnosis.
+
+### Cluster E — General and laparoscopic surgery
+- When to Have a Hernia Assessed.
+- Gallstones: Assessment and Treatment Discussions.
+- Open and Laparoscopic Surgery: Understanding the Difference.
+- Preparing for a General Surgery Consultation.
+
+## Article production template
+- Search intent and patient question.
+- Clinically accurate short answer near the top.
+- Clear explanation in plain language.
+- Symptoms / assessment / tests where relevant.
+- When to seek urgent medical attention, if clinically appropriate.
+- What to bring or ask at consultation.
+- Clear limitations: article does not diagnose or replace individual medical advice.
+- References to authoritative medical sources.
+- Relevant internal links to the service and appointment pages.
+- Author and reviewer attribution only when factually true.
+- Publication and update dates only when verified.
+
+## Publishing cadence
+Start with two high-quality articles per month. Increase only when clinical review and editorial quality can be maintained. Update existing pages when guidelines or medical information change.
+
+# 10. Internal linking strategy
+
+Use contextual links that help patients and search engines understand relationships.
+
+- Homepage → Surgical Oncologist page, About, Specialties, Clinics and Contact.
+- Surgical Oncologist page → Surgical Oncology, relevant specialty pages, About and Appointment.
+- Each specialty page → related patient guides, Clinics and Contact.
+- Each blog article → one or more relevant specialty pages and relevant consultation instructions.
+- Blog index → all published guides with descriptive anchor text.
+- Clinics → Contact and Appointment Booking.
+- Breadcrumbs should reflect the actual hierarchy.
+
+Avoid repetitive exact-match anchors in every paragraph. Use natural descriptive links.
+
+# 11. Off-page SEO and digital reputation
+
+Prioritize relevance, accuracy and trust over backlink volume.
+
+## Priority sources
+- Official hospital and institutional profile pages, where available.
+- Genuine medical association and professional profiles.
+- Verified doctor directory profiles.
+- Medical publication and research profiles.
+- Relevant healthcare editorial contributions and interviews.
+- Reputable local business/clinic directories.
+- Professional LinkedIn presence.
+
+## Outreach SOP
+1. Identify a real, relevant website or publication.
+2. Check editorial quality, relevance, audience and legitimacy.
+3. Find an appropriate editorial contact or submission route.
+4. Offer a genuinely useful medical education contribution.
+5. Disclose authorship and credentials accurately.
+6. Ask for a relevant source/profile link only where editorially appropriate.
+7. Track outreach, response and publication URL.
+8. Reject paid link farms, irrelevant directories, automated link packages and deceptive guest posts.
+
+# 12. AI search / GEO / AEO
+
+The goal is to make the doctor's identity, specialties, clinics and patient education understandable and verifiable in AI-assisted search. No one can guarantee inclusion in ChatGPT, Google AI Overviews or other answer engines.
+
+Actions:
+- Keep doctor, specialty, clinic and contact facts consistent across the website and trusted profiles.
+- Provide direct, well-structured answers to relevant patient questions.
+- Cite reliable medical references.
+- Use clear page titles, headings, author/reviewer information and appropriate schema.
+- Ensure robots rules do not unintentionally block relevant search crawlers; understand that model-training crawlers and live search crawlers have different purposes.
+- Monitor actual AI citations/mentions separately from Google Search Console performance.
+- Do not create fake Q&A, reviews or third-party mentions.
+
+# 13. Measurement and reporting
+
+## Baseline data required
+Connect Google Search Console and an analytics solution before setting numerical performance targets.
+
+## Monthly dashboard
+- Organic clicks and impressions.
+- CTR and average position.
+- Queries by intent and target page.
+- Page-level clicks and impressions.
+- Index coverage and sitemap status.
+- Mobile Core Web Vitals.
+- Local profile views, website clicks, calls and direction actions (where available).
+- WhatsApp and phone clicks.
+- Qualified appointment enquiries attributed to organic search.
+- Content published, updated and medically reviewed.
+- Relevant referring domains and legitimate new citations.
+
+Separate website traffic from appointment enquiries. Separate impressions from clicks and clicks from patients. Use date ranges and data sources in every report.
+
+# 14. 90-day implementation roadmap
+
+## Phase 1 — Days 1–15: establish the baseline and fix foundations
+1. Confirm the latest schema deployment is READY and live.
+2. Recheck the live homepage JSON-LD and key page schema.
+3. Run Schema.org Validator on homepage and representative page types.
+4. Connect Google Search Console to the SEO project.
+5. Export 3-month and 16-month query/page performance where available.
+6. Inspect all 32 sitemap URLs: status, canonical, indexability, title, H1 and internal links.
+7. Check robots.txt, sitemap, redirects, 404s and duplicate metadata.
+8. Review Core Web Vitals and mobile usability.
+9. Confirm clinic facts and professional profile details.
+
+**Deliverable:** Technical audit, baseline dashboard, issue list sorted by impact and effort.
+
+## Phase 2 — Days 16–30: optimize priority pages and local presence
+1. Finalize keyword mapping from actual data.
+2. Optimize homepage and Surgical Oncologist in Lahore page.
+3. Optimize Surgical Oncology, General Surgery, Breast, Endocrine and Laparoscopic pages.
+4. Improve Clinics, Contact and Appointment Booking pages.
+5. Add relevant internal links and breadcrumbs.
+6. Review Google Business Profile(s), categories, hours, appointment links and photos.
+7. Ensure review responses follow patient privacy rules.
+
+**Deliverable:** Priority landing pages optimized and local profiles corrected.
+
+## Phase 3 — Days 31–60: content and authority
+1. Select topics using GSC queries, SERPs and clinical relevance.
+2. Publish four carefully reviewed articles (two per month).
+3. Improve older blog pages that have impressions but weak CTR or incomplete answers.
+4. Add relevant article-to-service internal links.
+5. Complete accurate professional and institutional profiles.
+6. Start a small, quality-focused outreach programme.
+
+**Deliverable:** First content cluster published and authority outreach underway.
+
+## Phase 4 — Days 61–90: improve performance and conversions
+1. Identify queries ranking in positions 5–20 and pages with high impressions but low CTR.
+2. Improve titles, snippets and content based on actual query intent.
+3. Find keyword cannibalization and consolidate pages if evidence supports it.
+4. Review page-level conversions and CTA placement.
+5. Compare local visibility and organic enquiry trends.
+6. Plan the next quarter using measured results.
+
+**Deliverable:** 90-day performance review and next-quarter priorities.
+
+# 15. Work prioritization
+
+Use this order unless fresh data reveals a more urgent technical issue.
+
+| Priority | Work item | Why |
+|---|---|---|
+| P0 | Verify production deployment and schema | Recent schema change is not yet confirmed live |
+| P0 | Connect Search Console | Required for real query and indexing evidence |
+| P0 | Technical crawl of sitemap URLs | Establish actual indexability and page health |
+| P1 | Optimize core landing pages | Main local consultation intent |
+| P1 | Google Business Profile review | Local discovery and clinic actions |
+| P1 | Internal links and page differentiation | Improve discovery and reduce cannibalization |
+| P2 | Medical content clusters | Build useful informational visibility |
+| P2 | Verified profiles and editorial outreach | Strengthen credible external references |
+| P3 | AI visibility monitoring | Measure answer-engine citations separately |
+
+# 16. Current known state and limitations (2 December 2026)
+
+These are project observations from the current working session, not claims of a complete fresh crawl.
+
+- Production domain: https://drzaintayyab.com.
+- Sitemap was previously read and contained 32 URL entries.
+- A prior review inspected 30 of those pages; two blog article URLs were not included in that 30-page inspection:
+  - /blog/when-to-have-a-hernia-assessed
+  - /blog/prepare-for-surgical-consultation
+- Prior page inspection showed several JSON-LD blocks per page. This does not prove every page's schema is valid.
+- Global schema source was changed in commit 3aebbe33103c5dd2ae92b71b9cb4d8abb3fdd7d2 to consolidate the doctor into one Physician entity.
+- Vercel last reported that deployment as BUILDING. Verify current deployment status and live output before calling the change complete.
+- Official Schema.org Validator result has not yet been collected.
+- OpenSEO project exists as "Dr Zain Tayyab Abbas Website", but its saved business context is empty.
+- OpenSEO Search Console connection was not active when checked.
+- OpenSEO keyword research returned INSUFFICIENT_CREDITS. No reliable volume/KD figures were obtained.
+- Therefore, current rankings, traffic, GSC query opportunities and keyword volumes are not established in this plan.
+- The OpenSEO project market was configured as United States. This conflicts with the intended Lahore/Pakistan primary local market and must be corrected in project settings before relying on its keyword data. If overseas patients are a separate target, research that market separately rather than mixing it with Lahore local SEO.
+
+# 17. Immediate next actions
+
+1. Check Vercel production deployment for commit 3aebbe33103c5dd2ae92b71b9cb4d8abb3fdd7d2.
+2. Fetch live homepage and verify the updated Physician JSON-LD.
+3. Run the official Schema.org Validator on homepage and representative specialty, clinic and article pages.
+4. Connect Google Search Console for https://drzaintayyab.com/.
+5. Change the OpenSEO project's default market from United States to Pakistan (English) for the local SEO workstream, or create separate market projects if overseas search is also a priority.
+6. Re-run keyword research when credits are available; validate the first keyword map against live Lahore SERPs.
+7. Complete the crawl of all 32 sitemap URLs, including the two outstanding blog pages.
+8. Produce a prioritized technical audit with URL, issue, evidence, fix and verification status.
+
+# 18. Execution log
+
+Append a dated entry whenever work is attempted or completed. Use explicit statuses:
+- **DONE — VERIFIED:** change is live and independently checked.
+- **COMMITTED — NOT VERIFIED LIVE:** source committed but production verification pending.
+- **IN PROGRESS:** work started.
+- **BLOCKED:** dependency prevents completion.
+- **NOT STARTED:** planned only.
+
+| Date | Work | Status | Evidence / next step |
+|---|---|---|---|
+| 2026-12-02 | Consolidated global doctor schema into one Physician entity; removed duplicate Person node and incorrect employee relationship | COMMITTED — NOT VERIFIED LIVE | Commit 3aebbe33103c5dd2ae92b71b9cb4d8abb3fdd7d2; verify Vercel READY and live JSON-LD |
+| 2026-12-02 | Checked OpenSEO project context and Search Console connection | BLOCKED | GSC not connected; project context empty |
+| 2026-12-02 | Attempted keyword research for surgical oncologist, general surgeon and laparoscopic surgeon | BLOCKED | Insufficient OpenSEO credits; no keyword metrics obtained |
+| 2026-12-02 | Created SEO master strategy | DONE | This document |
+
+---
+
+## Operating instructions for future ChatGPT sessions
+
+When continuing this project:
+1. Read this complete file first.
+2. Read the latest execution log and inspect current GitHub/Vercel state before repeating or claiming previous work.
+3. Treat only **DONE — VERIFIED** as complete.
+4. Never claim rankings, indexing, validator cleanliness, traffic growth or live deployment without current evidence.
+5. Update this file after each significant task with date, commit/deployment details, evidence and status.
+6. Ask only for missing facts that cannot be verified; do not make the user repeat details already documented here.
+7. Keep the main market Lahore, Pakistan. Handle overseas targeting as a separately measured secondary workstream.
