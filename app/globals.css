@@ -2370,3 +2370,18 @@ section.home-hero.reference-hero .reference-hero-image .hero-banner-slide.is-act
     font-size:9px!important;
   }
 }
+
+/* Mobile hero: swipe to change slides; remove in-banner CTA and all slider controls */
+@media(max-width:850px){
+  section.home-hero.reference-hero{
+    touch-action:pan-y pinch-zoom!important;
+  }
+  section.home-hero.reference-hero .hero-actions{
+    display:none!important;
+  }
+  section.home-hero.reference-hero .reference-hero-arrow,
+  section.home-hero.reference-hero .reference-hero-dots{
+    display:none!important;
+    pointer-events:none!important;
+  }
+}
