@@ -5,7 +5,7 @@ import {useEffect,useState} from "react";
 import {wa} from "../components";
 
 const slides=[
-  {src:"/images/Dr.%20Zain%20Tayyab%20Abbas%20Surgical%20Oncology%20Banner.webp",alt:"Dr. Zain Tayyab Abbas surgical oncology homepage banner"},
+  {src:"/images/Dr.%20Zain%20Tayyab%20Abbas%20Surgical%20Oncology%20Banner1.webp",alt:"Dr. Zain Tayyab Abbas, surgical oncologist in Lahore, featured in the homepage banner"},
   {src:"/images/IMG-20261126-WA0024.jpg",alt:"Dr. Zain Tayyab Abbas wearing green surgical scrubs"},
   {src:"/images/unnamed%20(4).webp",alt:"Surgical oncology care at Dr. Zain Tayyab Abbas clinic"},
   {src:"/images/file_000000006cf88211849a3b77ef72c585.png",alt:"Surgical oncology patient care and consultation"}
