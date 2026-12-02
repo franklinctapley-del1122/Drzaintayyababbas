@@ -457,3 +457,93 @@ When continuing this project:
 5. Update this file after each significant task with date, commit/deployment details, evidence and status.
 6. Ask only for missing facts that cannot be verified; do not make the user repeat details already documented here.
 7. Keep the main market Lahore, Pakistan. Handle overseas targeting as a separately measured secondary workstream.
+
+# 19. Source integration — 110-point Local SEO audit workbook
+
+Source reviewed: Dr_Zain_Tayyab_Abbas_110_Point_Local_SEO_Audit.xlsx (audit date 30 November 2026). The workbook contains nine tabs: Read Me, Dashboard, Checklist, Prompt Tests, NAP Matrix, Competitor Audit, Sources, Lists, and Audit Scope & Findings.
+
+## 19.1 Audit framework
+The workbook organizes 110 checks across 11 areas: ChatGPT Crawl Access; Search Discovery & Indexing; Business Entity & NAP; Local Business Profiles; Service & Location Relevance; Citation-Ready Content; Independent Verification & Trust; Reviews & Local Proof; Structured Data; Technical & Content Quality; and Monitoring & Prompt Testing.
+
+Use the workbook's recommended order: crawl access → discovery → relevance → verification → testing. Its weighted readiness score is an internal project-management measure only, not an OpenAI, ChatGPT or Google ranking score. The workbook's suggested weighting is AI citability 25%, brand authority 20%, content E-E-A-T 20%, technical GEO 15%, schema 10%, and platform optimization 10%. Do not present this as an external platform ranking formula.
+
+Prompt tests distinguish three separate outcomes: discovery, recommendation and citation. Record them separately; appearing in a response is not proof of a recommendation or a citation. Never promise ChatGPT rankings or guaranteed AI visibility because no public ranking formula is available.
+
+## 19.2 Workbook findings to carry into execution
+- The source audit reviewed the Vercel-hosted site and recorded the custom domain plan as not yet connected at that audit time. This conflicts with the current project target domain drzaintayyab.com. Keep drzaintayyab.com as the working canonical domain unless the owner explicitly changes it; do not switch to drzaintayyab.pk based on the historical workbook.
+- The source audit recorded the shared metadata and Physician JSON-LD using a Vercel hostname. Verify the current production metadataBase, canonical URLs, schema URLs, sitemap and robots output against drzaintayyab.com.
+- The sitemap implementation at audit time assigned new Date() to every lastModified value. Replace generated current timestamps with genuine content modification dates, or omit dates where reliable modification dates are unavailable.
+- robots.ts allowed all crawlers via a wildcard rule, but no dedicated OAI-SearchBot rule was recorded. Inspect the live robots.txt and CDN response before changing crawler directives. Distinguish live search crawlers from model-training crawlers; do not blanket-allow or block without understanding the purpose.
+- The inspected source consistently used phone +92 370 5978093. Reconfirm it against the clinic's current official contact details before treating it as canonical NAP data.
+- The workbook records a detailed Johar Town clinic address, while the Valencia clinic address was only given as Valencia Town, Lahore. It explicitly says the exact Valencia street address was not supplied in that audit. Resolve this with the clinic before publishing or synchronizing a more specific address; do not infer it from older copied markup.
+- The site displayed MBBS, FCPS and fellowship training, but the audit did not find a visible professional registration number or direct credential-verification link. Add only verified registration details and official verification references if the doctor/clinic supplies or confirms them.
+- Physician schema at audit time lacked stable @id and sameAs, and clinic-specific MedicalClinic entities and hours were incomplete. The later schema source change is recorded in section 16; verify the deployed graph and clinic data independently.
+- Contact was telephone/WhatsApp-based, with no website form found in the inspected contact page. This is an observation, not a requirement to add a form. Measure phone and WhatsApp clicks and consider a form only if it improves patient access and can be managed securely.
+- Preserve the distinction between actual dedicated clinical services and educational/referral information pages. Do not imply that every topic page represents a service offered by the doctor.
+- GBP verification was marked based on owner confirmation, but categories, hours, services, photos, reviews and NAP were not independently inspected. Treat each as pending verification.
+- Live HTTP status, rendered HTML, mobile usability, Core Web Vitals, broken links, schema validation, Bing profiles, analytics and server logs were outside the workbook's verified evidence.
+
+## 19.3 NAP, competitor and source evidence workflow
+Use the workbook's NAP Matrix to compare clinic/doctor name, phone, each physical address, hours, categories, service area, registration details, profiles and review data. Record the source and date for each value; resolve conflicts before bulk directory updates.
+
+Use the Competitor Audit tab to record which providers appear, are recommended or cited for relevant Lahore queries; capture the exact cited URL, service/location relevance, profile/review evidence, and observed strengths/gaps. Do not copy competitors' medical claims or credentials.
+
+Use the Sources tab to separate official Google/Bing/OpenAI documentation from practical hypotheses. Every recommendation in reporting should identify whether it is source-backed, observed on the site, or an internal hypothesis.
+
+## 19.4 Priority actions added from workbook
+1. Recheck crawl access and live robots response for relevant search crawlers.
+2. Verify indexing/discovery for every sitemap URL and the canonical host.
+3. Complete the NAP matrix for each actual clinic; resolve Valencia address and clinic hours with the owner.
+4. Inspect GBP profiles directly and record evidence for categories, hours, services, images, reviews and appointment links.
+5. Confirm professional credentials and registration using official evidence before adding trust claims.
+6. Validate the live Physician and MedicalClinic graph; test for duplicate or contradictory entities.
+7. Establish a repeatable prompt-testing baseline for discovery, recommendation and citation, with exact prompts, date, engine and cited URLs.
+8. Build the competitor evidence set from actual Lahore SERPs and AI prompt tests; do not substitute assumed competitor lists.
+
+# 20. Additional source reviewed — 1 December homepage capture
+
+Source reviewed: Pasted text(20261201-141122).txt. This is a historical rendered homepage/source and validator capture, not a current live crawl.
+
+The capture shows canonical and Open Graph URLs set to https://drzaintayyab.com, Google site-verification metadata, favicon references, a homepage title of “Surgical Oncologist in Lahore”, and a Physician JSON-LD entity with @id https://drzaintayyab.com/#physician. It also includes the phone number, Oladoc sameAs profile and clinic workLocation entries. These are historical source observations and must be checked against current production output.
+
+The attached historical Schema.org validator capture reported 2 errors and 5 warnings for Physician markup. It flagged jobTitle and alumniOf as unrecognized properties for Physician and the text values “Surgical Oncology” and “General Surgery” as invalid medicalSpecialty enum values. The capture also showed knowsAbout, telephone, url, sameAs and hasCredential fields. This historical result must not be represented as the current validator status. Re-run the current live JSON-LD through Schema.org Validator after the relevant deployment.
+
+Important address conflict: the historical pasted markup contains “Plot 153, Valencia Main Blvd, Block A 2, Valencia Town” for Tayyab Medical & Dental Complex, whereas the later 30 November workbook explicitly says the exact Valencia street address was not supplied in the source audit. Treat this address as unverified until confirmed by the clinic; do not publish or syndicate it solely because it appears in an older markup capture.
+
+# 21. OpenSEO project and market configuration
+
+A separate Pakistan-focused OpenSEO project was created for this local SEO workstream:
+- Project: Dr Zain Tayyab Abbas Website — Pakistan
+- Project ID: 705a3b98-edc3-4ce5-8930-7eddd20d41c0
+- Domain: drzaintayyab.com
+- Location: Pakistan (locationCode 2586)
+- Language: English
+- Project URL: https://app.openseo.so/p/705a3b98-edc3-4ce5-8930-7eddd20d41c0
+
+Business overview, current goal, positioning, writing preferences, the audit workbook summary and key page URLs were added to its project context. Search Console connection still needs to be checked for this new project. Keyword research previously returned INSUFFICIENT_CREDITS, so no search-volume or keyword-difficulty metrics are available. Do not fabricate metrics. The older US-configured project is not the source of truth for Lahore local SEO.
+
+# 22. Source inventory and limitations
+
+Library search for Dr Zain website SEO/SOP/content and local medical SEO material surfaced the 110-point audit workbook and the 1 December pasted homepage/validator capture as the relevant project-specific source files. Search results returned duplicate chunks from these same two files; duplicates are not additional documents. No other project-specific SEO SOP or content brief was surfaced in this search. If more source files become visible in the Library, integrate them here with their filename, date, findings and conflicts rather than silently replacing existing evidence.
+
+# 23. Execution log additions
+
+| Date | Work | Status | Evidence / next step |
+|---|---|---|---|
+| 2026-12-02 | Reviewed 110-point Local SEO audit workbook and integrated its framework, findings, NAP, competitor and prompt-testing workflow | DONE — REVIEWED | Dr_Zain_Tayyab_Abbas_110_Point_Local_SEO_Audit.xlsx; individual checks still require current evidence |
+| 2026-12-02 | Reviewed historical homepage capture and Schema.org validator output | DONE — REVIEWED | Pasted text(20261201-141122).txt; historical capture reports 2 errors and 5 warnings; rerun validator on live production |
+| 2026-12-02 | Created Pakistan-focused OpenSEO project and populated project context | DONE — CREATED | Project 705a3b98-edc3-4ce5-8930-7eddd20d41c0; check GSC connection and keyword research credits |
+| 2026-12-02 | Broader Library search for additional project-specific SEO/SOP/content files | DONE — SEARCHED | Search surfaced the workbook and homepage capture only; continue integrating any newly surfaced source files |
+| 2026-12-02 | Checked Vercel production deployment | DONE — VERIFIED | Production deployment dpl_AZzEBsEFLwbtbMw49FjS8wXXRD5g is READY for commit aaab4841a4cf61842e474cb34186d58f491ba802; this is later than the schema commit, but live schema still needs direct verification |
+
+---
+
+## Updated immediate execution order
+
+1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
+2. Re-run Schema.org Validator on live homepage, specialty, clinic and article pages; record exact errors/warnings.
+3. Complete NAP verification with the clinic, especially Valencia address, hours and clinic phone details.
+4. Check Google Search Console connection for the Pakistan OpenSEO project and export actual query/page data.
+5. Complete the 32-URL crawl and record HTTP status, canonical, indexability, metadata, schema and internal links for each URL.
+6. Establish prompt-testing and competitor baselines for discovery, recommendation and citation in Lahore.
+7. Update this file with evidence and status after each verified change.
