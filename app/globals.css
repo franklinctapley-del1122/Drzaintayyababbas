@@ -1891,12 +1891,7 @@ html,body{overflow-x:clip!important}
 }
 
 
-/* Custom uploaded homepage banner: keep its embedded artwork/text unobstructed */
-.reference-hero.hero-image-only .reference-hero-inner{display:none!important}
-.reference-hero.hero-image-only .reference-hero-image{inset:0}
-
-/* Custom banner slide: remove the white fade/gradient overlay as well */
-.reference-hero.hero-image-only .reference-hero-image::after{display:none!important;background:none!important;opacity:0!important}
+/* Restore homepage hero text and original white gradient overlay on the custom banner */
 
 /* Mobile responsive treatment for the custom homepage banner */
 @media(max-width:600px){
