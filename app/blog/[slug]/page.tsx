@@ -18,7 +18,7 @@ const articles: Record<string, Article> = {
   "cancer-second-opinion-lahore": {
     title: "How to Get a Cancer Second Opinion in Lahore, Step by Step",
     category: "Cancer Care",
-    excerpt: "Learn how to arrange a cancer second opinion in Lahore, which medical records and pathology material to collect, which specialist to consult and how to compare treatment recommendations.",
+    excerpt: "Learn how to get a cancer second opinion in Lahore, which records and pathology slides to bring, which specialist to see and how to compare treatment advice.",
     intro: "A cancer second opinion is an independent review of your diagnosis, relevant investigations and proposed treatment. It can help you understand the findings, clarify whether further review is needed and discuss suitable options with another qualified specialist. This guide explains how to prepare for a second-opinion consultation in Lahore without unnecessarily delaying time-sensitive care.",
     cover: "/images/cancer-second-opinion-lahore.svg",
     shareImage: "/images/dr-zain-tayyab-abbas-main.webp",
@@ -265,7 +265,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title,
       description: article.excerpt,
       type: "article",
-      images: (article.shareImage || article.cover) ? [{ url: article.shareImage || article.cover!, alt: article.coverAlt || article.title }] : undefined
+      images: (article.shareImage || article.cover) ? [{ url: article.shareImage || article.cover!, width: 1200, height: 630, type: "image/webp", alt: article.coverAlt || article.title }] : undefined
     },
     twitter: {
       card: "summary_large_image",
@@ -280,7 +280,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const { slug } = await params;
   const article = articles[slug];
   if (!article) notFound();
-  const articleSchema = {"@context":"https://schema.org","@type":"Article","headline":article.title,"description":article.excerpt,"author":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education"},"image":article.cover ? ["https://drzaintayyab.com"+article.cover] : undefined,"mainEntityOfPage":{"@type":"WebPage","@id":"https://drzaintayyab.com/blog/"+slug},"publisher":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education","url":"https://drzaintayyab.com"},"inLanguage":"en","dateModified":"2026-12-02","reviewedBy":slug === "cancer-second-opinion-lahore" ? {"@type":"Physician","name":"Dr. Zain Tayyab Abbas","url":"https://drzaintayyab.com/about"} : undefined};
+  const articleSchema = {"@context":"https://schema.org","@type":"Article","headline":article.title,"description":article.excerpt,"author":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education"},"image":(article.shareImage || article.cover) ? ["https://drzaintayyab.com"+(article.shareImage || article.cover)] : undefined,"mainEntityOfPage":{"@type":"WebPage","@id":"https://drzaintayyab.com/blog/"+slug},"publisher":{"@type":"Organization","name":"Dr. Zain Tayyab Abbas - Patient Education","url":"https://drzaintayyab.com"},"inLanguage":"en","dateModified":"2026-12-02","reviewedBy":slug === "cancer-second-opinion-lahore" ? {"@type":"Physician","name":"Dr. Zain Tayyab Abbas","url":"https://drzaintayyab.com/about"} : undefined};
   const breadcrumbSchema = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drzaintayyab.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drzaintayyab.com/blog"},{"@type":"ListItem","position":3,"name":article.title,"item":"https://drzaintayyab.com/blog/"+slug}]};
   return <Shell><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/><main className="blog-article-page">
     <div className="container blog-article-wrap">
