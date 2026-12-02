@@ -1889,3 +1889,8 @@ html,body{overflow-x:clip!important}
  .about-approach-grid h2,.about-visit-grid h2{font-size:33px}
  .about-visit-facts{padding:16px 19px}
 }
+
+
+/* Custom uploaded homepage banner: keep its embedded artwork/text unobstructed */
+.reference-hero.hero-image-only .reference-hero-inner{display:none!important}
+.reference-hero.hero-image-only .reference-hero-image{inset:0}
