@@ -2152,3 +2152,109 @@ section.home-hero.reference-hero .reference-hero-image .hero-banner-slide{
 section.home-hero.reference-hero .reference-hero-image .hero-banner-slide.is-active{
   opacity:1!important;
 }
+
+/* First custom banner: place the live headline and CTA in the clear left area of the artwork */
+@media(max-width:850px){
+  section.home-hero.reference-hero.hero-image-only{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    aspect-ratio:1.95/1!important;
+    overflow:hidden!important;
+    background:#fff!important;
+  }
+  section.home-hero.reference-hero.hero-image-only > .reference-hero-image{
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    aspect-ratio:auto!important;
+    z-index:0!important;
+  }
+  section.home-hero.reference-hero.hero-image-only > .reference-hero-image::after{
+    background:linear-gradient(90deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.06) 48%,rgba(255,255,255,0) 64%)!important;
+  }
+  section.home-hero.reference-hero.hero-image-only > .reference-hero-inner{
+    position:absolute!important;
+    inset:0!important;
+    z-index:2!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    width:100%!important;
+    height:100%!important;
+    min-height:0!important;
+    padding:10px 0 12px 4.2%!important;
+    background:transparent!important;
+    pointer-events:none!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-copy{
+    width:56%!important;
+    max-width:56%!important;
+    margin:0!important;
+    padding:0!important;
+    pointer-events:auto!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-copy h1{
+    font-size:clamp(20px,4.3vw,36px)!important;
+    line-height:1.04!important;
+    letter-spacing:-.7px!important;
+    margin:0 0 8px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-lead{
+    max-width:100%!important;
+    font-size:clamp(9px,1.8vw,14px)!important;
+    line-height:1.35!important;
+    margin:0 0 7px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-credentials{
+    font-size:clamp(7px,1.35vw,11px)!important;
+    line-height:1.3!important;
+    margin:0 0 8px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-actions .button{
+    min-height:0!important;
+    padding:8px 12px!important;
+    font-size:clamp(9px,1.6vw,12px)!important;
+    border-radius:4px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only > .reference-hero-arrow{
+    top:50%!important;
+    z-index:5!important;
+  }
+  section.home-hero.reference-hero.hero-image-only > .reference-hero-dots{
+    top:auto!important;
+    bottom:8px!important;
+    z-index:6!important;
+  }
+}
+@media(max-width:480px){
+  section.home-hero.reference-hero.hero-image-only{
+    aspect-ratio:1.75/1!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-copy{
+    width:55%!important;
+    max-width:55%!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-copy h1{
+    font-size:clamp(19px,5vw,25px)!important;
+    margin-bottom:6px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-lead{
+    font-size:clamp(8px,2.15vw,10px)!important;
+    line-height:1.28!important;
+    margin-bottom:5px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-credentials{
+    font-size:7px!important;
+    line-height:1.25!important;
+    margin-bottom:6px!important;
+  }
+  section.home-hero.reference-hero.hero-image-only .hero-actions .button{
+    padding:6px 8px!important;
+    font-size:9px!important;
+  }
+}
