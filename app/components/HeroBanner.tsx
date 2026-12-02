@@ -19,7 +19,7 @@ export default function HeroBanner(){
     const timer=window.setInterval(()=>setActive(v=>(v+1)%slides.length),6000);
     return ()=>window.clearInterval(timer);
   },[]);
-  return <section className="home-hero premium-hero reference-hero">
+  return <section className={`home-hero premium-hero reference-hero ${active===0?"hero-image-only":""}`}>
     <div className="reference-hero-image" aria-label="Clinic and surgical oncology photographs">
       {slides.map((slide,index)=><Image key={slide.src} className={`hero-banner-slide hero-banner-slide-${index+1} ${index===active?"is-active":""}`} src={slide.src} alt={slide.alt} fill sizes="100vw" priority={index===0} loading={index===0?"eager":"lazy"} quality={78} style={{objectFit:"cover",objectPosition:"center 42%",transform:undefined}}/>)}
     </div>
