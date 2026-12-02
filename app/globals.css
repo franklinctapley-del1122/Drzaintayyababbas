@@ -2028,9 +2028,9 @@ html,body{overflow-x:clip!important}
   }
 }
 @media(max-width:480px){
-  .reference-hero-image{aspect-ratio:1.75/1!important}
-  .reference-hero-arrow{top:calc(100vw / 3.5)!important}
-  .reference-hero-dots{top:calc(100vw / 1.75 - 18px)!important}
+  .reference-hero-image{aspect-ratio:1.95/1!important}
+  .reference-hero-arrow{top:calc(100vw / 3.9)!important}
+  .reference-hero-dots{top:calc(100vw / 1.95 - 18px)!important}
   .reference-hero-inner{padding:22px 18px 27px!important}
   .reference-hero .hero-copy h1{font-size:clamp(32px,8.5vw,40px)!important}
   .reference-hero .hero-lead{font-size:14px!important;line-height:1.55!important}
