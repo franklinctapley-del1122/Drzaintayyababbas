@@ -2037,3 +2037,108 @@ html,body{overflow-x:clip!important}
   .reference-hero .hero-credentials{font-size:11px!important}
   .reference-hero .hero-actions .button{width:100%!important}
 }
+
+/* Mobile hero layout hardening: keep all live HTML copy below the image */
+@media(max-width:850px){
+  section.home-hero.reference-hero{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    padding:0!important;
+    overflow:hidden!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-image{
+    position:relative!important;
+    inset:auto!important;
+    order:0!important;
+    flex:none!important;
+    display:block!important;
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:1.95/1!important;
+    z-index:1!important;
+    overflow:hidden!important;
+    background:#f4f8fb!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-image .hero-banner-slide-1{
+    object-fit:contain!important;
+    object-position:center center!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner{
+    position:relative!important;
+    inset:auto!important;
+    order:1!important;
+    display:flex!important;
+    flex:none!important;
+    width:100%!important;
+    height:auto!important;
+    min-height:0!important;
+    margin:0!important;
+    padding:24px 20px 30px!important;
+    transform:none!important;
+    z-index:2!important;
+    background:#fff!important;
+    align-items:flex-start!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner > .hero-copy{
+    position:relative!important;
+    inset:auto!important;
+    width:100%!important;
+    max-width:720px!important;
+    margin:0 auto!important;
+    padding:0!important;
+    transform:none!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner h1{
+    font-size:clamp(34px,8vw,48px)!important;
+    line-height:1.08!important;
+    margin:0 0 14px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner .hero-lead{
+    max-width:100%!important;
+    font-size:15px!important;
+    line-height:1.55!important;
+    margin:0 0 16px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner .hero-credentials{
+    font-size:12px!important;
+    line-height:1.6!important;
+    margin:0 0 18px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner .hero-actions .button{
+    min-height:46px!important;
+    padding:13px 22px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-arrow{
+    z-index:5!important;
+    top:calc((100vw - 0px) / 3.9)!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-dots{
+    z-index:6!important;
+    top:calc(100vw / 1.95 - 18px)!important;
+    bottom:auto!important;
+  }
+}
+@media(max-width:480px){
+  section.home-hero.reference-hero > .reference-hero-image{
+    aspect-ratio:1.95/1!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner{
+    padding:21px 17px 26px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner h1{
+    font-size:clamp(32px,8.5vw,40px)!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner .hero-lead{
+    font-size:14px!important;
+  }
+  section.home-hero.reference-hero > .reference-hero-inner .hero-actions .button{
+    display:flex!important;
+    width:100%!important;
+    justify-content:center!important;
+  }
+}
