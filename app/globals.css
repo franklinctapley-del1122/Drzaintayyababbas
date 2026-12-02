@@ -1897,3 +1897,36 @@ html,body{overflow-x:clip!important}
 
 /* Custom banner slide: remove the white fade/gradient overlay as well */
 .reference-hero.hero-image-only .reference-hero-image::after{display:none!important;background:none!important;opacity:0!important}
+
+/* Mobile responsive treatment for the custom homepage banner */
+@media(max-width:600px){
+ .home-hero.reference-hero.hero-image-only{
+   height:auto;
+   min-height:0;
+   aspect-ratio:16/9;
+   background:#fff;
+ }
+ .reference-hero.hero-image-only .reference-hero-image{
+   inset:0;
+   background:#fff;
+ }
+ .reference-hero.hero-image-only .reference-hero-image .hero-banner-slide{
+   object-fit:contain!important;
+   object-position:center center!important;
+ }
+ .reference-hero.hero-image-only .reference-hero-arrow,
+ .reference-hero.hero-image-only .reference-hero-dots{
+   display:none!important;
+ }
+}
+@media(min-width:601px) and (max-width:850px){
+ .home-hero.reference-hero.hero-image-only{
+   height:auto;
+   min-height:0;
+   aspect-ratio:16/7;
+ }
+ .reference-hero.hero-image-only .reference-hero-image .hero-banner-slide{
+   object-fit:contain!important;
+   object-position:center center!important;
+ }
+}
