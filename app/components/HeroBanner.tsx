@@ -16,7 +16,7 @@ export default function HeroBanner(){
   const next=()=>setActive(v=>(v+1)%slides.length);
   const prev=()=>setActive(v=>(v+slides.length-1)%slides.length);
   useEffect(()=>{
-    const timer=window.setInterval(()=>setActive(v=>(v+1)%slides.length),6000);
+    const timer=window.setInterval(()=>setActive(v=>(v+1)%slides.length),9000);
     return ()=>window.clearInterval(timer);
   },[]);
   return <section className={`home-hero premium-hero reference-hero ${active===0?"hero-image-only":""}`}>
