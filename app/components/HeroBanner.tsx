@@ -5,6 +5,7 @@ import {useEffect,useState} from "react";
 import {wa} from "../components";
 
 const slides=[
+  {src:"/images/Dr.%20Zain%20Tayyab%20Abbas%20Surgical%20Oncology%20Banner.webp",alt:"Dr. Zain Tayyab Abbas surgical oncology homepage banner"},
   {src:"/images/IMG-20261126-WA0024.jpg",alt:"Dr. Zain Tayyab Abbas wearing green surgical scrubs"},
   {src:"/images/unnamed%20(4).webp",alt:"Surgical oncology care at Dr. Zain Tayyab Abbas clinic"},
   {src:"/images/file_000000006cf88211849a3b77ef72c585.png",alt:"Surgical oncology patient care and consultation"}
@@ -20,7 +21,7 @@ export default function HeroBanner(){
   },[]);
   return <section className="home-hero premium-hero reference-hero">
     <div className="reference-hero-image" aria-label="Clinic and surgical oncology photographs">
-      {slides.map((slide,index)=><Image key={slide.src} className={`hero-banner-slide hero-banner-slide-${index+1} ${index===active?"is-active":""}`} src={slide.src} alt={slide.alt} fill sizes="100vw" priority={index===0} loading={index===0?"eager":"lazy"} quality={78} style={{objectFit:"cover",objectPosition:"center 42%",transform:index===0?"scaleX(-1)":undefined}}/>)}
+      {slides.map((slide,index)=><Image key={slide.src} className={`hero-banner-slide hero-banner-slide-${index+1} ${index===active?"is-active":""}`} src={slide.src} alt={slide.alt} fill sizes="100vw" priority={index===0} loading={index===0?"eager":"lazy"} quality={78} style={{objectFit:"cover",objectPosition:"center 42%",transform:undefined}}/>)}
     </div>
     <div className="container reference-hero-inner"><div className="hero-copy">
       <div className="eyebrow">Dr. Zain Tayyab Abbas · Lahore</div>
