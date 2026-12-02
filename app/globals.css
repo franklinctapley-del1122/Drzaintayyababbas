@@ -2142,3 +2142,13 @@ html,body{overflow-x:clip!important}
     justify-content:center!important;
   }
 }
+
+/* Carousel source of truth: React active slide controls visibility, not CSS keyframes */
+section.home-hero.reference-hero .reference-hero-image .hero-banner-slide{
+  animation:none!important;
+  opacity:0!important;
+  transition:opacity .55s ease!important;
+}
+section.home-hero.reference-hero .reference-hero-image .hero-banner-slide.is-active{
+  opacity:1!important;
+}
