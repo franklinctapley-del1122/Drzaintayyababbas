@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/online-consultation",
     "/blog",
     "/blog/surgical-oncology-consultation",
+    "/blog/cancer-second-opinion-lahore",
     "/blog/breast-self-assessment",
     "/blog/thyroid-nodules-assessment",
     "/blog/colorectal-consultation-preparation",
