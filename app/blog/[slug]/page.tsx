@@ -45,10 +45,7 @@ const articles: Record<string, Article> = {
       { question: "Should I confirm the consultation fee before visiting?", answer: "Yes. Ask the clinic or hospital about the consultation fee, appointment timing and whether report review or additional services have separate charges. Fees and availability can change." }
     ],
     sources: [
-      { label: "Shaukat Khanum - Surgical Oncology, Lahore", url: "https://shaukatkhanum.org.pk/clinical-services/surgical-oncology-at-skmchrc-lahore/" },
-      { label: "Shaukat Khanum - Medical Oncology, Lahore", url: "https://shaukatkhanum.org.pk/clinical-services/medical-oncology-at-skmchrc-lahore/" },
-      { label: "Shaukat Khanum - Clinical Services", url: "https://shaukatkhanum.org.pk/clinical-services/" },
-      { label: "Pakistan Medical and Dental Council", url: "https://www.pmdc.pk/" }
+      { label: "Shaukat Khanum Memorial Cancer Hospital & Research Centre – Clinical Services", url: "https://shaukatkhanum.org.pk/clinical-services/" }
     ],
     related: ["/blog/cancer-second-opinion-lahore", "/blog/surgical-oncology-consultation", "/specialties/surgical-oncology", "/contact", "/appointment-booking"]
   },
