@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog",
     "/blog/surgical-oncology-consultation",
     "/blog/cancer-second-opinion-lahore",
+    "/blog/private-clinic-vs-hospital-cancer-centre-for-surgery-in-lahore",
     "/blog/breast-self-assessment",
     "/blog/thyroid-nodules-assessment",
     "/blog/colorectal-consultation-preparation",
