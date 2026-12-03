@@ -280,6 +280,7 @@ export function generateStaticParams() {
 }
 
 const articleSeoTitles: Record<string, string> = {
+  "private-clinic-vs-hospital-cancer-centre-for-surgery-in-lahore": "Private Clinic vs Hospital Cancer Centre in Lahore | Guide",
   "breast-self-assessment": "Breast Awareness & Self-Assessment Guide | Lahore",
   "surgical-oncology-consultation": "Surgical Oncology Consultation: Patient Guide | Lahore",
   "thyroid-nodules-assessment": "Thyroid Nodule Assessment & Tests | Patient Guide",
