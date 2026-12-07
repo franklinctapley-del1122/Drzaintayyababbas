@@ -718,3 +718,15 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Added references from NHS, Cancer Research UK and the National Cancer Institute. The page retains the existing patient-information template and canonical URL.
 - Code commit: `ee28676a28012ee59b2de4149898f81fa9a4562a`.
 - Follow-up: verify the Vercel production build is READY and inspect rendered metadata, canonical, H1, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed; check Google Search Console separately.
+
+
+## 41. Testicular cancer surgery consultation landing page — 7 December 2026
+
+- Following the user's confirmation that Dr. Zain Tayyab Abbas performs testicular cancer surgery, converted `/specialties/testicular-cancer-information` from an educational-only guide into a focused Lahore surgical consultation and treatment landing page.
+- Updated the page H1/title content, metadata title and description, consultation introduction, surgical treatment-planning sections, hospital-arrangement guidance, preparation checklist and FAQs to reflect the confirmed service.
+- Added a focused section on choosing a testicular cancer surgeon in Lahore, using neutral patient-selection criteria and avoiding unsupported “best surgeon” claims.
+- Clinical accuracy guardrails: the page does not label Dr. Zain as a urologist. It explains that testicular cancer care requires coordination with appropriate urology and oncology specialists, and does not claim chemotherapy or every part of the cancer pathway as a clinic service. It does not name a specific operation as personally performed because the exact procedure scope was not separately specified.
+- Retained urgent guidance that sudden severe testicular pain requires immediate emergency assessment, and retained discussion of fertility preservation and sperm banking before treatment where appropriate.
+- Added a consultation preparation note directing patients to bring ultrasound, tumour-marker, histopathology and staging records and to confirm hospital arrangements with the clinic.
+- Code commits: `26ca74b3a1c4bf5056348dfc0aa2d51ae218df6a` and `81369d2a29136d0cd6e29bfbdae518454120b702`.
+- Follow-up: verify Vercel production build and inspect rendered H1, title, description, canonical, FAQ schema, consultation CTA, mobile layout and internal links. Do not claim ranking or indexation without Search Console evidence.
