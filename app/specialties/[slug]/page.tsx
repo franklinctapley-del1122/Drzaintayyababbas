@@ -338,6 +338,7 @@ const services: Record<string, Service> = {
       ["Does thyroid cancer always require surgery?", "Treatment depends on the cancer type, size, extent, risk features and individual circumstances. A treating specialist should explain the options after reviewing the diagnosis."],
       ["Will I need thyroid medication after surgery?", "Some patients need thyroid hormone replacement after thyroid surgery, particularly if the whole gland is removed. Medication needs depend on the extent of surgery and remaining thyroid function."],
       ["Which reports should I bring for a thyroid consultation?", "Bring the ultrasound report and images, FNA or pathology results, thyroid blood tests, previous specialist letters and a current medication list."],
+      ["Does Dr. Zain provide thyroid cancer surgery in Lahore?", "Yes. Dr. Zain Tayyab Abbas provides thyroid surgery and thyroid cancer surgery. The appropriate operation depends on the confirmed diagnosis, pathology, imaging and individual clinical assessment. Contact the clinic to confirm appointment availability and the hospital arrangement for your case."],
       ["How can I arrange a thyroid assessment in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule and whether an appropriate consultation or referral pathway is available."]
     ]
   },
