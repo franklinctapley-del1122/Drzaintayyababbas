@@ -638,3 +638,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Updated SEO title to `Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas` and revised the meta description.
 - Code commit: `c2824bd5ebde7dfd99e530a21049048cb6ba4156`.
 - Follow-up: verify Vercel production build is READY and inspect the live page's title, description, canonical, H1, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed from this content update.
+
+
+## 35. Hernia consultation landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/hernia-information` from a general patient-guide page into a focused Lahore hernia consultation landing page.
+- Updated the SEO title to `Hernia Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas` and revised the page summary and opening content around assessment of suspected or diagnosed groin, abdominal and incisional hernias.
+- Added focused sections for when to seek consultation, hernia types assessed, clinical assessment, monitoring versus repair discussions, open versus laparoscopic approaches, records to bring, emergency warning signs, clinic contact and a concise FAQ set with FAQPage structured data.
+- Linked the page to the general surgery and advanced laparoscopic surgery consultation pages.
+- Kept the clinical service claim cautious: the page describes assessment and treatment planning only. It does not claim that Dr. Zain personally performs every hernia repair or that every technique is available; specific procedure and hospital arrangements must be confirmed with the clinic.
+- Code commit: `899b9439a579e8c296a8d9c12e7286c0ac8693e8`.
+- Follow-up: verify the Vercel production build is READY and inspect rendered title, description, canonical, H1, FAQ schema, mobile CTA and internal links. No ranking or indexing outcome is claimed from this content update.
