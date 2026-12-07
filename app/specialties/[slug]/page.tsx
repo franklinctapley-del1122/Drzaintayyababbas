@@ -372,33 +372,39 @@ const services: Record<string, Service> = {
     ]
   },
   "uterine-cancer-information": {
-    title: "Uterine Cancer Information",
-    short: "Patient information about uterine and endometrial cancer assessment",
-    intro: "Uterine cancer often refers to cancer arising from the lining of the uterus, called the endometrium. Abnormal bleeding, especially after menopause, needs medical assessment rather than self-diagnosis.",
-    context: "This is a patient guide to endometrial and uterine cancer symptoms and investigations. Abnormal vaginal bleeding, particularly after menopause, should be assessed by a qualified clinician. Tests may include pelvic examination, ultrasound and endometrial sampling depending on the presentation. Suspected uterine cancer should be referred to an appropriate gynaecology or gynaecological oncology team.",
+    title: "Uterine (Endometrial) Cancer Information",
+    short: "Uterine and endometrial cancer patient guide for Lahore covering symptoms, investigations, biopsy, staging and referral to gynaecology or gynaecological oncology.",
+    intro: "Uterine cancer is a general term for cancers that begin in the uterus. The most common type starts in the lining of the uterus and is called endometrial cancer. Unusual vaginal bleeding, particularly any bleeding after menopause, needs prompt medical assessment. Symptoms do not confirm cancer, but they should not be ignored.",
+    context: "This page provides patient information about uterine and endometrial cancer. Assessment is usually led by a gynaecologist and, when cancer is suspected or confirmed, an appropriate gynaecological oncology team. Depending on the symptoms, investigations may include pelvic examination, transvaginal ultrasound, hysteroscopy and endometrial biopsy. If cancer is diagnosed, specialist teams may arrange further imaging and pathology review to plan care. This educational page does not advertise a dedicated uterine cancer surgery service at Dr. Zain Tayyab Abbas's clinic.",
     topics: [
-      ["Symptoms that need assessment", "Unusual vaginal bleeding, including bleeding after menopause, should be assessed promptly by a qualified healthcare professional. Many causes are not cancer, but investigation is important."],
-      ["How diagnosis is investigated", "Assessment may include pelvic examination, ultrasound and sampling of the uterine lining. The clinician determines which tests are appropriate."],
-      ["Understanding pathology and staging", "The tissue sample helps identify the diagnosis and tumour features. Further investigations may be used to understand the extent of disease."],
-      ["Referral and treatment planning", "Management depends on pathology, stage and individual health. Referral to a gynaecologist or gynaecological oncologist may be needed to discuss treatment options."]
+      ["Symptoms that need medical assessment", "Possible symptoms include vaginal bleeding or spotting after menopause, bleeding between periods, unusually heavy periods, a change in vaginal discharge, or persistent pelvic discomfort. Bleeding after menopause should always be assessed. These symptoms can have causes other than cancer, so they need clinical evaluation rather than self-diagnosis."],
+      ["Ultrasound, hysteroscopy and endometrial biopsy", "Investigations depend on the symptoms and examination. They may include a transvaginal ultrasound to assess the uterus, hysteroscopy to look inside the uterine cavity, and an endometrial biopsy to collect tissue from the lining. A pathologist examines the tissue to help establish the diagnosis. Ultrasound alone does not confirm or rule out every type of uterine cancer."],
+      ["Understanding pathology and cancer type", "The pathology report helps identify the cancer type and relevant features. Most cancers commonly called womb cancer arise from the endometrium, while uterine sarcomas are less common and are different diseases. The distinction matters because investigations and treatment planning may differ. Ask the treating specialist to explain the exact diagnosis and any additional pathology tests."],
+      ["Staging and treatment planning", "If cancer is confirmed, the specialist team may recommend MRI, CT, PET or other tests to assess the extent of disease. Treatment depends on the exact tumour type, stage, pathology findings, general health and personal circumstances. Surgery is commonly an important treatment for endometrial cancer, while radiotherapy, chemotherapy, hormone treatment or other medicines may be considered in selected cases. The gynaecological oncology team should explain the recommended plan and alternatives."],
+      ["Why gynaecological oncology care matters", "Uterine cancer is managed through gynaecology and, where appropriate, gynaecological oncology services. The team may include gynaecological oncologists, radiologists, pathologists, medical and radiation oncologists, specialist nurses and other professionals. Patients should confirm which specialist team will coordinate diagnosis, treatment and follow-up."],
+      ["Fertility, menopause and follow-up questions", "Treatment can affect fertility and hormonal health. If future pregnancy is important, raise this with the gynaecology or gynaecological oncology team before treatment begins; options depend on the diagnosis and whether fertility-sparing care is medically appropriate. Ask about recovery, side effects, follow-up visits and symptoms that should be reported."]
     ],
-    preparation: ["Pelvic ultrasound and other imaging reports", "Endometrial biopsy or histopathology report", "Previous gynaecology letters and treatment records", "Current medicines and relevant medical history", "A note of symptoms and when they began"],
-    uniqueTitle: "Do not ignore postmenopausal bleeding",
-    uniqueText: "Bleeding after menopause should always be discussed with a healthcare professional. It does not automatically mean cancer, but it requires appropriate assessment to identify the cause.",
-    related: ["surgical-oncology", "clinics"],
+    preparation: ["A record of bleeding, discharge or pelvic symptoms and when they began", "Pelvic or transvaginal ultrasound reports and original images", "Hysteroscopy, endometrial biopsy and histopathology reports", "MRI, CT, PET or other staging reports and original images, if performed", "Previous gynaecology letters, treatment records and referral notes", "Current medicines, allergies and relevant medical history", "Questions about the diagnosis, treatment options, fertility and follow-up"],
+    uniqueTitle: "Bleeding after menopause should never be ignored",
+    uniqueText: "Any vaginal bleeding after menopause needs medical assessment, even if it happens only once or is light spotting. It does not automatically mean cancer, but a clinician should assess the cause and decide whether ultrasound, hysteroscopy or endometrial sampling is needed. Do not delay arranging an appointment while waiting for symptoms to recur.",
+    related: ["clinics"],
     sources: [
-      ["NHS: Womb (Uterus) Cancer", "https://www.nhs.uk/conditions/womb-cancer/"],
-      ["Cancer Research UK: Womb Cancer Diagnosis", "https://www.cancerresearchuk.org/about-cancer/womb-cancer/getting-diagnosed"]
+      ["NHS: Womb (Uterus) Cancer Symptoms", "https://www.nhs.uk/conditions/womb-cancer/symptoms/"],
+      ["NHS: Womb Cancer Tests and Next Steps", "https://www.nhs.uk/conditions/womb-cancer/tests-and-next-steps/"],
+      ["NHS: Womb Cancer Treatment", "https://www.nhs.uk/conditions/womb-cancer/treatment/"],
+      ["NCCN Guidelines for Patients: Uterine Cancer (2026)", "https://vicc.org/sites/default/files/2026-09/uterine-patient.pdf"]
     ],
     faqs: [
-      ["What is uterine or endometrial cancer?", "Endometrial cancer begins in the lining of the uterus. Other uterine cancers are less common and have different features."],
-      ["Is bleeding after menopause a warning sign?", "It can have several causes, but it should always be assessed by a healthcare professional."],
-      ["How is endometrial cancer diagnosed?", "Diagnosis commonly involves sampling the uterine lining and examining the tissue in a laboratory."],
-      ["Does an ultrasound confirm uterine cancer?", "Ultrasound can help assess the uterus but tissue sampling is often needed to establish a diagnosis."],
-      ["Which specialist manages uterine cancer?", "A gynaecologist or gynaecological oncologist is commonly involved. The appropriate referral depends on the diagnosis and local services."],
-      ["What should I bring to an appointment?", "Bring imaging, biopsy results, previous clinic letters, medication details and a timeline of symptoms."],
-      ["Is surgery always required?", "Treatment depends on the exact diagnosis, stage and health of the patient. The specialist team explains the available options."],
-      ["How can I seek a referral?", "Contact your treating clinician or clinic to confirm the appropriate specialist pathway."]
+      ["What is uterine or endometrial cancer?", "Uterine cancer refers to cancers that begin in the uterus. The most common type starts in the lining of the uterus and is called endometrial cancer. Uterine sarcomas are less common and are a different type of disease."],
+      ["Is bleeding after menopause a warning sign?", "Yes. Any vaginal bleeding or spotting after menopause should be assessed by a healthcare professional. It can have non-cancer causes, but it should not be ignored."],
+      ["What are common symptoms of uterine cancer?", "Symptoms can include bleeding after menopause, bleeding between periods, unusually heavy periods, changes in vaginal discharge or pelvic discomfort. These symptoms do not confirm cancer and need medical assessment."],
+      ["How is endometrial cancer diagnosed?", "Assessment may include pelvic examination, transvaginal ultrasound, hysteroscopy and an endometrial biopsy. A pathologist examines the tissue sample to establish the diagnosis."],
+      ["Does an ultrasound confirm uterine cancer?", "No. Ultrasound can help assess the uterus, but tissue sampling is often needed to diagnose endometrial cancer. The specialist decides which investigations are appropriate."],
+      ["Which specialist manages uterine cancer?", "A gynaecologist usually leads the initial assessment. If cancer is suspected or confirmed, care should be coordinated with an appropriate gynaecological oncology team."],
+      ["What tests may be needed after diagnosis?", "Depending on the pathology and clinical findings, the team may recommend MRI, CT, PET or other investigations to assess the extent of disease and plan treatment."],
+      ["Is surgery always required for uterine cancer?", "Treatment depends on the exact cancer type, stage, pathology and the patient's health. Surgery is commonly important for endometrial cancer, but other treatments may be used in selected situations. The specialist team should explain the individual plan."],
+      ["Can uterine cancer treatment affect fertility?", "Yes. Some treatments affect the ability to become pregnant. If fertility is important, discuss this with the gynaecology or gynaecological oncology team before treatment. Fertility-sparing options are suitable only for selected cases."],
+      ["Does this page advertise uterine cancer surgery at Dr. Zain's clinic?", "No. This is an educational patient guide. Uterine cancer assessment and treatment should be led by gynaecology or gynaecological oncology. Patients should contact the relevant specialist service for diagnosis and treatment planning."]
     ]
   },
   "testicular-cancer-information": {
@@ -629,7 +635,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
     "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Consultation in Lahore | Dr. Zain Tayyab Abbas",
-    "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
+    "uterine-cancer-information": "Uterine & Endometrial Cancer Symptoms, Diagnosis and Care in Lahore | Patient Guide",
     "testicular-cancer-information": "Testicular Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "sarcoma-information": "Sarcoma Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
