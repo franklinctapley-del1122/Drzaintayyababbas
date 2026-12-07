@@ -616,3 +616,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Preserved appropriate multidisciplinary-care wording and clarified that the specific operation and treatment sequence depend on the individual case.
 - Code commit: `c27069d93c1dc6e96eaaa9fdc138081ff641ee8e`.
 - Production build and rendered-page verification remain pending.
+
+
+## 33. General surgery consultation landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/general-surgery` as a focused individual-doctor consultation landing page targeting the relevant Lahore intent, with the H1 “General Surgeon in Lahore”.
+- Replaced the generic patient-guide layout on this service page with concise sections for common reasons to seek a general surgeon's opinion, what the consultation covers, urgent warning signs, records to bring, clinic contact and a focused FAQ.
+- Updated the meta description to describe consultation for hernia, gallbladder, appendix and abdominal concerns.
+- Kept the service scope accurate: the page describes assessment and consultation only and does not claim that every listed operation or condition is a procedure personally performed by Dr. Zain.
+- Preserved the clinic contact and location details already used on the site; patients are instructed to confirm availability and timings before travelling.
+- Code commit: `9731c984462ae9b829774355ecd8bc046c3546bd`.
+- Follow-up: verify the Vercel production build is READY, then inspect the live H1, title, description, canonical, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed from this content update.
