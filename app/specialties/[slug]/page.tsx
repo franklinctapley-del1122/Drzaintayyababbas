@@ -492,10 +492,10 @@ const services: Record<string, Service> = {
     ]
   },
   "gallbladder-surgery-information": {
-    title: "Gallbladder Surgery Information",
-    short: "Patient guide to gallstones, gallbladder symptoms, diagnosis and when gallbladder removal may be considered",
-    intro: "Gallstones are common and may be found without causing symptoms. When stones cause repeated pain or complications, a clinician may discuss treatment, including an operation to remove the gallbladder (cholecystectomy). This guide explains common symptoms, the tests used in assessment, the difference between laparoscopic and open surgery, and questions to discuss with a surgeon. It is general information, not a diagnosis or a substitute for an individual consultation.",
-    context: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for patients with gallstones or gallbladder-related symptoms. Assessment may include the history of pain, examination, ultrasound and relevant blood tests. Some gallstones do not cause symptoms and may not need an operation; when treatment is needed, the options depend on symptoms, complications and individual health.",
+    title: "Gallbladder Surgery Consultation",
+    short: "Gallbladder surgeon consultation in Lahore for gallstones, gallbladder symptoms and discussion of suitable gallbladder removal options.",
+    intro: "Dr. Zain Tayyab Abbas provides gallbladder surgery consultation in Lahore for patients with diagnosed gallstones, recurring upper abdominal pain or suspected gallbladder disease. The consultation reviews symptoms, ultrasound findings, relevant blood tests and medical history to discuss whether observation, further investigation or gallbladder removal may be appropriate. When surgery is considered, the options may include laparoscopic cholecystectomy or an open approach depending on the individual case. Contact the clinic to confirm current procedure and hospital arrangements.",
+    context: "Dr. Zain Tayyab Abbas assesses patients with gallstones and gallbladder-related symptoms in Lahore. The consultation may include review of pain episodes, abdominal ultrasound, liver function tests and other relevant investigations. Some gallstones do not need treatment, while recurring symptoms or complications may lead to a discussion about gallbladder removal. Public provider listings include gallbladder surgery and laparoscopic treatment for gallstones; the suitable procedure, current availability and hospital are confirmed with the clinic for each patient.",
     topics: [
       ["What are gallstones?", "Gallstones are hardened deposits that form in the gallbladder. Some people have no symptoms and discover stones during a scan for another reason. Others develop pain when a stone blocks the normal flow of bile. The presence of stones alone does not automatically mean that an operation is required."],
       ["Symptoms of gallbladder disease", "A gallbladder attack commonly causes pain in the upper right or upper middle abdomen. Pain may last from minutes to hours and can be accompanied by nausea or vomiting. Similar symptoms can arise from other conditions, so a clinical assessment is important rather than assuming that every episode of abdominal pain is caused by gallstones."],
@@ -623,7 +623,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
     "sarcoma-information": "Sarcoma Information | Lahore Patient Guide",
-    "gallbladder-surgery-information": "Gallbladder Surgery Information | Lahore Guide",
+    "gallbladder-surgery-information": "Gallbladder Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "hernia-information": "Hernia Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas"
   };
   const description = service.short;
@@ -664,7 +664,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "colorectal-cancer-consultation": "colorectal cancer consultation",
     "endocrine-surgery": "endocrine surgery consultation",
     "general-surgery": "general surgery consultation",
-    "gallbladder-surgery-information": "gallbladder surgery information",
+    "gallbladder-surgery-information": "gallbladder surgery consultation",
     "hernia-information": "hernia assessment and repair information",
     "thyroid-cancer-information": "thyroid cancer patient information",
     "gastric-cancer-information": "stomach cancer patient information",
@@ -893,6 +893,111 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>Hernia consultation in Lahore</h2>
               <div className="faq-list">
                 {herniaFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
+
+  if (slug === "gallbladder-surgery-information") {
+    const gallbladderFaqs = [
+      ["When should I see a gallbladder surgeon in Lahore?", "Arrange a consultation if you have recurring pain in the upper right or upper middle abdomen, gallstones on ultrasound, or a referral for gallbladder surgery. Contact the clinic first to confirm appointment availability and the current service arrangements."],
+      ["Does every gallstone need gallbladder surgery?", "No. Gallstones that cause no symptoms often do not need treatment. Surgery may be discussed for recurring symptoms or complications, based on the diagnosis, ultrasound findings, general health and individual risks."],
+      ["What happens during a gallbladder consultation?", "The surgeon reviews the history and pattern of pain, associated symptoms, medical conditions, medicines, ultrasound findings and relevant blood tests. The consultation helps determine whether observation, further tests or a discussion about surgery is appropriate."],
+      ["What is laparoscopic gallbladder surgery?", "Laparoscopic cholecystectomy removes the gallbladder through small abdominal incisions using a camera and instruments. It is commonly used when suitable, but the safest approach depends on the patient's condition and operative findings."],
+      ["Can gallbladder surgery be performed as open surgery?", "Yes. Open surgery may be appropriate in some circumstances, and an operation that begins laparoscopically may need to be changed to an open approach for safety. The surgeon explains the reason and options for the individual case."],
+      ["What tests should I bring to a gallbladder surgery consultation?", "Bring your abdominal ultrasound report and images, liver function tests and other recent blood results, previous emergency or hospital records, current medicines and details of your pain episodes."],
+      ["What are warning signs of a gallbladder complication?", "Severe or persistent abdominal pain, fever or chills, repeated vomiting, or yellowing of the skin or eyes needs urgent medical assessment. Do not wait for a routine appointment if these symptoms occur."],
+      ["How long is recovery after gallbladder removal?", "Recovery varies with the surgical approach, general health and whether complications occur. Recovery is usually longer after open surgery than after an uncomplicated laparoscopic operation. Follow the operating team's instructions."],
+      ["What are the risks of gallbladder removal?", "Potential risks include bleeding, infection, anaesthetic complications, bile leakage and bile duct injury. Individual risks vary, so discuss the expected benefits, alternatives and risks with the operating surgeon before consenting."],
+      ["How can I book a gallbladder surgery consultation in Lahore?", "WhatsApp the clinic at +92 370 5978093 to confirm appointment availability, current timings, the appropriate clinic location and whether the proposed procedure can be arranged for your case."]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Gallbladder surgery consultation · General and laparoscopic surgery · Lahore"
+            title="Gallbladder Surgeon Consultation in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides consultation for patients with gallstones, recurring gallbladder pain or suspected gallbladder disease. The appointment reviews symptoms, ultrasound and blood test findings, and whether gallbladder removal may be appropriate. The procedure and hospital arrangement are confirmed for each individual case."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">GALLBLADDER SURGERY CONSULTATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Gallstone and gallbladder assessment</h2>
+                <p>Gallstones may cause no symptoms, or they may lead to repeated episodes of pain in the upper right or upper middle abdomen, sometimes with nausea or vomiting. Similar symptoms can have other causes, so assessment should consider the full history, examination and investigation results rather than assuming that every abdominal pain episode is due to gallstones.</p>
+                <h2 className="specialty-section-title">When to seek a gallbladder surgeon's opinion</h2>
+                <ul>
+                  <li>Gallstones identified on an abdominal ultrasound</li>
+                  <li>Repeated pain in the upper right or upper middle abdomen</li>
+                  <li>Episodes of pain associated with nausea or vomiting</li>
+                  <li>A previous emergency visit or hospital admission for suspected gallbladder inflammation</li>
+                  <li>A referral to discuss gallbladder removal or another treatment option</li>
+                </ul>
+                <h2 className="specialty-section-title">What the consultation covers</h2>
+                <ul>
+                  <li>Review of pain episodes, associated symptoms and relevant medical history</li>
+                  <li>Review of ultrasound findings and liver function or other blood tests, if available</li>
+                  <li>Assessment of whether the symptoms and investigations are consistent with gallstone disease</li>
+                  <li>Discussion of observation, further investigations or whether gallbladder removal may be appropriate</li>
+                  <li>Explanation of the proposed approach, relevant risks, alternatives and recovery if surgery is considered</li>
+                </ul>
+                <h2 className="specialty-section-title">Laparoscopic gallbladder removal (cholecystectomy)</h2>
+                <p>Laparoscopic cholecystectomy removes the gallbladder through small abdominal incisions using a camera and surgical instruments. It is a commonly used approach when clinically suitable. Dr. Zain's public provider listings include gallbladder surgery and laparoscopic treatment for gallstones; patients should contact the clinic to confirm the current procedure arrangement, operating hospital and suitability for their case.</p>
+                <p>Open surgery may be safer in some circumstances, including certain cases involving inflammation, scarring or difficult anatomy. An operation that starts laparoscopically may also need to be changed to an open approach if this is the safer option. The final decision depends on the clinical assessment and operative findings.</p>
+                <h2 className="specialty-section-title">When a gallbladder problem may be urgent</h2>
+                <p>Seek urgent medical assessment for severe or persistent abdominal pain, fever or chills, repeated vomiting, or yellowing of the skin or eyes. These symptoms can indicate inflammation, infection or a blocked bile duct. Do not wait for a routine clinic appointment if symptoms are severe or rapidly worsening.</p>
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>{service.preparation.map((item) => <li key={item}>{item}</li>)}</ul>
+                <p>Bring the actual ultrasound images as well as the written report if available. Do not delay urgent medical care while collecting records.</p>
+                <h2 className="specialty-section-title">Request a gallbladder surgery consultation in Lahore</h2>
+                <p>Contact the clinic before travelling to confirm appointment availability, the correct location and whether the proposed procedure can be arranged for your case. Hospital arrangements may vary according to the procedure and individual clinical needs.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/general-surgery">General surgery consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
+                <p className="small-note">Not every gallstone requires surgery, and not every patient is suitable for a laparoscopic approach. The decision, procedure and hospital arrangement are confirmed after individual assessment.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">GALLBLADDER SURGERY CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>WhatsApp the clinic to confirm suitability, availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best gallbladder surgeon in Lahore</h2>
+              <p>When comparing gallbladder surgeons, ask whether the diagnosis and ultrasound findings support surgery, whether a laparoscopic or open approach is appropriate, how complications or a change in approach would be managed, which hospital would be used and what follow-up is provided. The right surgeon should explain the benefits, alternatives and individual risks clearly; no online ranking can determine the best choice for every patient.</p>
+            </div>
+          </section>
+          <CTA />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            "mainEntity":gallbladderFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              "name":question,
+              "acceptedAnswer":{"@type":"Answer","text":answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Gallbladder surgery consultation in Lahore</h2>
+              <div className="faq-list">
+                {gallbladderFaqs.map(([question,answer]) => (
                   <details key={question}>
                     <summary>{question}<span>＋</span></summary>
                     <p>{answer}</p>
