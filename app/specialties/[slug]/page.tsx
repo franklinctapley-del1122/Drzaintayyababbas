@@ -634,7 +634,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
-    "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Consultation in Lahore | Dr. Zain Tayyab Abbas",
+    "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "testicular-cancer-information": "Testicular Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
@@ -1361,7 +1361,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <main>
           <PageHero
             eyebrow="Surgical oncology consultation · Lahore"
-            title="Ovarian Cancer Surgical Oncology Consultation in Lahore"
+            title="Ovarian Cancer Surgical Oncology Opinion in Lahore"
             lead="If a gynaecologist or gynaecological oncologist has recommended an additional surgical oncology opinion, Dr. Zain Tayyab Abbas can review the referral question and available reports. Contact the clinic first to confirm that the requested opinion is appropriate for his practice."
           />
           <section className="section specialty-detail-section">
@@ -1422,7 +1422,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <section className="section faq-section specialty-faq-section">
             <div className="container">
               <div className="eyebrow">Frequently asked questions</div>
-              <h2>Ovarian cancer surgical oncology consultation</h2>
+              <h2>Ovarian cancer surgical oncology opinion</h2>
               <div className="faq-list">
                 {service.faqs.slice(4).map(([question,answer]) => (
                   <details key={question}>
