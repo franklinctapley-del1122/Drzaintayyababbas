@@ -806,3 +806,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - This directory wording does not expand the doctor's clinical scope or claim that every condition is a dedicated service. No specific uterine, testicular, thyroid, gallbladder or hernia operation/technique was added beyond the previously confirmed service scope.
 - Code commit: `91c5d16c53e76ba1ae69b56732dde35e0340f619`.
 - Follow-up: verify the production deployment and inspect rendered page headings, links, metadata and mobile layout. No Google indexing or ranking outcome is claimed.
+
+
+## 48. Remove generic “Information” wording from visible specialty page names — 7 December 2026
+
+- Reviewed the specialty slug metadata. The gastric cancer page was the remaining page whose visible page title still read “Gastric Cancer Information”; changed it to “Gastric Cancer Patient Guide” to accurately signal educational content rather than a dedicated gastric cancer surgery service.
+- Other reviewed cancer/condition pages already use scope-specific visible titles: Thyroid Cancer Surgery Consultation; Ovarian Cancer Surgical Oncology Opinion; Uterine Cancer Surgery Consultation; Testicular Cancer Surgery Consultation; Oesophageal Cancer Surgical Oncology Opinion; Sarcoma Surgical Oncology Opinion; Gallbladder Surgery Consultation; and Hernia Surgery Consultation.
+- Existing URL slugs containing “information” were intentionally preserved to avoid unnecessary URL changes and redirects. The generic word is removed from visible page naming, not from established URL paths.
+- Code commit: `83be396938a2f1935fa2febfb90bfacb1a721ce4`.
+- Follow-up: verify the production deployment and inspect the live page title and directory labels. No indexing or ranking outcome is claimed.
