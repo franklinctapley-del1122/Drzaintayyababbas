@@ -189,10 +189,10 @@ const services: Record<string, Service> = {
     ]
   },
   "general-surgery": {
-    title: "General Surgery Consultation",
-    short: "Consult Dr. Zain Tayyab Abbas for general surgery assessment in Lahore, including hernia, gallbladder, appendix and abdominal concerns. WhatsApp to confirm appointments.",
-    intro: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for patients who need an assessment of abdominal, digestive system, abdominal wall or soft-tissue concerns. Patients may seek an opinion about a hernia, gallbladder or appendix problem, persistent abdominal symptoms, a surgical wound or another concern that may need surgical review. The consultation considers symptoms, medical history, examination findings and available investigations before discussing whether further tests, monitoring, a surgical option or referral to another specialist may be appropriate. The appropriate next step depends on the individual findings.",
-    context: "This general surgery consultation in Lahore is intended for assessment and discussion of selected concerns involving the abdomen, digestive system, abdominal wall and soft tissues. Topics may include hernia, gallbladder or gallstone concerns, suspected appendicitis, abdominal symptoms and wound-related questions. The surgeon reviews the clinical history, examination and available reports to explain suitable next steps. Not every condition requires an operation, and this page should not be taken as confirmation that every procedure or condition is a dedicated service.",
+    title: "General Surgeon Consultation",
+    short: "Looking for a general surgeon in Lahore? Consult Dr. Zain Tayyab Abbas for assessment of hernia, gallbladder, appendix and abdominal concerns. Contact the clinic to confirm appointments.",
+    intro: "Dr. Zain Tayyab Abbas offers general surgery consultation in Lahore for patients who need a surgeon’s assessment of abdominal, digestive system, abdominal wall or soft-tissue concerns. Patients may seek an opinion about a suspected hernia, gallbladder or appendix problem, persistent abdominal symptoms, a surgical wound or a referral for surgical review. The consultation brings together symptoms, medical history, examination findings and available investigations to explain the likely next steps, including whether further tests, monitoring, a surgical opinion or referral to another specialist is appropriate. The right plan depends on the individual findings.",
+    context: "A general surgery consultation is an opportunity to have a surgical concern assessed and understand the next step. Dr. Zain reviews the patient's history, symptoms, examination findings and available reports. Common reasons for seeking an opinion include a possible hernia, gallstones or gallbladder symptoms, suspected appendicitis, abdominal complaints and wound-related concerns. This page describes consultation and assessment; it does not claim that every listed condition or operation is a procedure personally performed by the doctor.",
     topics: [
       ["Abdominal and digestive surgical concerns", "Abdominal pain, swelling, vomiting and changes in bowel habits can have many causes, some of which are not surgical. Assessment begins with the history and examination and may include blood tests, ultrasound, CT or other investigations. The urgency and next steps depend on the symptoms and findings. Sudden severe or rapidly worsening symptoms should be assessed urgently rather than waiting for a routine appointment."],
       ["Hernia assessment and treatment discussion", "A hernia occurs when tissue pushes through a weak area in the surrounding muscle or connective tissue. It may appear as a bulge that becomes more noticeable when standing, coughing or straining. Assessment considers the hernia's location, size, symptoms, examination findings and the patient's health. Some hernias may be monitored, while others may need repair. A suddenly painful, firm or stuck bulge, particularly with vomiting or abdominal swelling, needs urgent medical assessment."],
@@ -765,6 +765,105 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>Breast cancer surgery consultation in Lahore</h2>
               <div className="faq-list">
                 {breastFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
+
+
+  if (slug === "general-surgery") {
+    const generalFaqs = [
+      service.faqs[0], service.faqs[1], service.faqs[3],
+      service.faqs[4], service.faqs[8], service.faqs[9]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="General surgery consultation · Lahore"
+            title="General Surgeon in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for assessment of hernia, gallbladder, appendix and other abdominal or soft-tissue concerns. Bring your symptoms, previous reports and referral details for an individual surgical opinion."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">GENERAL SURGERY CONSULTATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">General surgical assessment in Lahore</h2>
+                <p>Patients may book a consultation for a new or ongoing concern that may need surgical assessment. The appointment starts with the symptoms, medical history and examination, followed by review of relevant blood tests and imaging. The aim is to explain what the findings may mean and whether further investigation, monitoring, treatment discussion or another specialist referral is appropriate.</p>
+
+                <h2 className="specialty-section-title">Common reasons to seek a general surgeon's opinion</h2>
+                <ul>
+                  <li><strong>Hernia or abdominal wall lump:</strong> assessment of a bulge, discomfort or symptoms that change with coughing, lifting or straining</li>
+                  <li><strong>Gallbladder and gallstone concerns:</strong> review of abdominal pain, ultrasound findings or a previous diagnosis of gallstones</li>
+                  <li><strong>Appendix and lower abdominal pain:</strong> advice on whether symptoms and investigations need urgent or further assessment</li>
+                  <li><strong>Other abdominal or digestive symptoms:</strong> review of persistent symptoms and whether a surgical opinion is needed</li>
+                  <li><strong>Surgical wound concerns:</strong> assessment of a wound problem or a question following an operation</li>
+                </ul>
+                <p>These concerns can have different causes, and not all require an operation. Suspected appendicitis and severe or worsening abdominal symptoms need prompt medical assessment, not a routine appointment.</p>
+
+                <h2 className="specialty-section-title">What the consultation covers</h2>
+                <ul>
+                  <li>Review of symptoms, medical history, medicines and previous operations</li>
+                  <li>Clinical assessment of the concern and review of available reports</li>
+                  <li>Discussion of whether blood tests, ultrasound, CT or another investigation may be needed</li>
+                  <li>Explanation of suitable next steps, including monitoring, treatment discussion or referral where appropriate</li>
+                  <li>Discussion of whether a separate specialist or hospital-based assessment is needed</li>
+                </ul>
+
+                <h2 className="specialty-section-title">When to seek urgent medical care</h2>
+                <p>Do not wait for a routine clinic appointment if you have sudden severe or rapidly worsening abdominal pain, repeated vomiting, fainting, significant bleeding, fever with worsening abdominal symptoms, yellowing of the eyes or skin with abdominal pain, or a painful, firm hernia bulge that cannot be pushed back. Seek urgent medical assessment.</p>
+
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>
+                  {service.preparation.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <p>Bring both the written imaging report and the original images if available. If you have already been assessed at a hospital, bring the discharge summary and any treatment advice you received.</p>
+
+                <h2 className="specialty-section-title">Arrange a general surgery consultation in Lahore</h2>
+                <p>Contact the clinic to confirm appointment availability, the current schedule and which location is suitable for your visit. If you have a referral or recent scan, mention it when enquiring.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
+                <p className="small-note">This page describes general surgery consultation and assessment. It does not guarantee that a particular operation or technique will be offered. Any treatment decision depends on the diagnosis, clinical findings, available facilities and the patient's individual needs.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">GENERAL SURGERY CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <CTA />
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            mainEntity:generalFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              name:question,
+              acceptedAnswer:{"@type":"Answer",text:answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>General surgeon consultation in Lahore</h2>
+              <div className="faq-list">
+                {generalFaqs.map(([question,answer]) => (
                   <details key={question}>
                     <summary>{question}<span>＋</span></summary>
                     <p>{answer}</p>
