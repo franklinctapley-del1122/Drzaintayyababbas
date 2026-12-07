@@ -792,3 +792,6 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 
 
 - Follow-up FAQ refinement: added a direct, scope-accurate FAQ confirming that Dr. Zain provides thyroid surgery and thyroid cancer surgery, while clarifying that the operation depends on diagnosis and individual assessment. Latest page code commit: `16bb43c15f683c5d5bbf20d2c7d355b9f887fd4f`.
+
+
+- Build validation caught a duplicate `thyroid-cancer-information` metadata key introduced during the title update. Removed the duplicate key before treating the page as deployed. Build-fix commit: `d92870bcd17339b143177dd529ed6e03042561b7`. The earlier failed deployment is superseded; verify the latest commit's production build before claiming the page is live.
