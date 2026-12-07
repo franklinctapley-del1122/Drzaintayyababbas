@@ -636,7 +636,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
-    "thyroid-cancer-information": "Thyroid Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "testicular-cancer-information": "Testicular Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
