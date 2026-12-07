@@ -673,6 +673,108 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "clinics": "clinic locations and timings"
   };
 
+  if (slug === "breast-cancer-consultation") {
+    const breastFaqs = [
+      service.faqs[0], service.faqs[3], service.faqs[4],
+      service.faqs[5], service.faqs[6], service.faqs[8], service.faqs[10]
+    ];
+    const procedures = [
+      ["Lumpectomy", "Removal of the cancer with a margin of surrounding tissue while preserving much of the breast, when suitable."],
+      ["Mastectomy", "Removal of breast tissue when this is the appropriate option for the diagnosis and treatment plan."],
+      ["Breast biopsy", "Removal of a tissue sample to help establish or clarify a diagnosis when indicated."],
+      ["Lymph node surgery", "Assessment or surgery involving lymph nodes in the armpit as part of an individual treatment plan."],
+      ["Oncoplastic breast surgery", "Cancer surgery combined with breast-shaping techniques when clinically appropriate."],
+      ["Breast reconstruction", "Reconstruction may be considered at the time of mastectomy or later, depending on the case."]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Breast cancer surgery · Lahore"
+            title="Breast Cancer Surgeon in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides breast cancer surgical consultation and performs selected breast procedures in appropriate hospital settings. Patients can seek an opinion for a breast lump, abnormal imaging, biopsy findings or a breast cancer diagnosis. The recommended next step depends on clinical examination, imaging, pathology and the patient's individual treatment needs."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">BREAST SURGERY SERVICES <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Breast cancer consultation and surgical planning</h2>
+                <p>The consultation brings together your symptoms, examination findings, breast imaging and biopsy or histopathology results. If cancer has been diagnosed, the surgeon reviews the pathology and available treatment records to discuss whether an operation may be appropriate and how it fits into the wider cancer care plan. A breast lump does not automatically mean cancer, and not every patient needs surgery.</p>
+
+                <h2 className="specialty-section-title">Breast procedures performed</h2>
+                <p>Dr. Zain's confirmed breast procedure scope includes the following procedures. The suitable option depends on the diagnosis, tumour features, stage, general health and the overall treatment plan.</p>
+                <ul>
+                  {procedures.map(([name, detail]) => <li key={name}><strong>{name}:</strong> {detail}</li>)}
+                </ul>
+
+                <h2 className="specialty-section-title">How the consultation helps</h2>
+                <ul>
+                  <li>Review a new breast lump, breast change or abnormal imaging result</li>
+                  <li>Discuss biopsy and histopathology findings, including ER, PR and HER2 results when available</li>
+                  <li>Understand whether breast-conserving surgery, mastectomy or lymph node assessment may be relevant</li>
+                  <li>Discuss oncoplastic options or reconstruction where appropriate</li>
+                  <li>Clarify whether input from medical oncology, radiation oncology or another specialist is also needed</li>
+                </ul>
+
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>
+                  {service.preparation.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <p>Bring the original scan images as well as the written reports, if available. If some reports are pending, contact the clinic to ask whether you should attend with the records you already have.</p>
+
+                <h2 className="specialty-section-title">Hospital-based breast cancer surgery in Lahore</h2>
+                <p>Breast cancer operations are arranged in an appropriately equipped hospital, not in the outpatient consultation room. Dr. Zain's hospital arrangement varies according to the case, procedure and clinical requirements. Before surgery, confirm the selected hospital, admission arrangements, facilities, expected stay and follow-up plan with the treating team.</p>
+
+                <h2 className="specialty-section-title">Request a breast cancer consultation</h2>
+                <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you have already received a diagnosis, you can share the referral and investigation details with the clinic when enquiring.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
+                <p className="small-note">Breast cancer care may require a multidisciplinary team. Chemotherapy and radiotherapy are provided by the relevant oncology specialists; this page describes Dr. Zain's confirmed breast surgical consultation and procedure scope. The appropriate plan is determined after individual assessment.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">BREAST SURGERY CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <CTA />
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            "mainEntity":breastFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              "name":question,
+              "acceptedAnswer":{"@type":"Answer","text":answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Breast cancer surgery consultation in Lahore</h2>
+              <div className="faq-list">
+                {breastFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
+
   if (slug === "ovarian-cancer-information") {
     return (
       <Shell>
