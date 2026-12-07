@@ -706,3 +706,15 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Medical reference links used in the page: National Cancer Institute treatment overview (https://www.cancer.gov/types/esophageal/treatment), American Cancer Society treatment guidance (https://www.cancer.org/cancer/types/esophagus-cancer/treating.html), and NCCN patient guideline (https://www.nccn.org/patients/guidelines/content/PDF/esophageal-patient.pdf).
 - Code commit: `1cd7d338ba25e3a222e27a71667709d6f7e68959`.
 - Follow-up: verify the Vercel production build is READY, then inspect the live page's H1, title, description, canonical, FAQ schema, internal links, mobile layout and WhatsApp CTA. Do not claim ranking or indexation without Google Search Console evidence.
+
+
+## 40. Testicular cancer patient guide and urology referral pathway — 7 December 2026
+
+- Updated `/specialties/testicular-cancer-information` as a Lahore-focused educational patient guide covering testicular lumps, warning signs, assessment, ultrasound, tumour-marker blood tests, specialist referral, staging and fertility considerations.
+- Updated the SEO title to `Testicular Cancer Symptoms, Diagnosis & Urology Care in Lahore | Patient Guide` and expanded the meta description around the actual informational intent.
+- Added practical preparation guidance and 11 focused FAQs, including the role of AFP, beta-hCG and LDH, why a painless lump still needs assessment, and why a testicular lump should not be self-biopsied.
+- Clinical scope guardrail: no dedicated testicular cancer surgery service or personal testicular cancer operative experience has been confirmed for Dr. Zain. The page therefore remains educational-only and does not use a WhatsApp booking CTA or imply that the clinic provides testicular cancer surgery.
+- Suspected testicular cancer is directed to an appropriate urology service or specialist urology cancer team. Sudden severe testicular pain is identified as an emergency requiring immediate assessment because testicular torsion is time-critical.
+- Added references from NHS, Cancer Research UK and the National Cancer Institute. The page retains the existing patient-information template and canonical URL.
+- Code commit: `ee28676a28012ee59b2de4149898f81fa9a4562a`.
+- Follow-up: verify the Vercel production build is READY and inspect rendered metadata, canonical, H1, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed; check Google Search Console separately.
