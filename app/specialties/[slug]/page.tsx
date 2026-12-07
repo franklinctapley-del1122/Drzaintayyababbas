@@ -276,18 +276,18 @@ const services: Record<string, Service> = {
 
   "gastric-cancer-information": {
     title: "Gastric Cancer Information",
-    short: "Patient information about stomach cancer assessment and surgical treatment planning in Lahore",
-    intro: "Gastric cancer, also called stomach cancer, begins in the lining of the stomach. Assessment usually brings together endoscopy, biopsy, imaging and the patient's general health before a treatment plan is discussed.",
-    context: "This is a patient guide to stomach (gastric) cancer symptoms, investigations and treatment discussions. It explains the role of endoscopy, biopsy, staging tests and specialist review. A page about a condition does not mean that every patient needs surgery or that a particular procedure is available at this clinic. Patients with a suspected or confirmed diagnosis should follow an appropriate specialist referral pathway.",
+    short: "Stomach cancer patient guide for Lahore: understand endoscopy, biopsy, staging and treatment discussions with a specialist.",
+    intro: "Gastric cancer, also called stomach cancer, begins in the lining of the stomach. For patients in Lahore, assessment usually brings together upper GI endoscopy, biopsy, imaging and general health before the treating team discusses an individual care plan.",
+    context: "This Lahore-focused patient guide explains stomach (gastric) cancer symptoms, investigations and treatment discussions, including the roles of upper GI endoscopy, biopsy, staging tests and specialist review. It is educational information, not a dedicated stomach cancer treatment-service listing. A suspected or confirmed diagnosis should be assessed through the appropriate gastroenterology, oncology and imaging pathway. Surgery is not required or suitable for every patient, and this page does not promise that a particular procedure is available at either clinic.",
     topics: [
-      ["How gastric cancer is investigated", "Upper gastrointestinal endoscopy allows the stomach lining to be examined and suspicious areas to be sampled. Biopsy establishes the tissue diagnosis; imaging may then help assess the extent of disease."],
-      ["Why staging matters", "The stage, tumour location, pathology, fitness for treatment and involvement of nearby structures influence the options considered. The treating team may discuss surgery, systemic treatment, or a sequence of treatments."],
-      ["When surgery may be considered", "For selected patients, an operation to remove part or all of the stomach may be discussed as part of a wider plan. The decision depends on staging, resectability, expected benefit and the patient's preferences."],
-      ["Preparing for a specialist discussion", "Bring endoscopy and biopsy reports, staging scans, blood tests, previous treatment summaries and a list of current medicines. Ask which specialists should be involved in the next decision."]
+      ["How stomach cancer is investigated", "Upper gastrointestinal (GI) endoscopy allows a specialist to examine the stomach lining and take tissue samples from suspicious areas. A pathologist examines the biopsy to establish the diagnosis. Further tests, which may include CT imaging and other investigations, help the treating team assess the extent of disease and plan the next discussion."],
+      ["Why staging and multidisciplinary review matter", "Treatment discussions depend on the tumour location and type, pathology, stage, whether the disease can be removed safely, the patient’s general fitness and personal preferences. The team may discuss surgery, systemic treatment such as chemotherapy, or a sequence of treatments. Gastroenterology, radiology, pathology, medical oncology and surgical specialists may all contribute, depending on the case."],
+      ["When stomach cancer surgery may be considered", "For selected patients, an operation to remove part or all of the stomach (gastrectomy) may be discussed as one part of a wider treatment plan. Whether surgery is appropriate depends on staging, tumour location, resectability, expected benefit, overall health and the patient’s informed preferences. Some patients need other treatment approaches instead."],
+      ["Preparing for a specialist discussion in Lahore", "Bring the upper GI endoscopy report, biopsy and histopathology results, staging scan reports and images, recent blood tests, previous treatment summaries and a current medication list. Ask which specialists should be involved, whether further tests are needed and what each proposed next step is intended to achieve."]
     ],
     preparation: ["Upper GI endoscopy report and biopsy result", "CT or other staging scan reports and images", "Previous oncology or surgical notes", "Recent blood tests and current medicines", "Discharge summaries and relevant medical history"],
     uniqueTitle: "Keep endoscopy, pathology and staging records together",
-    uniqueText: "The endoscopy report identifies where a sample was taken, while pathology describes the tissue and imaging helps assess the extent of disease. Reviewing these records together gives the clinical team a more complete starting point.",
+    uniqueText: "The endoscopy report records what was seen and where samples were taken; the pathology report describes the sampled tissue; and staging scans help assess the location and extent of disease. Keeping the written reports and original images together helps the treating specialists review the findings in context. If a report or scan is unavailable, contact the clinic or referring team to ask how to obtain it. Do not delay urgent medical care while collecting records.",
     related: ["surgical-oncology", "colorectal-cancer-consultation", "laparoscopic-surgery"],
     sources: [
       ["National Cancer Institute: Stomach Cancer Diagnosis", "https://www.cancer.gov/types/stomach/diagnosis"],
@@ -616,7 +616,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "endocrine-surgery": "Endocrine Surgery Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "general-surgery": "General Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
-    "gastric-cancer-information": "Stomach Cancer Information | Lahore Patient Guide",
+    "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer Information | Lahore Patient Guide",
     "ovarian-cancer-information": "Ovarian Cancer Information | Lahore Patient Guide",
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
