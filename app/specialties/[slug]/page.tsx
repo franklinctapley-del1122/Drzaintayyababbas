@@ -402,33 +402,40 @@ const services: Record<string, Service> = {
     ]
   },
   "testicular-cancer-information": {
-    title: "Testicular Cancer Information",
-    short: "Patient information about testicular lumps and cancer assessment",
-    intro: "A new lump, swelling or change in a testicle needs prompt medical assessment. Many causes are not cancer, but examination and appropriate tests are important to establish the cause.",
-    context: "This is a patient guide to testicular lumps and suspected testicular cancer. Assessment commonly involves prompt clinical examination and ultrasound, with further tests and referral determined by the findings. A testicular lump should not be self-diagnosed or ignored. Suspected testicular cancer needs assessment through an appropriate urology pathway.",
+    title: "Testicular Cancer: Symptoms, Diagnosis and Specialist Care",
+    short: "Patient guide to testicular lumps, warning signs, ultrasound, tumour markers and the urology-led pathway for suspected testicular cancer in Lahore.",
+    intro: "A new lump, swelling or change in a testicle needs prompt assessment by a qualified healthcare professional. Many testicular lumps are not cancer, but symptoms alone cannot identify the cause. This Lahore patient guide explains common warning signs, the tests a clinician may arrange and why suspected testicular cancer should be assessed through an appropriate urology service.",
+    context: "Testicular cancer usually presents as a change in one testicle, such as a lump, swelling, enlargement or a feeling of heaviness. Some people have discomfort, while others have no pain. A clinician will assess the symptoms and examination findings and may arrange an ultrasound and blood tests. If cancer is suspected, referral to a urologist or specialist urology cancer team is important. This page is educational information; it does not advertise a testicular cancer surgery service at Dr. Zain Tayyab Abbas's clinic.",
     topics: [
-      ["Recognising a change", "A painless lump, swelling, heaviness or change in the size or feel of a testicle should be checked. Sudden severe testicular pain is an emergency and needs immediate medical care."],
-      ["Ultrasound and blood markers", "A clinician may arrange a testicular ultrasound and blood tests for tumour markers. These tests contribute to assessment but must be interpreted by the treating team."],
-      ["Why specialist referral matters", "Urology specialists assess suspected testicular cancer and determine the appropriate diagnostic and treatment pathway based on examination and investigation results."],
-      ["Preparing for assessment", "Bring ultrasound reports, blood test results, previous medical records and details of when the change was first noticed."]
+      ["Symptoms and changes that need assessment", "A lump or swelling in a testicle, a change in its size or shape, a feeling of heaviness, or persistent ache in the lower abdomen or groin should be assessed promptly. Some testicular cancers are painless. Symptoms can also have non-cancer causes, so a clinical examination is needed rather than self-diagnosis."],
+      ["When testicular pain is an emergency", "Sudden, severe testicular pain needs immediate emergency assessment because it can be caused by testicular torsion, a time-critical condition in which blood supply may be affected. Do not wait for a routine clinic appointment or assume that sudden pain is a cancer symptom."],
+      ["Ultrasound and blood tests", "A clinician commonly uses a testicular ultrasound to assess a lump or other change. Blood tests may include tumour markers such as AFP, beta-hCG and LDH. These results support assessment but do not diagnose or rule out every case on their own; they must be interpreted alongside examination and imaging."],
+      ["Why a urology referral matters", "A urologist assesses suspected testicular cancer and coordinates the diagnostic pathway. If cancer is suspected or confirmed, the urology team determines the appropriate next steps, which may include further staging tests and discussion with a specialist cancer team. Patients should not arrange removal or biopsy of a testicular lump themselves."],
+      ["Diagnosis, staging and treatment planning", "The diagnosis and treatment plan depend on the examination, ultrasound, tumour-marker results and any further investigations recommended by the specialist. If cancer is confirmed, the urology and oncology teams explain the stage, treatment options, fertility implications and follow-up plan. The exact pathway varies by tumour type and individual findings."],
+      ["Fertility and support before treatment", "Some treatments for testicular cancer can affect fertility. Patients who may wish to have children should ask the treating urology team about fertility preservation and sperm banking before treatment where appropriate. The team can also discuss emotional support and practical help during assessment and treatment."]
     ],
-    preparation: ["Testicular ultrasound report and images", "Tumour marker and other blood test results, if performed", "Previous urology or emergency department notes", "Current medicines and medical history", "A brief timeline of symptoms"],
-    uniqueTitle: "A painless lump still needs medical review",
-    uniqueText: "The absence of pain does not reliably establish that a testicular lump is harmless. Prompt assessment is important even when a lump is painless.",
+    preparation: ["Testicular ultrasound report and original images, if performed", "AFP, beta-hCG, LDH or other blood test results, if performed", "Previous urology, GP or emergency department notes", "Referral letter and any specialist recommendations", "Current medicines, allergies and relevant medical history", "A brief timeline of the lump, swelling, pain or other changes", "Questions about fertility, treatment options and follow-up"],
+    uniqueTitle: "A painless testicular lump still needs prompt assessment",
+    uniqueText: "Pain is not a reliable way to decide whether a testicular lump is serious. A painless lump, swelling or change in size should still be assessed promptly. If sudden severe pain develops, seek emergency care immediately rather than waiting for a routine appointment.",
     related: ["surgical-oncology", "general-surgery", "clinics"],
     sources: [
       ["NHS: Testicular Cancer Symptoms", "https://www.nhs.uk/conditions/testicular-cancer/symptoms/"],
-      ["NHS: Tests and Next Steps for Testicular Cancer", "https://www.nhs.uk/conditions/testicular-cancer/tests-and-next-steps/"]
+      ["NHS: Tests and Next Steps for Testicular Cancer", "https://www.nhs.uk/conditions/testicular-cancer/tests-and-next-steps/"],
+      ["Cancer Research UK: Tests for Testicular Cancer", "https://www.cancerresearchuk.org/about-cancer/testicular-cancer/getting-diagnosed/tests"],
+      ["National Cancer Institute: Testicular Cancer Treatment (PDQ)", "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq"]
     ],
     faqs: [
-      ["Can testicular cancer be painless?", "Yes. Some testicular cancers present as a painless lump or swelling, so a painless change should still be assessed."],
-      ["What should I do if I find a testicular lump?", "Arrange prompt assessment by a qualified healthcare professional. Do not wait for pain to develop."],
-      ["Which test is used first?", "A clinician commonly arranges a physical examination and ultrasound, with blood tests where indicated."],
-      ["Are all testicular lumps cancer?", "No. There are several possible causes, but examination and investigation are needed to determine the cause."],
-      ["Which specialist should I see?", "A urologist is generally involved in assessing suspected testicular cancer."],
-      ["What if I have sudden severe testicular pain?", "Seek emergency medical care immediately; sudden severe testicular pain can indicate a time-critical condition."],
-      ["What should I bring to the appointment?", "Bring ultrasound images and reports, blood tests and previous medical notes."],
-      ["Can this website diagnose a testicular lump?", "No. Online information cannot diagnose a lump. A clinical examination and appropriate tests are required."]
+      ["Can testicular cancer be painless?", "Yes. A testicular cancer may present as a painless lump or swelling. A painless change should still be assessed promptly."],
+      ["What should I do if I find a testicular lump?", "Arrange prompt assessment by a qualified healthcare professional, usually through a GP or urology service. Do not wait for pain to develop."],
+      ["Which tests may be used to assess a testicular lump?", "Assessment commonly includes a clinical examination and testicular ultrasound. Blood tests for tumour markers such as AFP, beta-hCG and LDH may also be arranged."],
+      ["Are all testicular lumps cancer?", "No. Testicular lumps and swelling can have several causes. Examination and appropriate investigations are needed to identify the cause."],
+      ["Which specialist should assess suspected testicular cancer?", "A urologist or specialist urology cancer team should assess suspected testicular cancer and coordinate the appropriate pathway."],
+      ["What if I have sudden severe testicular pain?", "Seek emergency medical care immediately. Sudden severe testicular pain can indicate testicular torsion, which is time-critical and should not wait for a routine appointment."],
+      ["Can a blood test alone rule out testicular cancer?", "No. Tumour-marker blood tests are interpreted together with examination, ultrasound and any further investigations recommended by the specialist."],
+      ["Will treatment affect fertility?", "Some treatments may affect fertility. Ask the treating urology team about fertility preservation and sperm banking before treatment where appropriate."],
+      ["Should a testicular lump be biopsied?", "Do not arrange a biopsy yourself. The urology specialist will decide the appropriate diagnostic and treatment pathway based on the clinical findings and investigations."],
+      ["Does this page offer testicular cancer surgery appointments?", "No. This is an educational patient guide, not a dedicated testicular cancer surgery service. Suspected testicular cancer should be assessed by an appropriate urology service."],
+      ["Can this website diagnose a testicular lump?", "No. Online information cannot diagnose a lump. Prompt clinical assessment and appropriate tests are required."]
     ]
   },
   "esophageal-cancer-information": {
@@ -596,7 +603,7 @@ const localPatientNotes: Record<string, string> = {
   "thyroid-cancer-information": "For a thyroid nodule or thyroid cancer opinion in Lahore, bring the ultrasound report and images, cytology or biopsy report, thyroid blood tests and any previous neck operation details. The need for surgery depends on the complete assessment, not on the presence of a nodule alone.",
   "ovarian-cancer-information": "A suspected ovarian cancer needs assessment by the appropriate gynaecology or gynaecological oncology team. If a surgical oncology opinion is requested in Lahore, bring pelvic ultrasound or CT/MRI reports, blood test results and any pathology. This page is educational and is not a substitute for specialist referral.",
   "uterine-cancer-information": "Abnormal bleeding, particularly after menopause, should be assessed by a gynaecology service. For a further surgical opinion in Lahore, bring ultrasound findings, endometrial sampling or biopsy reports and any imaging. The appropriate specialist pathway depends on the confirmed diagnosis and pathology.",
-  "testicular-cancer-information": "A new testicular lump should first be assessed promptly by an appropriate clinician, commonly a urology service. Bring any ultrasound report and tumour marker results to a referred consultation in Lahore. Sudden severe testicular pain is an emergency and should not wait for a clinic appointment.",
+  "testicular-cancer-information": "A new testicular lump or swelling needs prompt assessment through an appropriate urology service. Bring any ultrasound report and tumour-marker results if available. This page is educational and does not advertise a testicular cancer surgery service at this clinic. Sudden severe testicular pain needs immediate emergency assessment.",
   "esophageal-cancer-information": "For suspected or confirmed oesophageal cancer, bring the endoscopy and biopsy reports, pathology addenda, staging scan reports and original images, referral letter and previous treatment summaries. Contact the clinic before travelling to confirm whether an additional surgical oncology opinion is appropriate. Definitive care should remain coordinated by the specialist upper gastrointestinal or thoracic cancer team. If you cannot swallow liquids or saliva or have breathing difficulty, seek urgent medical care.",
   "sarcoma-information": "For a suspected or confirmed sarcoma, bring the MRI or CT images, biopsy and pathology material, previous operation notes and referral letters. The clinic must confirm in advance whether an additional surgical oncology opinion is appropriate. Sarcoma biopsy and definitive treatment should remain coordinated by the responsible specialist sarcoma multidisciplinary team; do not arrange unplanned removal of a suspicious mass.",
   "gallbladder-surgery-information": "For recurring upper abdominal pain or known gallstones, bring the ultrasound report and images, liver function tests if performed, and details of previous attacks. Fever, jaundice or severe persistent pain needs prompt medical assessment and may require emergency care rather than a routine appointment.",
@@ -622,7 +629,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
     "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
-    "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
+    "testicular-cancer-information": "Testicular Cancer Symptoms, Diagnosis & Urology Care in Lahore | Patient Guide",
     "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "sarcoma-information": "Sarcoma Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "gallbladder-surgery-information": "Gallbladder Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
