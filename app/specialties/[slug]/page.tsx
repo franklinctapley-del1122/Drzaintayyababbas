@@ -148,10 +148,10 @@ const services: Record<string, Service> = {
   },
 
   "endocrine-surgery": {
-    title: "Endocrine Surgery Consultation",
-    short: "Endocrine surgery consultation in Lahore for selected thyroid and parathyroid concerns, with review of existing tests and discussion of appropriate next steps.",
-    intro: "Endocrine surgery consultation in Lahore may help assess selected thyroid and parathyroid conditions, including thyroid nodules, goitre and suspected parathyroid disorders. Dr. Zain Tayyab Abbas reviews relevant symptoms, examination findings and existing investigations to help discuss whether monitoring, further tests, referral or a surgical opinion may be appropriate. Contact the clinic before booking to confirm that the specific concern falls within his current consultation scope. Any treatment recommendation requires individual clinical assessment.",
-    context: "An endocrine surgery consultation may be relevant for selected thyroid and parathyroid conditions, but these problems have different causes and management pathways. The assessment may include a review of symptoms, examination findings, thyroid function, ultrasound, biopsy and calcium or parathyroid hormone results where available. Contact the clinic before booking to confirm whether the specific concern falls within the doctor's current consultation scope. Any referral or treatment decision depends on the complete clinical assessment.",
+    title: "Endocrine Surgeon in Lahore",
+    short: "Endocrine surgeon in Lahore for thyroid surgery and thyroid cancer surgery consultation. Dr. Zain Tayyab Abbas reviews thyroid ultrasound, blood tests and biopsy reports to discuss appropriate surgical next steps.",
+    intro: "Dr. Zain Tayyab Abbas provides endocrine surgery consultation in Lahore focused on thyroid surgery and thyroid cancer surgery. Patients may seek an opinion for a thyroid nodule, goitre, suspicious biopsy, confirmed thyroid cancer or a referral to discuss whether an operation is appropriate. The consultation reviews symptoms, examination findings, thyroid function tests, ultrasound and cytology or pathology reports where available. The recommended plan depends on the diagnosis and individual clinical assessment.",
+    context: "This endocrine surgery page focuses on thyroid conditions for which a surgical opinion may be appropriate, including selected thyroid nodules, goitre and confirmed or suspected thyroid cancer. Many thyroid nodules do not require an operation. The decision to monitor, investigate further or discuss surgery depends on the ultrasound appearance, biopsy findings when indicated, symptoms, thyroid function and the patient's overall clinical picture.",
     topics: [
       ["Thyroid assessment: nodules, goitre and abnormal test results", "A thyroid assessment may include a neck examination, thyroid function blood tests such as TSH and thyroid hormone levels, and a thyroid ultrasound. If the ultrasound or clinical findings indicate that more information is needed, a fine needle aspiration biopsy may be recommended. The decision to biopsy or monitor a nodule depends on its ultrasound features, size, history and clinical context. A blood test or physical examination alone cannot reliably determine whether every thyroid nodule is cancerous."],
       ["Understanding thyroid surgery options", "Thyroid surgery may be considered for selected nodules that are suspicious for cancer, confirmed thyroid cancer, an enlarged thyroid causing pressure or swallowing symptoms, or certain causes of overactive thyroid function. Some nodules can instead be monitored or managed without surgery. The type and extent of any operation depend on the diagnosis, imaging, biopsy findings, thyroid function, patient preferences and the treating team's assessment."],
@@ -613,7 +613,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "surgical-oncology": "Surgical Oncology in Lahore",
     "breast-cancer-consultation": "Breast Cancer Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "colorectal-cancer-consultation": "Colorectal Cancer Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
-    "endocrine-surgery": "Endocrine Surgery Consultation in Lahore | Dr. Zain Tayyab Abbas",
+    "endocrine-surgery": "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "general-surgery": "General Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
@@ -778,6 +778,115 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     );
   }
 
+
+
+  if (slug === "endocrine-surgery") {
+    const endocrineFaqs = [
+      ["What does an endocrine surgeon assess?", "This consultation page focuses on thyroid surgery and thyroid cancer surgery. The surgeon reviews the thyroid diagnosis, symptoms, examination and available investigations to discuss whether a surgical opinion is appropriate."],
+      ["When should I see an endocrine surgeon for a thyroid nodule?", "A specialist opinion may be appropriate when a thyroid nodule has concerning ultrasound or biopsy findings, is growing, causes pressure or swallowing symptoms, or has been referred for surgical assessment. Many thyroid nodules do not need surgery."],
+      ["Does every thyroid nodule need an operation?", "No. Many thyroid nodules are monitored rather than removed. The decision depends on ultrasound features, size, symptoms, biopsy findings when indicated and the overall clinical picture."],
+      ["Which reports should I bring to a thyroid surgery consultation?", "Bring your thyroid ultrasound report and images, thyroid function tests such as TSH, any fine needle aspiration (FNA) or histopathology report, previous specialist letters and a current medicines list. Do not repeat tests solely for the appointment."],
+      ["What is a fine needle aspiration biopsy of the thyroid?", "Fine needle aspiration (FNA) uses a thin needle to collect cells from a thyroid nodule for laboratory examination. Whether it is recommended depends on the nodule's ultrasound appearance, size and clinical context."],
+      ["Can goitre require thyroid surgery?", "Surgery may be discussed when an enlarged thyroid causes pressure, difficulty swallowing or breathing, or other clinically significant problems. The need for an operation depends on the cause, symptoms and investigation results."],
+      ["How do I book an endocrine surgeon consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Endocrine surgery · Thyroid surgery · Lahore"
+            title="Endocrine Surgeon in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides consultation focused on thyroid surgery and thyroid cancer surgery. Patients can seek an opinion for a thyroid nodule, goitre, suspicious biopsy or confirmed thyroid cancer, with recommendations based on the examination and available reports."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">THYROID SURGERY CONSULTATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Thyroid surgery consultation in Lahore</h2>
+                <p>A consultation may be useful when a thyroid nodule, enlarged thyroid or test result has led to a referral for a surgical opinion. Dr. Zain reviews the clinical history, neck examination findings, thyroid function tests, ultrasound and biopsy or pathology reports where available. The discussion helps clarify whether monitoring, further assessment or surgery may be appropriate. A thyroid nodule does not automatically mean cancer and does not always require an operation.</p>
+
+                <h2 className="specialty-section-title">Thyroid conditions that may need a surgical opinion</h2>
+                <ul>
+                  <li><strong>Thyroid nodules:</strong> review of ultrasound features, growth, symptoms and biopsy findings where available</li>
+                  <li><strong>Goitre or enlarged thyroid:</strong> assessment when enlargement causes pressure, swallowing difficulty or other significant symptoms</li>
+                  <li><strong>Suspicious thyroid biopsy:</strong> discussion of cytology or histopathology results and the next appropriate step</li>
+                  <li><strong>Confirmed thyroid cancer:</strong> surgical consultation and discussion of the role and extent of an operation within the individual care plan</li>
+                </ul>
+
+                <h2 className="specialty-section-title">Thyroid cancer surgery and treatment planning</h2>
+                <p>When thyroid cancer is diagnosed or strongly suspected, the surgical discussion depends on the cancer type, biopsy or pathology findings, ultrasound, extent of disease and the patient's health. The appropriate operation, if needed, is individualised. Some patients need surgery, while others may require additional assessment or a different management approach. The treating team should explain the expected benefits, risks, alternatives and follow-up requirements.</p>
+
+                <h2 className="specialty-section-title">What the consultation covers</h2>
+                <ul>
+                  <li>Review of symptoms, medical history and previous thyroid treatment</li>
+                  <li>Examination findings and review of thyroid ultrasound images and report</li>
+                  <li>Review of TSH and other thyroid function results already available</li>
+                  <li>Review of FNA, cytology or histopathology reports where performed</li>
+                  <li>Discussion of whether monitoring, further investigation or thyroid surgery should be considered</li>
+                </ul>
+
+                <h2 className="specialty-section-title">When to seek prompt medical assessment</h2>
+                <p>Seek prompt medical assessment for a rapidly enlarging neck swelling, new or worsening difficulty swallowing, persistent voice change or breathing difficulty. Severe breathing difficulty requires emergency care rather than a routine clinic appointment.</p>
+
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>
+                  <li>Thyroid or neck ultrasound report and original images</li>
+                  <li>Thyroid function tests, including TSH and other results if performed</li>
+                  <li>FNA, cytology or histopathology report, if available</li>
+                  <li>Previous specialist letters, operation notes or treatment summaries</li>
+                  <li>Current medicines and relevant medical history</li>
+                </ul>
+                <p>Bring the tests you already have; do not arrange or repeat investigations solely because they appear on this list. The clinician can advise which additional tests, if any, are relevant.</p>
+
+                <h2 className="specialty-section-title">Request a thyroid surgery consultation in Lahore</h2>
+                <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore location to visit. If you have an ultrasound, biopsy report or thyroid cancer diagnosis, mention it when enquiring.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/thyroid-cancer-information">Thyroid cancer and nodule information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
+                <p className="small-note">This page describes thyroid surgery consultation. It does not mean every thyroid nodule requires surgery or that a particular operation is suitable for every patient. The recommendation depends on individual assessment.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">THYROID SURGERY CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <CTA />
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            mainEntity:endocrineFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              name:question,
+              acceptedAnswer:{"@type":"Answer",text:answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Endocrine surgeon consultation in Lahore</h2>
+              <div className="faq-list">
+                {endocrineFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
 
   if (slug === "general-surgery") {
     const generalFaqs = [
