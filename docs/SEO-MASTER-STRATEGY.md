@@ -795,3 +795,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 
 
 - Build validation caught a duplicate `thyroid-cancer-information` metadata key introduced during the title update. Removed the duplicate key before treating the page as deployed. Build-fix commit: `d92870bcd17339b143177dd529ed6e03042561b7`. The earlier failed deployment is superseded; verify the latest commit's production build before claiming the page is live.
+
+
+## 47. Specialty directory naming and service-scope separation — 7 December 2026
+
+- Updated `/specialties` to separate confirmed consultation/surgical service pages from condition guides and referral-based specialist opinions.
+- Service labels now describe the confirmed scope: surgical oncology consultation; breast cancer surgery consultation; colorectal cancer consultation; thyroid and thyroid cancer surgery; general surgery consultation; advanced laparoscopic surgery consultation; thyroid cancer surgery; uterine cancer surgery consultation; testicular cancer surgery consultation; gallbladder surgery consultation; and hernia surgery consultation.
+- Educational/referral labels now distinguish gastric cancer patient guidance, ovarian cancer surgical oncology opinion, esophageal cancer surgical oncology opinion and sarcoma surgical oncology opinion.
+- Removed the inaccurate parathyroid reference from the endocrine surgery directory description. Existing URLs and slugs were preserved; only directory labels, descriptions, metadata and grouping were adjusted.
+- This directory wording does not expand the doctor's clinical scope or claim that every condition is a dedicated service. No specific uterine, testicular, thyroid, gallbladder or hernia operation/technique was added beyond the previously confirmed service scope.
+- Code commit: `91c5d16c53e76ba1ae69b56732dde35e0340f619`.
+- Follow-up: verify the production deployment and inspect rendered page headings, links, metadata and mobile layout. No Google indexing or ranking outcome is claimed.
