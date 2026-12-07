@@ -342,19 +342,19 @@ const services: Record<string, Service> = {
     ]
   },
   "ovarian-cancer-information": {
-    title: "Ovarian Cancer Information",
-    short: "Patient guide to ovarian cancer investigations and specialist treatment planning",
-    intro: "Ovarian cancer assessment may involve symptoms and examination, pelvic imaging, blood tests and tissue diagnosis where appropriate. The exact pathway depends on the suspected diagnosis and clinical findings.",
-    context: "This is a patient guide to ovarian masses and ovarian cancer assessment. It explains why symptoms, examination, imaging, blood tests and specialist review may all be relevant. An ovarian mass does not automatically mean cancer. Suspected ovarian cancer requires assessment through an appropriate gynaecology or gynaecological oncology pathway, and treatment decisions depend on the diagnosis and stage.",
+    title: "Ovarian Cancer Surgical Oncology Opinion",
+    short: "Referral-based surgical oncology opinion in Lahore for patients with a suspected or confirmed ovarian tumour, after assessment by a gynaecologist or gynaecological oncology team.",
+    intro: "Patients with a suspected or confirmed ovarian tumour should first be assessed through an appropriate gynaecology or gynaecological oncology pathway. Where the treating specialist requests a separate surgical oncology opinion, Dr. Zain Tayyab Abbas can review the available diagnosis, pathology and imaging in Lahore and discuss whether a surgical opinion within his documented practice is appropriate. Contact the clinic before booking to confirm referral suitability; this page does not replace gynaecological oncology care.",
+    context: "This page supports patients and referring clinicians who are considering whether an additional surgical oncology opinion may be useful after the appropriate gynaecology assessment. Ovarian masses may be benign, borderline or malignant; an ovarian mass does not automatically mean cancer. Diagnosis and primary treatment planning for suspected ovarian cancer should be led by the appropriate gynaecologist or gynaecological oncology team. Any separate surgical oncology review depends on the referral question, confirmed findings and whether it falls within Dr. Zain Tayyab Abbas’s documented surgical practice.",
     topics: [
-      ["Symptoms and initial assessment", "Persistent bloating, abdominal or pelvic discomfort, early fullness or changes in urinary habits can have many causes. Ongoing or concerning symptoms should be assessed by a qualified clinician."],
-      ["Imaging and blood tests", "Pelvic ultrasound and other imaging may help assess an ovarian mass. Blood tests can contribute to evaluation but are not a diagnosis on their own."],
-      ["Why pathology is important", "The type of ovarian tumour and its behaviour are determined through specialist pathology. The appropriate timing and method of tissue diagnosis depend on the clinical situation."],
-      ["Planning care with the right specialists", "Treatment planning may involve gynaecological oncology, radiology, pathology and medical oncology. The team considers tumour type, stage, fitness and the patient's priorities."]
+      ["Symptoms and first specialist assessment", "Persistent bloating, abdominal or pelvic discomfort, early fullness or changes in urinary habits can have many causes. Ongoing or concerning symptoms should be assessed by a qualified clinician, usually through a gynaecology service. Symptoms alone cannot diagnose ovarian cancer."],
+      ["Imaging, blood tests and referral", "Pelvic ultrasound and other imaging may help assess an ovarian mass. Blood tests, including tumour markers when clinically indicated, can contribute to evaluation but cannot diagnose ovarian cancer on their own. The treating gynaecology team determines the next investigations and referral pathway."],
+      ["Pathology review and a surgical opinion", "The pathology report helps establish the tumour type and relevant features. If a surgical oncology opinion is requested after the gynaecology assessment, bring the complete histopathology report and any available slides or blocks only if the treating team advises; the appropriate review depends on the clinical question."],
+      ["Coordinating the specialist team", "Ovarian cancer care is generally coordinated by a gynaecologist or gynaecological oncologist, with radiology, pathology and medical oncology input as needed. A separate surgical oncology opinion may be considered only when requested by the treating team and appropriate to the case."]
     ],
     preparation: ["Pelvic ultrasound, CT or MRI reports and images", "Relevant blood test results", "Previous operation and pathology reports", "Referral letters and treatment summaries", "Current medicines and medical history"],
-    uniqueTitle: "Ovarian masses are not all the same",
-    uniqueText: "Ovarian masses include different benign, borderline and malignant conditions. Imaging, clinical history and pathology help distinguish these categories and guide appropriate specialist referral.",
+    uniqueTitle: "When a separate surgical oncology opinion may be appropriate",
+    uniqueText: "A surgical oncology opinion is not a substitute for assessment by a gynaecologist or gynaecological oncologist. It may be requested by the treating team to address a specific surgical question after reviewing the diagnosis, imaging, pathology and overall treatment plan. The clinic should confirm whether the referral question falls within Dr. Zain Tayyab Abbas’s practice before an appointment is arranged.",
     related: ["surgical-oncology", "general-surgery", "clinics"],
     sources: [
       ["NHS: Ovarian Cancer Symptoms", "https://www.nhs.uk/conditions/ovarian-cancer/symptoms/"],
@@ -368,7 +368,7 @@ const services: Record<string, Service> = {
       ["Which specialist should assess suspected ovarian cancer?", "A gynaecologist should assess an ovarian mass or concerning symptoms. If cancer is suspected, referral to a gynaecological oncology team is generally important so investigation and any operation can be planned by the appropriate specialist team. The exact pathway depends on the findings and local referral arrangements."],
       ["What records should I bring?", "Bring imaging reports and images, blood tests, previous operation notes and any pathology or referral documents."],
       ["Is ovarian cancer treatment always surgery?", "No. Treatment depends on tumour type, stage and the patient's circumstances and may involve more than one treatment modality."],
-      ["How can I request an appointment?", "For suspected ovarian cancer, contact a gynaecologist or gynaecological oncology service first. This page is educational and does not advertise a dedicated ovarian cancer service. If your treating clinician recommends a separate surgical oncology opinion, contact the clinic on WhatsApp to ask whether that referral is within the documented consultation scope."]
+      ["Can I book a surgical oncology opinion for ovarian cancer?", "First arrange assessment with a gynaecologist or gynaecological oncology team. If that team recommends a separate surgical oncology opinion, contact the clinic on WhatsApp with the referral question and available reports so the team can confirm whether the consultation is appropriate. This page does not advertise a dedicated gynaecology or ovarian cancer treatment service."]
     ]
   },
   "uterine-cancer-information": {
@@ -618,7 +618,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
-    "ovarian-cancer-information": "Ovarian Cancer Information | Lahore Patient Guide",
+    "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
     "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
@@ -651,7 +651,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services[slug];
-  const educationalOnly = slug.endsWith("-information");
+  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information";
   if (!service) notFound();
 
   const linkLabels: Record<string, string> = {
@@ -664,7 +664,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "hernia-information": "hernia assessment and repair information",
     "thyroid-cancer-information": "thyroid cancer patient information",
     "gastric-cancer-information": "stomach cancer patient information",
-    "ovarian-cancer-information": "ovarian cancer patient information",
+    "ovarian-cancer-information": "ovarian cancer surgical oncology opinion",
     "uterine-cancer-information": "uterine cancer patient information",
     "testicular-cancer-information": "testicular cancer patient information",
     "esophageal-cancer-information": "oesophageal cancer patient information",
@@ -754,10 +754,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <p className="small-note">This page provides general patient information and does not replace an individual medical assessment, diagnosis or treatment. Not every condition described is a dedicated clinic service, and a procedure may not be suitable for every patient. In an emergency, seek urgent medical care.</p>
             </article>
             <aside className="contact-aside specialty-appointment-card">
-              <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
-              <h3>{educationalOnly ? "Finding the right specialist" : "Arrange a consultation"}</h3>
-              <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
-              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>}
+              <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : slug === "ovarian-cancer-information" ? "REFERRAL-BASED CONSULTATION" : "APPOINTMENTS"}</span>
+              <h3>{educationalOnly ? "Finding the right specialist" : slug === "ovarian-cancer-information" ? "Check referral suitability" : "Arrange a consultation"}</h3>
+              <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : slug === "ovarian-cancer-information" ? "A gynaecologist or gynaecological oncologist should lead the assessment. If your treating team has requested an additional surgical oncology opinion, WhatsApp the clinic first to confirm whether the referral is within the consultation scope." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
+              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">{slug === "ovarian-cancer-information" ? "Check referral suitability on WhatsApp ↗" : "WhatsApp +92 370 5978093 ↗"}</a>}
               <hr />
               <strong>Clinic locations</strong>
               <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
