@@ -824,3 +824,15 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Preserved all existing page URLs/slugs. No clinical service or procedure claims were added by this label-only correction.
 - Code commit: `b3494800dbdc3a19b74c6893565e413bb47e2f2c`.
 - Verify the corresponding Vercel production deployment is READY and inspect the rendered directory before describing the update as visible to site visitors. No Google indexing or ranking outcome is claimed.
+
+
+## 50. Complete missing primary/supporting service keyword sections — 7 December 2026
+
+- Reviewed the 15 specialty page definitions, metadata and existing on-page “How to choose” search-intent sections.
+- Added missing, clinically cautious Lahore keyword guidance to the confirmed consultation/service pages: breast cancer surgeon; colorectal cancer surgeon; thyroid surgeon; general surgeon; thyroid cancer surgeon; gallbladder surgeon; and hernia surgeon.
+- Retained existing supporting sections for surgical oncologist and laparoscopic surgeon. Existing uterine/testicular/sarcoma wording remains referral-aware and includes appropriate multidisciplinary coordination; it does not claim that Dr. Zain is a gynaecological oncologist, urologist or dedicated sarcoma surgeon.
+- Did not add “best” claims to guide/referral-only pages or imply that the doctor is objectively the best. Where “best” appears, the copy explains neutral patient-selection criteria rather than asserting a ranking.
+- Corrected the gastric guide SEO title to “Gastric Cancer Patient Guide | Dr. Zain Tayyab Abbas”.
+- Existing URLs were preserved. No new procedures, credentials or clinical scope were added.
+- Code commit: `60456eb26fd96c38157d8841c930db47e3d07d45`.
+- Keyword volumes and live SERP competitiveness remain unverified because the connected keyword research service returned an insufficient-credits error. No ranking or indexing outcome is claimed.
