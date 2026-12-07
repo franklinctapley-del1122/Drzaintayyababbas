@@ -555,6 +555,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 |---|---|---|---|
 | 2026-12-07 | Refined the general surgery page H1/title label, SEO title, meta description text, introduction, consultation scope and patient preparation guidance. Corrected a TypeScript syntax issue identified by the first Vercel build. | COMMITTED — BUILD RETRY PENDING | SEO update commit 47502f9c8fcfaba4385e2a0163e4a0671e81f53a; syntax fix commit 5ba2c16d7b09afb359616c245e6a180337914608; verify the next production build and then inspect live metadata, canonical, FAQ/schema, internal links and mobile layout |
 
+## 26. Advanced laparoscopic surgery page update — 7 December 2026
+
+| Date | Work completed | Status | Follow-up |
+|---|---|---|---|
+| 2026-12-07 | Improved page summary, opening paragraph, consultation context and SEO title for advanced laparoscopic surgery intent in Lahore. Clarified fellowship training and maintained patient-specific suitability, open-surgery alternative and safety caveats. Existing procedure examples, trusted sources, FAQs and related links retained. | COMMITTED — NOT VERIFIED LIVE | Commit 2566ecb85aa28f30c73ef8b0915b378864dd7485; verify production deployment, rendered H1/title, metadata, canonical, FAQ/schema, internal links and mobile layout |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
