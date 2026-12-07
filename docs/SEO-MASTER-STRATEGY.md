@@ -681,3 +681,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Preserved clinical caution: not all gallstones need surgery; laparoscopic and open approaches depend on the case; urgent symptoms are directed to emergency assessment.
 - Code commit: `2b84877925d3bd40fad3c245de6d112a1c66f2f6`.
 - Follow-up: verify Vercel production build is READY, then inspect live H1, title, description, canonical, FAQ schema, internal links, mobile layout and WhatsApp CTA. No ranking or indexing outcome is claimed from this content update.
+
+
+## 38. Sarcoma surgical oncology opinion page — 7 December 2026
+
+- Refocused `/specialties/sarcoma-information` from a generic educational guide to a cautious, conversion-oriented page for patients asking whether an additional surgical oncology opinion is appropriate in Lahore.
+- Updated the page title, meta title and description around `Sarcoma Surgical Oncology Opinion in Lahore`; added clinic suitability confirmation, a WhatsApp contact route through the generic consultation sidebar, and a clear distinction between an additional opinion and definitive sarcoma treatment.
+- Added the neutral search-intent section `How to choose the best sarcoma surgeon in Lahore`, focusing on tumour-specific multidisciplinary expertise, biopsy planning, pathology review, staging and coordination of definitive care. It does not claim Dr. Zain is objectively the best sarcoma surgeon.
+- Clinical scope guardrail: Dr. Zain's surgical oncology fellowship is documented, but a dedicated sarcoma surgical service or personal sarcoma operative experience has not been confirmed. Therefore the page does not advertise sarcoma surgery or a complete sarcoma programme. It asks patients to contact the clinic first to confirm whether a case is suitable for an additional opinion. Sarcoma biopsy and definitive management should remain coordinated by the responsible specialist sarcoma multidisciplinary team.
+- Existing patient guidance on imaging, biopsy planning, pathology and avoiding unplanned excision is retained.
+- Code commit: `59e6835b47f1c3a417c5162eec9d6754ce19c2e1`.
+- Follow-up: verify the Vercel build is READY and inspect the live page, metadata, canonical, WhatsApp CTA, FAQ schema and responsive layout. Do not claim indexing or rankings without Search Console evidence.
