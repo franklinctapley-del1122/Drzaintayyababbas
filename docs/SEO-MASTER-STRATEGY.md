@@ -606,3 +606,13 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 
 - Follow-up refinement after reviewing a second breast-surgeon reference: added a short "When to seek a breast assessment" section covering a new lump/thickening, breast or nipple changes, skin changes and armpit lump. Kept it concise and clinically cautious; did not add broad causes/risk-factor copy or duplicate procedure lists.
 - Follow-up code commit: `f3edd6ec02ef71adf3eac897a05b223b8cac0369`.
+
+
+## 32. Colorectal cancer surgical consultation landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/colorectal-cancer-consultation` as a focused Lahore colorectal cancer surgical consultation landing page rather than the previous broad patient-guide layout.
+- Updated the H1 and SEO title to target colorectal cancer surgeon consultation intent while accurately describing the confirmed role as surgical oncology consultation; did not claim unconfirmed colorectal operations or techniques as personally performed services.
+- Added concise symptom-assessment guidance, consultation scope, distinction between colon and rectal cancer planning, cautious discussion of possible surgical decision points, records to bring, hospital-arrangement caveat, clinic locations, WhatsApp CTA and a focused FAQ set.
+- Preserved appropriate multidisciplinary-care wording and clarified that the specific operation and treatment sequence depend on the individual case.
+- Code commit: `c27069d93c1dc6e96eaaa9fdc138081ff641ee8e`.
+- Production build and rendered-page verification remain pending.
