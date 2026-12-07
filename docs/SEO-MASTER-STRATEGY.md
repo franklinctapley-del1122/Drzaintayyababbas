@@ -764,3 +764,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Page code commit: `4aabc2c809c11aaef601dd296e7cf97663755cf8`.
 - This entry supersedes the earlier educational-only positioning in section 43.
 - Follow-up: verify Vercel production build and inspect the rendered page, metadata, canonical, CTA, FAQs/schema and mobile layout. No ranking or indexing outcome is claimed.
+
+
+## 45. Ovarian cancer referral-page title alignment and scope review — 7 December 2026
+
+- Reviewed `/specialties/ovarian-cancer-information` and retained its referral-based surgical oncology opinion positioning. The page is not a dedicated ovarian cancer surgery, gynaecology or gynaecological oncology service.
+- Confirmed the page directs suspected ovarian cancer cases to assessment by the appropriate gynaecologist or gynaecological oncology team first. Dr. Zain's role is limited to considering an additional surgical oncology opinion when the treating specialist requests it and the clinic confirms the referral question is within his documented practice.
+- Retained the existing referral-suitability WhatsApp CTA, request to share the referral letter and investigation reports before travelling, clinic locations, patient preparation details and referral-specific FAQs.
+- Aligned the H1 and SEO title wording from “consultation” to “Ovarian Cancer Surgical Oncology Opinion in Lahore” so search snippets and on-page positioning do not imply a dedicated ovarian cancer treatment service. Updated the FAQ section heading to use the same opinion terminology.
+- Did not add a “best ovarian cancer surgeon” claim, ovarian cancer surgery offer, gynaecological oncology claim or specific operative procedure. Diagnosis and primary treatment planning remain with the appropriate gynaecology/gynaecological oncology team.
+- Code commit: `ac05b2fa531b36b354efd902ce43ba2ee585de65`.
+- Follow-up: verify the Vercel production build is READY and inspect the live title, description, canonical, H1, referral CTA, FAQ schema and mobile layout. No ranking or indexing outcome is claimed.
