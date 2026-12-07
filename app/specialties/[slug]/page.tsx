@@ -432,33 +432,35 @@ const services: Record<string, Service> = {
     ]
   },
   "esophageal-cancer-information": {
-    title: "Esophageal Cancer Information",
-    short: "Patient information about oesophageal cancer symptoms, diagnosis and treatment planning",
-    intro: "Oesophageal cancer affects the tube that carries food from the mouth to the stomach. Difficulty swallowing, progressive food sticking or unexplained weight loss requires medical assessment.",
-    context: "This is a patient guide to oesophageal (food pipe) cancer symptoms and diagnostic assessment. Difficulty swallowing, painful swallowing or unexplained weight loss can have several causes and should be assessed. Investigation may include endoscopy with biopsy and imaging to assess the diagnosis and extent of disease. Suspected oesophageal cancer needs coordinated specialist assessment.",
+    title: "Oesophageal Cancer Surgical Oncology Opinion",
+    short: "Oesophageal cancer surgical oncology opinion in Lahore for review of endoscopy, biopsy and staging records, and discussion of appropriate specialist referral.",
+    intro: "Dr. Zain Tayyab Abbas has fellowship training in surgical oncology. Patients with suspected or confirmed oesophageal (food pipe) cancer may contact the clinic to ask whether an additional surgical oncology opinion is appropriate for review of existing endoscopy, biopsy, pathology and imaging records. Oesophageal cancer care often requires a specialist upper gastrointestinal or thoracic cancer team and coordinated input from several disciplines. This page does not claim a dedicated oesophageal cancer surgery service or a complete treatment programme at the clinic.",
+    context: "This page is for patients in Lahore seeking information about an additional surgical oncology opinion after suspected or confirmed oesophageal cancer. If the clinic accepts the referral question, a consultation may review the existing diagnosis, endoscopy and biopsy findings, staging scans and recommendations already provided. The team responsible for definitive care may include an upper gastrointestinal or thoracic surgeon, gastroenterologist, medical oncologist, radiation oncologist, radiologist and pathologist. Contact the clinic before travelling to confirm whether this opinion is appropriate; it does not replace care by the specialist team coordinating treatment.",
     topics: [
-      ["Symptoms and early assessment", "Progressive difficulty swallowing, painful swallowing, persistent reflux symptoms or unexplained weight loss should be discussed with a clinician. These symptoms can have causes other than cancer."],
-      ["Endoscopy and biopsy", "Upper GI endoscopy allows the oesophagus to be examined and suspicious tissue to be sampled. Biopsy is used to establish the tissue diagnosis."],
-      ["Staging and treatment planning", "Imaging and other investigations help assess the extent of disease. The treatment plan depends on tumour location, stage, pathology and the patient's fitness."],
-      ["A coordinated specialist approach", "Care may involve gastroenterology, surgical oncology, medical oncology, radiation oncology, radiology and pathology. The appropriate team depends on local referral pathways."]
+      ["Symptoms and when to seek assessment", "Progressive difficulty swallowing, food sticking, painful swallowing, unexplained weight loss, persistent vomiting or bleeding symptoms need prompt medical assessment. These symptoms can have causes other than cancer, so they cannot establish a diagnosis on their own. If you cannot swallow liquids or saliva, have breathing difficulty or become dehydrated, seek urgent medical care."],
+      ["Endoscopy and tissue diagnosis", "Upper gastrointestinal endoscopy allows a specialist to examine the oesophagus and take tissue samples from a suspicious area. The biopsy is examined by pathology to establish the diagnosis and identify the tumour type. Bring the complete endoscopy and histopathology reports, including any additional pathology tests."],
+      ["Staging and treatment planning", "After diagnosis, the treating team may use CT, PET-CT, endoscopic ultrasound or other investigations as appropriate to assess the tumour and whether it has spread. The tests required depend on the tumour location, pathology, clinical findings and the patient's fitness. Treatment decisions should be based on the complete work-up rather than one scan or report."],
+      ["Why multidisciplinary specialist care matters", "Oesophageal cancer treatment may involve an upper gastrointestinal or thoracic surgeon, gastroenterologist, medical oncologist, radiation oncologist, radiologist, pathologist, dietitian and supportive-care team. Some patients may need surgery, chemotherapy, radiotherapy, a combined approach or symptom-directed care. The appropriate plan is individualised by the team experienced in this cancer."]
     ],
-    preparation: ["Endoscopy report and biopsy or histopathology result", "CT, PET or other imaging reports and images", "Previous treatment summaries", "Recent blood tests and medication list", "Referral letters and relevant medical history"],
-    uniqueTitle: "Progressive swallowing difficulty needs assessment",
-    uniqueText: "A worsening ability to swallow, especially when accompanied by weight loss, should not be ignored. Timely assessment helps identify the cause and determine whether specialist investigations are needed.",
-    related: ["surgical-oncology", "gastric-cancer-information", "colorectal-cancer-consultation"],
+    preparation: ["Upper GI endoscopy report and biopsy or histopathology report, including any addenda", "CT, PET-CT, MRI or endoscopic ultrasound reports and original images, if performed", "Referral letter and the specific question for an additional surgical opinion", "Previous operation notes, discharge summaries and cancer treatment records", "Recent blood tests, current medicines, allergies and relevant medical history", "Any nutrition, swallowing or dietitian assessment already completed"],
+    uniqueTitle: "Oesophageal cancer decisions need coordinated specialist review",
+    uniqueText: "The biopsy establishes the tissue diagnosis, while staging investigations help the treating team understand the tumour's extent and discuss treatment options. The sequence may include surgery, systemic treatment, radiotherapy or combined care, depending on the case. If you are seeking an additional opinion, bring the original reports and images and ask which specialist centre will coordinate definitive treatment.",
+    related: ["surgical-oncology", "gastric-cancer-information", "colorectal-cancer-consultation", "clinics"],
     sources: [
-      ["NHS: Tests and Next Steps for Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/tests-and-next-steps/"],
-      ["NHS: Oesophageal Cancer", "https://www.nhs.uk/conditions/oesophageal-cancer/"]
+      ["National Cancer Institute: Treatment of Esophageal Cancer", "https://www.cancer.gov/types/esophageal/treatment"],
+      ["American Cancer Society: Treating Esophageal Cancer", "https://www.cancer.org/cancer/types/esophagus-cancer/treating.html"],
+      ["NCCN Guidelines for Patients: Esophageal Cancer", "https://www.nccn.org/patients/guidelines/content/PDF/esophageal-patient.pdf"]
     ],
     faqs: [
-      ["What is oesophageal cancer?", "It is cancer arising in the oesophagus, the tube that carries food from the throat to the stomach."],
-      ["What symptoms need assessment?", "Progressive difficulty swallowing, painful swallowing and unexplained weight loss should be assessed by a healthcare professional."],
-      ["How is oesophageal cancer diagnosed?", "Upper GI endoscopy with biopsy is commonly used to establish the tissue diagnosis."],
-      ["Why are staging scans needed?", "Imaging helps assess the extent of disease and contributes to treatment planning."],
-      ["Does every patient need an operation?", "No. Treatment depends on tumour type, location, stage and fitness. Some patients receive other treatments or combined approaches."],
-      ["Which specialists may be involved?", "The team may include gastroenterology, oncology, surgery, radiology, radiation oncology and pathology."],
-      ["What should I bring to a consultation?", "Bring endoscopy and biopsy reports, scan images, previous treatment records and current medicines."],
-      ["What if swallowing suddenly becomes impossible?", "Seek urgent medical care, especially if you cannot swallow liquids or saliva or have breathing difficulty."]
+      ["What is oesophageal cancer?", "Oesophageal cancer is cancer that starts in the oesophagus, the tube that carries food from the throat to the stomach."],
+      ["Which symptoms need medical assessment?", "Progressive difficulty swallowing, food sticking, painful swallowing and unexplained weight loss should be assessed promptly. These symptoms can have several causes and do not by themselves confirm cancer."],
+      ["How is oesophageal cancer diagnosed?", "Upper gastrointestinal endoscopy with biopsy is commonly used to examine a suspicious area and establish a tissue diagnosis. The pathology report should be reviewed with the clinical findings."],
+      ["Why are staging scans and other tests needed?", "Staging investigations help the treating team assess the location and extent of disease and plan appropriate treatment. The tests needed vary by case."],
+      ["Does every patient with oesophageal cancer need surgery?", "No. Treatment depends on tumour type, location, stage, overall health and the specialist team's assessment. Options may include surgery, chemotherapy, radiotherapy, combined treatment or supportive care."],
+      ["Which specialists may be involved in oesophageal cancer care?", "The team may include an upper gastrointestinal or thoracic surgeon, gastroenterologist, medical oncologist, radiation oncologist, radiologist, pathologist and dietitian."],
+      ["Can Dr. Zain provide an additional surgical oncology opinion?", "Dr. Zain Tayyab Abbas has fellowship training in surgical oncology. Contact the clinic first with the referral question and available records to confirm whether an additional opinion is appropriate for his practice. This page does not advertise a dedicated oesophageal cancer surgery service."],
+      ["What should I bring for an additional opinion?", "Bring the endoscopy and biopsy reports, pathology addenda, staging scan reports and images, referral letter, previous treatment records and current medicines."],
+      ["What if I cannot swallow liquids or saliva?", "Seek urgent medical care immediately, particularly if you have breathing difficulty, dehydration or rapidly worsening symptoms. Do not wait for a routine clinic appointment."]
     ]
   },
   "sarcoma-information": {
@@ -595,7 +597,7 @@ const localPatientNotes: Record<string, string> = {
   "ovarian-cancer-information": "A suspected ovarian cancer needs assessment by the appropriate gynaecology or gynaecological oncology team. If a surgical oncology opinion is requested in Lahore, bring pelvic ultrasound or CT/MRI reports, blood test results and any pathology. This page is educational and is not a substitute for specialist referral.",
   "uterine-cancer-information": "Abnormal bleeding, particularly after menopause, should be assessed by a gynaecology service. For a further surgical opinion in Lahore, bring ultrasound findings, endometrial sampling or biopsy reports and any imaging. The appropriate specialist pathway depends on the confirmed diagnosis and pathology.",
   "testicular-cancer-information": "A new testicular lump should first be assessed promptly by an appropriate clinician, commonly a urology service. Bring any ultrasound report and tumour marker results to a referred consultation in Lahore. Sudden severe testicular pain is an emergency and should not wait for a clinic appointment.",
-  "esophageal-cancer-information": "For suspected oesophageal cancer, bring endoscopy and biopsy reports, staging scans and any dietitian or oncology notes to the appropriate specialist team. If swallowing becomes impossible or you cannot keep fluids down, seek urgent medical care rather than waiting for a routine appointment.",
+  "esophageal-cancer-information": "For suspected or confirmed oesophageal cancer, bring the endoscopy and biopsy reports, pathology addenda, staging scan reports and original images, referral letter and previous treatment summaries. Contact the clinic before travelling to confirm whether an additional surgical oncology opinion is appropriate. Definitive care should remain coordinated by the specialist upper gastrointestinal or thoracic cancer team. If you cannot swallow liquids or saliva or have breathing difficulty, seek urgent medical care.",
   "sarcoma-information": "For a suspected or confirmed sarcoma, bring the MRI or CT images, biopsy and pathology material, previous operation notes and referral letters. The clinic must confirm in advance whether an additional surgical oncology opinion is appropriate. Sarcoma biopsy and definitive treatment should remain coordinated by the responsible specialist sarcoma multidisciplinary team; do not arrange unplanned removal of a suspicious mass.",
   "gallbladder-surgery-information": "For recurring upper abdominal pain or known gallstones, bring the ultrasound report and images, liver function tests if performed, and details of previous attacks. Fever, jaundice or severe persistent pain needs prompt medical assessment and may require emergency care rather than a routine appointment.",
   "hernia-information": "For a hernia assessment in Lahore, note when the bulge appears, whether it changes when lying down and which activities cause discomfort. Bring previous scan reports and operation notes. A painful, firm or stuck bulge with vomiting or abdominal swelling needs emergency assessment."
@@ -621,7 +623,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
     "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
-    "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
+    "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "sarcoma-information": "Sarcoma Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "gallbladder-surgery-information": "Gallbladder Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "hernia-information": "Hernia Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas"
@@ -651,11 +653,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services[slug];
-  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information" && slug !== "sarcoma-information";
+  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information" && slug !== "sarcoma-information" && slug !== "esophageal-cancer-information";
   const specialistSearchCopy: Record<string, [string, string]> = {
     "surgical-oncology": ["How to choose the best surgical oncologist in Lahore", "Patients comparing surgical oncologists should look for relevant specialist training, experience with the cancer type, careful review of pathology and imaging, clear discussion of treatment alternatives, and coordination with the wider cancer team. The right specialist depends on the diagnosis and the role surgery may have in the individual treatment plan."],
     "laparoscopic-surgery": ["How to choose the best laparoscopic surgeon in Lahore", "Ask whether a minimally invasive approach is suitable for your specific diagnosis, what alternatives are available, and how the surgeon will manage risks or the possibility of changing to an open operation. Previous surgery, anatomy and general health can affect the safest approach."],
-    "sarcoma-information": ["How to choose the best sarcoma surgeon in Lahore", "Sarcoma care should be planned by an experienced multidisciplinary team with the right tumour-specific surgical, oncology, radiology and pathology expertise. Ask how biopsy placement, pathology review, staging and treatment sequencing will be coordinated, and which centre will provide definitive care. A surgical oncology opinion can be one part of that pathway; it does not replace the specialist sarcoma team."]
+    "sarcoma-information": ["How to choose the best sarcoma surgeon in Lahore", "Sarcoma care should be planned by an experienced multidisciplinary team with the right tumour-specific surgical, oncology, radiology and pathology expertise. Ask how biopsy placement, pathology review, staging and treatment sequencing will be coordinated, and which centre will provide definitive care. A surgical oncology opinion can be one part of that pathway; it does not replace the specialist sarcoma team."],
+    "esophageal-cancer-information": ["Choosing an oesophageal cancer surgical opinion in Lahore", "Oesophageal cancer care should be coordinated by a specialist upper gastrointestinal or thoracic cancer team. Ask which centre will coordinate definitive treatment, how endoscopy and pathology will be reviewed, and whether surgery is appropriate alongside other treatments. Arrange an additional surgical oncology opinion only after the clinic confirms that the referral question is within the doctor practice."]
   };
   if (!service) notFound();
 
