@@ -104,8 +104,8 @@ const services: Record<string, Service> = {
   },
 
   "colorectal-cancer-consultation": {
-    title: "Colorectal Cancer Consultation",
-    short: "Consult Dr. Zain Tayyab Abbas in Lahore for a colorectal cancer opinion, with review of colonoscopy, biopsy, CT or MRI reports and discussion of appropriate next steps.",
+    title: "Colorectal Cancer Surgical Consultation",
+    short: "Colorectal cancer surgical consultation in Lahore with Dr. Zain Tayyab Abbas. Review colonoscopy, biopsy, histopathology and staging scans to discuss whether surgery may form part of your care.",
     intro: "A colorectal cancer consultation helps patients understand a diagnosis affecting the colon or rectum and review whether surgery may be part of the treatment plan. Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore for patients seeking review of colon or rectal cancer reports, biopsy findings and imaging. The discussion may cover the location of the tumour, stage, previous treatment, general health and whether further specialist input is needed. Not every colorectal cancer follows the same treatment pathway, and an operation is not suitable or necessary in every case.",
     context: "Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore for patients seeking an opinion about colon or rectal cancer. The consultation reviews colonoscopy findings, biopsy and histopathology, staging scans, symptoms and previous treatment. Patients can discuss whether an operation may form part of their care, what further assessment may be needed and whether input from other cancer specialists is appropriate.",
     topics: [
@@ -612,7 +612,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const titles: Record<string, string> = {
     "surgical-oncology": "Surgical Oncology in Lahore",
     "breast-cancer-consultation": "Breast Cancer Surgeon in Lahore | Dr. Zain Tayyab Abbas",
-    "colorectal-cancer-consultation": "Colorectal Cancer Consultation in Lahore | Dr. Zain Tayyab Abbas",
+    "colorectal-cancer-consultation": "Colorectal Cancer Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "endocrine-surgery": "Endocrine Surgery Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "general-surgery": "General Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
@@ -765,6 +765,103 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>Breast cancer surgery consultation in Lahore</h2>
               <div className="faq-list">
                 {breastFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
+
+  if (slug === "colorectal-cancer-consultation") {
+    const colorectalFaqs = [
+      service.faqs[1], service.faqs[2], service.faqs[3],
+      service.faqs[4], service.faqs[6], service.faqs[8], service.faqs[9]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Colorectal cancer surgical consultation · Lahore"
+            title="Colorectal Cancer Surgeon Consultation in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides surgical oncology consultation in Lahore for patients with a colon or rectal cancer diagnosis, biopsy findings or a referral for a surgical opinion. The consultation reviews the tumour location, colonoscopy and pathology findings, staging scans and previous treatment to discuss whether surgery may have a role in the individual care plan."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">COLORECTAL CANCER CONSULTATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Colon and rectal cancer surgical consultation</h2>
+                <p>Patients may request a consultation after a colonoscopy or biopsy identifies a suspicious area, after receiving a colorectal cancer diagnosis, or when their treating team recommends a surgical opinion. The discussion is based on the exact site of the cancer, histopathology, staging investigations, previous treatment and general health. Not every patient needs an operation, and treatment decisions may involve other cancer specialists.</p>
+
+                <h2 className="specialty-section-title">When to seek a colorectal assessment</h2>
+                <p>Arrange medical assessment for blood in the stool, a persistent change in bowel habits, ongoing abdominal discomfort, unexplained weight loss or iron-deficiency anaemia. These symptoms can have causes other than cancer and do not establish a diagnosis by themselves. If you already have a colonoscopy, biopsy or scan result, bring it for review. Severe abdominal pain, repeated vomiting, heavy bleeding or inability to pass stool or gas needs urgent medical assessment rather than a routine appointment.</p>
+
+                <h2 className="specialty-section-title">What the consultation covers</h2>
+                <ul>
+                  <li>Review of colonoscopy or sigmoidoscopy findings and the exact location of the abnormal area</li>
+                  <li>Review of biopsy and histopathology reports</li>
+                  <li>Discussion of CT, pelvic MRI or other staging scans, where relevant</li>
+                  <li>Consideration of whether a surgical opinion or further specialist assessment is appropriate</li>
+                  <li>Discussion of how surgery may fit alongside medical oncology or radiation oncology treatment, if required</li>
+                </ul>
+
+                <h2 className="specialty-section-title">Colon cancer and rectal cancer need individual planning</h2>
+                <p>Colon and rectal cancers can require different investigations and treatment sequences. The location and extent of the tumour, pathology, lymph node findings, any spread elsewhere and the patient's health all influence the plan. Some rectal cancers may need treatment before an operation; other cases follow a different sequence. The appropriate team should explain the purpose, expected benefits, risks and alternatives of each proposed step.</p>
+
+                <h2 className="specialty-section-title">Surgical options and treatment coordination</h2>
+                <p>When surgery is being considered, the consultation can help clarify the surgical question, the information needed to make a decision and whether further specialist input is required. The type and timing of any operation depend on the individual diagnosis and multidisciplinary treatment plan. Possible issues to discuss with the treating team may include bowel resection, whether a bowel connection is appropriate, the possibility of a temporary or permanent stoma, and whether an open or minimally invasive approach is suitable. This page describes consultation and treatment planning; it does not promise that a particular operation or technique will be offered in every case.</p>
+
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>
+                  {service.preparation.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <p>Bring the original scan images as well as the written reports, if available. For rectal cancer, include pelvic MRI reports and images if this investigation has been performed. If some reports are pending, contact the clinic to ask whether you should attend with the records already available.</p>
+
+                <h2 className="specialty-section-title">Hospital arrangements and specialist care</h2>
+                <p>If an operation is considered appropriate, the hospital and arrangements depend on the case, planned procedure and clinical requirements. Confirm the proposed hospital, admission details, facilities and follow-up plan with the treating team. Colorectal cancer care may also involve medical oncology, radiation oncology, radiology, pathology and other specialists.</p>
+
+                <h2 className="specialty-section-title">Request a colorectal cancer consultation in Lahore</h2>
+                <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you have a diagnosis or referral, you can share the colonoscopy, biopsy and imaging details when enquiring.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
+                <p className="small-note">This page describes a surgical oncology consultation and does not replace an individual assessment. The appropriate treatment pathway depends on the cancer site, stage, pathology and overall health. Chemotherapy and radiotherapy decisions should be coordinated with the relevant oncology specialists.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">COLORECTAL CANCER CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <CTA />
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            mainEntity:colorectalFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              name:question,
+              acceptedAnswer:{"@type":"Answer",text:answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Colorectal cancer surgeon consultation in Lahore</h2>
+              <div className="faq-list">
+                {colorectalFaqs.map(([question,answer]) => (
                   <details key={question}>
                     <summary>{question}<span>＋</span></summary>
                     <p>{answer}</p>
