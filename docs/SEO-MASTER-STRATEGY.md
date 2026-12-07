@@ -579,6 +579,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 |---|---|---|---|
 | 2026-12-07 | Repositioned the ovarian cancer page toward Lahore referral-based surgical oncology consultation intent. Updated the page title, summary, opening copy, consultation context, investigation/pathology sections, FAQ and metadata title. Converted the sidebar CTA to a referral-suitability WhatsApp action. Preserved the clinical boundary that suspected ovarian cancer must first be assessed through gynaecology/gynaecological oncology; the page does not claim a dedicated ovarian cancer or gynaecology treatment service. | COMMITTED — NOT VERIFIED LIVE | Verify Vercel production build and rendered metadata/content, canonical, FAQ/schema, internal links and mobile CTA. Clinic must confirm referral suitability for individual cases before appointment. |
 
+## 30. Ovarian cancer consultation landing-page restructure — 7 December 2026
+
+| Date | Work completed | Status | Follow-up |
+|---|---|---|---|
+| 2026-12-07 | Replaced the ovarian page's generic long-form patient-guide layout with a dedicated, focused consultation landing page: clear referral-based hero, when an additional surgical oncology opinion may be requested, records to bring, next steps, WhatsApp referral-suitability CTA, clinic locations and a short relevant FAQ. Removed repeated general education sections, unrelated reading blocks and duplicated disclaimers from this page only. Updated SEO title to consultation intent. Maintained the boundary that gynaecology/gynaecological oncology leads ovarian cancer assessment and that clinic suitability must be confirmed. | COMMITTED — BUILD CHECK PENDING | Confirm production build is READY and inspect rendered page, mobile CTA, metadata, canonical and FAQ schema. |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
