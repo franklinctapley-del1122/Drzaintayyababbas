@@ -538,6 +538,11 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 
 ---
 
+## 23. Colorectal cancer consultation page update — 7 December 2026
+
+
+| 2026-12-07 | Updated colorectal cancer consultation page SEO title, meta description text, and symptom/assessment guidance using WHO and NCI patient information | COMMITTED — NOT VERIFIED LIVE | Commit 2d2c25dcf59fc6c97b26cfc99e3917b738725c0d; verify production deployment, rendered metadata, page content, FAQ/schema and canonical after deployment |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
