@@ -537,10 +537,10 @@ const services: Record<string, Service> = {
     ]
   },
   "hernia-information": {
-    title: "Hernia Information",
-    short: "Patient guide to hernia symptoms, types, diagnosis, watchful waiting and open or laparoscopic repair options",
-    intro: "A hernia occurs when tissue, often part of the intestine or fatty tissue, pushes through a weak area in the muscle or surrounding tissue. It may appear as a lump in the groin, abdomen or around a previous surgical scar. Some hernias cause discomfort or become more noticeable with coughing and straining, while others cause few symptoms. Assessment helps identify the hernia type and whether monitoring, further investigation or repair should be discussed.",
-    context: "Dr. Zain Tayyab Abbas provides general surgery consultation in Lahore for patients seeking assessment of a suspected hernia. The consultation considers the location and size of the bulge, symptoms, examination findings, previous operations and general health. Some hernias can be monitored, while others may need repair. A painful or stuck bulge with vomiting or abdominal swelling needs urgent medical assessment.",
+    title: "Hernia Surgery Consultation",
+    short: "Hernia surgeon consultation in Lahore with Dr. Zain Tayyab Abbas for assessment of groin, abdominal and incisional hernias and discussion of suitable treatment options.",
+    intro: "Dr. Zain Tayyab Abbas provides general and laparoscopic surgery consultation in Lahore for patients with a suspected or diagnosed hernia. Patients may seek an opinion for a groin or abdominal bulge, discomfort with coughing or lifting, a hernia noted on imaging, or a previous hernia that has returned. The consultation reviews the hernia location, symptoms, examination findings, previous operations and overall health to discuss whether monitoring, further assessment or repair should be considered. The appropriate approach is individualised; this page describes consultation and treatment planning and does not imply that every repair technique is offered in every case.",
+    context: "A hernia consultation in Lahore can help clarify the type of hernia, whether it needs monitoring or a surgical opinion, and which treatment options may be appropriate. Dr. Zain Tayyab Abbas reviews the patient's symptoms, clinical findings, available ultrasound or CT reports, previous operations and medical history. If repair is being considered, the discussion may include open or laparoscopic approaches, anaesthesia, potential risks and recovery. The specific procedure, hospital arrangement and availability must be confirmed with the clinic for the individual case.",
     topics: [
       ["Common hernia symptoms", "A hernia may appear as a bulge that becomes more noticeable when standing, coughing or straining and may reduce when lying down. Some people experience aching, heaviness, pressure or discomfort, while others have little pain. A new lump should be assessed because not every abdominal or groin lump is a hernia."],
       ["Types and locations of hernias", "Common types include inguinal hernias in the groin, femoral hernias near the upper thigh, umbilical hernias around the navel, incisional hernias at or near a previous surgical incision, and epigastric hernias in the upper abdominal wall. The location and type influence the assessment and treatment discussion."],
@@ -624,7 +624,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
     "sarcoma-information": "Sarcoma Information | Lahore Patient Guide",
     "gallbladder-surgery-information": "Gallbladder Surgery Information | Lahore Guide",
-    "hernia-information": "Hernia Information | Lahore Patient Guide"
+    "hernia-information": "Hernia Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas"
   };
   const description = service.short;
   const title = titles[slug] ?? service.title + " in Lahore";
@@ -779,6 +779,114 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   }
 
 
+
+
+  if (slug === "hernia-information") {
+    const herniaFaqs = [
+      ["When should I see a hernia surgeon in Lahore?", "Arrange a consultation for a new or enlarging groin or abdominal bulge, discomfort with coughing or lifting, a hernia identified on imaging, or symptoms after a previous repair. Contact the clinic first to confirm that the appointment is appropriate and available."],
+      ["Does every hernia need surgery?", "No. Some minimally symptomatic hernias may be monitored after an individual assessment. Repair may be discussed when a hernia causes pain, affects daily activities, enlarges or has features that raise concern about complications."],
+      ["What happens during a hernia consultation?", "The surgeon reviews the location and history of the bulge, symptoms, previous operations, medical conditions and available imaging. An examination may be performed, and the doctor discusses whether monitoring, further tests or a surgical opinion is appropriate."],
+      ["What types of hernia can be assessed?", "A consultation may assess inguinal, femoral, umbilical, incisional and epigastric hernias. The exact diagnosis and treatment options depend on examination and, when needed, imaging."],
+      ["What is the difference between open and laparoscopic hernia repair?", "Open repair uses an incision near the hernia. Laparoscopic repair uses small incisions, a camera and instruments. Neither approach is suitable for everyone; the choice depends on hernia type, anatomy, previous surgery, health and surgical assessment."],
+      ["Is mesh always used for hernia repair?", "No. Mesh is commonly used in many hernia repairs, but the decision depends on the hernia, the planned operation and individual clinical factors. Discuss the benefits, risks and alternatives with the operating surgeon."],
+      ["Which reports should I bring to a hernia appointment?", "Bring ultrasound or CT reports and images if available, previous hernia or abdominal operation notes, current medicines, allergy information and a note of symptoms and activities affected."],
+      ["What are emergency warning signs of a hernia?", "Sudden or worsening pain, a firm or stuck bulge, skin colour change, vomiting, abdominal swelling or inability to pass stool or gas can indicate a serious complication. Seek emergency medical care immediately rather than waiting for a routine appointment."],
+      ["How can I book a hernia consultation in Lahore?", "WhatsApp the clinic at +92 370 5978093 to confirm appointment availability, the current schedule and the correct clinic location before travelling."]
+    ];
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Hernia consultation · General and laparoscopic surgery · Lahore"
+            title="Hernia Surgeon Consultation in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides consultation for patients with suspected or diagnosed groin, abdominal and incisional hernias. The appointment focuses on confirming the likely hernia type, reviewing symptoms and reports, and discussing whether monitoring, further assessment or repair may be appropriate."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">HERNIA CONSULTATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Hernia assessment and treatment planning</h2>
+                <p>A hernia develops when tissue pushes through a weak area in muscle or connective tissue. It may appear as a lump in the groin, abdomen or near a previous surgical incision. During consultation, the doctor reviews when the bulge appears, whether it changes with standing or coughing, any discomfort, previous surgery and other health conditions. Not every hernia needs an immediate operation.</p>
+                <h2 className="specialty-section-title">When to seek a hernia consultation</h2>
+                <ul>
+                  <li>A new lump or bulge in the groin, abdomen or around an old operation scar</li>
+                  <li>A bulge that becomes more noticeable when standing, coughing or lifting</li>
+                  <li>Aching, heaviness, pressure or discomfort during daily activities</li>
+                  <li>A hernia identified on an ultrasound or CT scan</li>
+                  <li>Persistent symptoms or concerns after a previous hernia repair</li>
+                </ul>
+                <p>A new lump should be assessed because not every groin or abdominal swelling is a hernia. The clinician may recommend examination and, if the diagnosis is uncertain, ultrasound or other imaging.</p>
+                <h2 className="specialty-section-title">Types of hernia assessed</h2>
+                <ul>
+                  <li><strong>Inguinal hernia:</strong> a bulge in the groin</li>
+                  <li><strong>Femoral hernia:</strong> a bulge near the upper thigh or groin</li>
+                  <li><strong>Umbilical hernia:</strong> a bulge around the navel</li>
+                  <li><strong>Incisional hernia:</strong> a bulge at or near a previous surgical incision</li>
+                  <li><strong>Epigastric hernia:</strong> a bulge in the upper abdominal wall</li>
+                </ul>
+                <h2 className="specialty-section-title">Hernia treatment options and surgical approach</h2>
+                <p>Depending on the hernia type, symptoms and individual risk, the discussion may include watchful waiting, open repair or a laparoscopic approach. Some minimally symptomatic hernias can be monitored with advice about symptoms that need reassessment. Repair may be considered when pain, enlargement, activity limitation or the risk of complications makes intervention appropriate. The safest approach depends on the hernia, previous operations, anatomy, general health and surgical assessment.</p>
+                <p>If an operation is being considered, ask about the proposed technique, whether mesh may be used, anaesthesia, expected recovery, restrictions on lifting and the hospital where care would take place. The exact procedure and hospital arrangement must be confirmed for the individual case.</p>
+                <h2 className="specialty-section-title">What the consultation covers</h2>
+                <ul>
+                  <li>Review of the bulge, discomfort and how symptoms change with activity</li>
+                  <li>Assessment of previous abdominal or hernia operations</li>
+                  <li>Review of ultrasound, CT or other reports and images where available</li>
+                  <li>Discussion of monitoring, further investigation or possible repair</li>
+                  <li>Explanation of relevant risks, alternatives and recovery questions if surgery is considered</li>
+                </ul>
+                <h2 className="specialty-section-title">When a hernia may be an emergency</h2>
+                <p>Sudden or worsening pain, a bulge that becomes firm or cannot be pushed back, skin colour change, vomiting, abdominal swelling or inability to pass stool or gas may indicate a trapped hernia or another serious complication. Seek emergency medical care immediately. Do not wait for a routine appointment or try to force a painful bulge back into place.</p>
+                <h2 className="specialty-section-title">What to bring to your appointment</h2>
+                <ul>{service.preparation.map((item) => <li key={item}>{item}</li>)}</ul>
+                <p>Bring original scan images as well as written reports if available. Do not delay urgent assessment while collecting records.</p>
+                <h2 className="specialty-section-title">Request a hernia consultation in Lahore</h2>
+                <p>Contact the clinic to confirm whether the consultation is suitable for your concern, current appointment availability and which location to visit. The clinic can also clarify whether a particular repair option is within the current service arrangement.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/general-surgery">General surgery consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
+                <p className="small-note">This page describes hernia assessment and consultation. It does not promise that every hernia type or repair technique is offered in every case. The appropriate treatment and hospital arrangement are confirmed after individual assessment.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">HERNIA CONSULTATION</span>
+                <h3>Arrange an appointment</h3>
+                <p>Contact the clinic to confirm suitability, availability, timings and the appropriate location before travelling.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+          <CTA />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            "mainEntity":herniaFaqs.map(([question,answer])=>({
+              "@type":"Question",
+              "name":question,
+              "acceptedAnswer":{"@type":"Answer","text":answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Hernia consultation in Lahore</h2>
+              <div className="faq-list">
+                {herniaFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
 
   if (slug === "endocrine-surgery") {
     const endocrineFaqs = [
