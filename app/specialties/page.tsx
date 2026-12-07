@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Shell, PageHero, CTA } from "../components";
 
 export const metadata = {
-  title: "Surgical Specialties & Patient Guides in Lahore",
-  description: "Explore surgical consultation services and patient guides from Dr. Zain Tayyab Abbas in Lahore, including surgical oncology, breast and colorectal cancer consultations, general surgery and laparoscopic surgery.",
+  title: "Surgical Services & Patient Guides in Lahore",
+  description: "Explore surgical consultation services and patient guides from Dr. Zain Tayyab Abbas in Lahore, including breast, thyroid, colorectal, general and laparoscopic surgery consultations.",
   alternates: { canonical: "https://drzaintayyab.com/specialties" },
   openGraph: {
     title: "Surgical Specialties & Patient Guides in Lahore",
@@ -23,7 +23,7 @@ const data = [
   ["Surgical Oncology", "Consultation and surgical assessment for cancer-related conditions, with a focus on reviewing diagnosis, pathology, imaging and treatment planning.", "/specialties/surgical-oncology"],
   ["Breast Cancer Consultation", "Understand breast lump assessment, biopsy and pathology reports, breast cancer surgery discussions and lymph node assessment.", "/specialties/breast-cancer-consultation"],
   ["Colorectal Cancer Consultation", "Information about colorectal and gastrointestinal cancer investigations, pathology review and surgical consultation.", "/specialties/colorectal-cancer-consultation"],
-  ["Endocrine Surgery", "Consultation information for selected thyroid and parathyroid conditions, based on individual assessment.", "/specialties/endocrine-surgery"],
+  ["Endocrine Surgery", "Consultation for thyroid surgery and thyroid cancer surgery, based on individual diagnosis and assessment.", "/specialties/endocrine-surgery"],
   ["General Surgery", "Assessment information for abdominal, hernia, gallbladder, appendix and other general surgical concerns.", "/specialties/general-surgery"],
   ["Advanced Laparoscopic Surgery", "Consultation about minimally invasive surgical options for selected abdominal conditions and individual assessment.", "/specialties/laparoscopic-surgery"],
   ["Gastric Cancer Information", "Understand stomach cancer investigations, biopsy, staging and treatment planning.", "/specialties/gastric-cancer-information"],
@@ -66,7 +66,7 @@ export default function Specialties() {
         <PageHero eyebrow="Consultation areas & patient education" title="Surgical Consultations & Patient Guides in Lahore" lead="Explore the surgical consultations available with Dr. Zain Tayyab Abbas in Lahore, along with patient guides explaining related conditions, symptoms, investigations and treatment pathways. Guide pages are educational and do not mean that every condition is a dedicated clinic service. Contact the clinic to confirm whether your concern is suitable for consultation." />
         <section className="section section-white specialties-cards-section">
           <div className="container">
-            <h2 className="specialties-directory-title">Surgical Consultation Areas & Patient Guides</h2>
+            <h2 className="specialties-directory-title">Consultation & Surgical Services</h2>
             <div className="specialties-card-grid">
               {data.map(([title, description, url], index) => (
                 <Link className="specialty-tile" href={url} key={url}>
@@ -81,7 +81,7 @@ export default function Specialties() {
                 </Link>
               ))}
             </div>
-            <p className="specialties-cards-note">Some pages provide general educational information and referral guidance; they do not imply that every condition or cancer type is a dedicated specialist service.</p>
+            <p className="specialties-cards-note">Some Condition guides and specialist-opinion pages provide educational or referral guidance. They do not imply that every condition or cancer type is a dedicated specialist service.</p>
           </div>
         </section>
         <CTA />
