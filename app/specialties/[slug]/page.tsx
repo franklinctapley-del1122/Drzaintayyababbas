@@ -652,6 +652,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const service = services[slug];
   const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information";
+  const specialistSearchCopy: Record<string, [string, string]> = {
+    "surgical-oncology": ["How to choose the best surgical oncologist in Lahore", "Patients comparing surgical oncologists should look for relevant specialist training, experience with the cancer type, careful review of pathology and imaging, clear discussion of treatment alternatives, and coordination with the wider cancer team. The right specialist depends on the diagnosis and the role surgery may have in the individual treatment plan."],
+    "laparoscopic-surgery": ["How to choose the best laparoscopic surgeon in Lahore", "Ask whether a minimally invasive approach is suitable for your specific diagnosis, what alternatives are available, and how the surgeon will manage risks or the possibility of changing to an open operation. Previous surgery, anatomy and general health can affect the safest approach."]
+  };
   if (!service) notFound();
 
   const linkLabels: Record<string, string> = {
@@ -1414,11 +1418,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             "acceptedAnswer":{"@type":"Answer","text":answer}
           }))
         })}} />
-        {!educationalOnly && slug !== "ovarian-cancer-information" && (
+        {!educationalOnly && specialistSearchCopy[slug] && (
           <section className="section specialty-detail-section">
             <div className="container prose specialty-article">
-              <h2 className="specialty-section-title">Choosing the right specialist in Lahore</h2>
-              <p>Patients searching for the best specialist in Lahore should consider relevant qualifications, experience with the specific diagnosis, careful review of reports, clear explanation of treatment alternatives, and appropriate hospital and follow-up arrangements. The most suitable surgeon depends on the individual condition and clinical assessment.</p>
+              <h2 className="specialty-section-title">{specialistSearchCopy[slug][0]}</h2>
+              <p>{specialistSearchCopy[slug][1]}</p>
             </div>
           </section>
         )}
