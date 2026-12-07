@@ -462,10 +462,10 @@ const services: Record<string, Service> = {
     ]
   },
   "sarcoma-information": {
-    title: "Sarcoma Information",
-    short: "Patient information about soft tissue and bone sarcoma assessment",
-    intro: "Sarcomas are uncommon cancers that arise in bone or soft tissues such as muscle, fat, nerves and connective tissue. A growing or unexplained lump needs appropriate assessment, particularly before any procedure to remove it.",
-    context: "This is a patient guide to soft tissue and bone sarcoma assessment. A persistent or enlarging lump, unexplained deep pain or an abnormal scan may need specialist investigation. Biopsy planning is important and should be coordinated with the team responsible for definitive treatment. Suspected sarcoma is generally assessed through an appropriate specialist multidisciplinary team.",
+    title: "Sarcoma Surgical Oncology Opinion",
+    short: "Sarcoma surgical oncology opinion in Lahore for review of existing scans, biopsy and pathology reports, and discussion of appropriate specialist referral.",
+    intro: "Dr. Zain Tayyab Abbas has fellowship training in surgical oncology. Patients with a suspected or confirmed sarcoma may contact the clinic to ask whether a surgical oncology opinion is appropriate for review of existing imaging, biopsy or pathology reports and referral planning. Sarcoma diagnosis and treatment should be coordinated through an experienced specialist multidisciplinary sarcoma team; this page does not claim that sarcoma surgery or a complete sarcoma treatment programme is provided at the clinic.",
+    context: "This page is for patients in Lahore seeking guidance on the surgical oncology role in a suspected or confirmed bone or soft-tissue sarcoma. A consultation, if accepted by the clinic, is for reviewing the existing diagnosis, imaging, biopsy and pathology findings and discussing whether an additional surgical oncology opinion or referral is appropriate. Sarcoma care is specialised: biopsy and treatment planning should be coordinated by the sarcoma multidisciplinary team responsible for definitive care. Contact the clinic before travelling to confirm whether the case is suitable for review.",
     topics: [
       ["Why a growing lump should be assessed", "A lump that is enlarging, deep, painful or larger than expected should be reviewed by a clinician. Many lumps are benign, but clinical assessment determines whether imaging or referral is needed."],
       ["Imaging and biopsy planning", "MRI or other imaging may be used to define the location and extent of a suspected soft tissue tumour. Biopsy planning is important and should be coordinated with the team that may provide definitive treatment."],
@@ -596,7 +596,7 @@ const localPatientNotes: Record<string, string> = {
   "uterine-cancer-information": "Abnormal bleeding, particularly after menopause, should be assessed by a gynaecology service. For a further surgical opinion in Lahore, bring ultrasound findings, endometrial sampling or biopsy reports and any imaging. The appropriate specialist pathway depends on the confirmed diagnosis and pathology.",
   "testicular-cancer-information": "A new testicular lump should first be assessed promptly by an appropriate clinician, commonly a urology service. Bring any ultrasound report and tumour marker results to a referred consultation in Lahore. Sudden severe testicular pain is an emergency and should not wait for a clinic appointment.",
   "esophageal-cancer-information": "For suspected oesophageal cancer, bring endoscopy and biopsy reports, staging scans and any dietitian or oncology notes to the appropriate specialist team. If swallowing becomes impossible or you cannot keep fluids down, seek urgent medical care rather than waiting for a routine appointment.",
-  "sarcoma-information": "A growing or unexplained soft-tissue lump should be assessed before anyone attempts an unplanned removal or biopsy. Bring previous scan images and reports, pathology material and referral notes to the appropriate sarcoma service. A specialist team can advise on the safest diagnostic sequence.",
+  "sarcoma-information": "For a suspected or confirmed sarcoma, bring the MRI or CT images, biopsy and pathology material, previous operation notes and referral letters. The clinic must confirm in advance whether an additional surgical oncology opinion is appropriate. Sarcoma biopsy and definitive treatment should remain coordinated by the responsible specialist sarcoma multidisciplinary team; do not arrange unplanned removal of a suspicious mass.",
   "gallbladder-surgery-information": "For recurring upper abdominal pain or known gallstones, bring the ultrasound report and images, liver function tests if performed, and details of previous attacks. Fever, jaundice or severe persistent pain needs prompt medical assessment and may require emergency care rather than a routine appointment.",
   "hernia-information": "For a hernia assessment in Lahore, note when the bulge appears, whether it changes when lying down and which activities cause discomfort. Bring previous scan reports and operation notes. A painful, firm or stuck bulge with vomiting or abdominal swelling needs emergency assessment."
 };
@@ -622,7 +622,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
     "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
-    "sarcoma-information": "Sarcoma Information | Lahore Patient Guide",
+    "sarcoma-information": "Sarcoma Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
     "gallbladder-surgery-information": "Gallbladder Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "hernia-information": "Hernia Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas"
   };
@@ -651,10 +651,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services[slug];
-  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information";
+  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information" && slug !== "sarcoma-information";
   const specialistSearchCopy: Record<string, [string, string]> = {
     "surgical-oncology": ["How to choose the best surgical oncologist in Lahore", "Patients comparing surgical oncologists should look for relevant specialist training, experience with the cancer type, careful review of pathology and imaging, clear discussion of treatment alternatives, and coordination with the wider cancer team. The right specialist depends on the diagnosis and the role surgery may have in the individual treatment plan."],
-    "laparoscopic-surgery": ["How to choose the best laparoscopic surgeon in Lahore", "Ask whether a minimally invasive approach is suitable for your specific diagnosis, what alternatives are available, and how the surgeon will manage risks or the possibility of changing to an open operation. Previous surgery, anatomy and general health can affect the safest approach."]
+    "laparoscopic-surgery": ["How to choose the best laparoscopic surgeon in Lahore", "Ask whether a minimally invasive approach is suitable for your specific diagnosis, what alternatives are available, and how the surgeon will manage risks or the possibility of changing to an open operation. Previous surgery, anatomy and general health can affect the safest approach."],
+    "sarcoma-information": ["How to choose the best sarcoma surgeon in Lahore", "Sarcoma care should be planned by an experienced multidisciplinary team with the right tumour-specific surgical, oncology, radiology and pathology expertise. Ask how biopsy placement, pathology review, staging and treatment sequencing will be coordinated, and which centre will provide definitive care. A surgical oncology opinion can be one part of that pathway; it does not replace the specialist sarcoma team."]
   };
   if (!service) notFound();
 
@@ -672,7 +673,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "uterine-cancer-information": "uterine cancer patient information",
     "testicular-cancer-information": "testicular cancer patient information",
     "esophageal-cancer-information": "oesophageal cancer patient information",
-    "sarcoma-information": "sarcoma patient information",
+    "sarcoma-information": "sarcoma surgical oncology opinion",
     "laparoscopic-surgery": "advanced laparoscopic surgery consultation",
     "clinics": "clinic locations and timings"
   };
