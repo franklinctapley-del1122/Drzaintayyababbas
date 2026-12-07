@@ -549,6 +549,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 |---|---|---|---|
 | 2026-12-07 | Refined endocrine surgery consultation page title, meta description text, intro and patient preparation note | COMMITTED — NOT VERIFIED LIVE | Verify production deployment, rendered title/description, canonical, FAQ/schema, internal links and mobile layout |
 
+## 25. General surgery consultation page update — 7 December 2026
+
+| Date | Work completed | Status | Follow-up |
+|---|---|---|---|
+| 2026-12-07 | Refined the general surgery page H1/title label, SEO title, meta description text, introduction, consultation scope and patient preparation guidance. Kept procedure claims conditional and retained urgent-care warnings. | COMMITTED — NOT VERIFIED LIVE | Commit 47502f9c8fcfaba4385e2a0163e4a0671e81f53a; verify Vercel production deployment, rendered metadata, canonical, FAQ/schema, internal links and mobile layout |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
