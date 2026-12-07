@@ -594,3 +594,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 5. Complete the 32-URL crawl and record HTTP status, canonical, indexability, metadata, schema and internal links for each URL.
 6. Establish prompt-testing and competitor baselines for discovery, recommendation and citation in Lahore.
 7. Update this file with evidence and status after each verified change.
+
+## 31. Breast cancer service landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/breast-cancer-consultation` as a focused breast surgical consultation and service landing page rather than a long general patient guide.
+- Added a clear Lahore breast cancer surgeon hero, confirmed procedure scope (lumpectomy, mastectomy, breast biopsy, lymph node surgery, oncoplastic surgery and breast reconstruction), consultation purpose, records to bring, hospital-based surgery information, clinic contact details and a concise FAQ set.
+- Preserved the confirmed fact that hospital arrangements vary by case. Did not imply chemotherapy or radiotherapy are Dr. Zain's own services; the page identifies these as care provided by the relevant oncology specialists when needed.
+- Kept clinic locations and appointment availability subject to confirmation with the clinic.
+- Code commit: `5f7c11824b561225b334136264f494ad67ed9ab1`.
+- Production build and rendered-page verification remain to be checked.
