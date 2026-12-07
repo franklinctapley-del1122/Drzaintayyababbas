@@ -670,3 +670,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 
 
 - JSX placement correction and final source commit for the specialty keyword sections: `160cee80c30ecbced10653bbce6eeeb62bc0a7c9`. This correction keeps the ovarian cancer wording inside its referral-based page and restores the breast page CTA condition.
+
+
+## 37. Gallbladder surgery consultation landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/gallbladder-surgery-information` from a general educational guide into a focused Lahore gallbladder surgery consultation landing page.
+- Updated the page H1 to `Gallbladder Surgeon Consultation in Lahore`, revised the SEO title and description, and added a clear consultation lead, gallstone assessment, when to seek a surgical opinion, what the consultation covers, laparoscopic cholecystectomy and open-surgery context, urgent warning signs, records to bring, clinic contact and a focused FAQ set with FAQPage structured data.
+- Added the natural search-intent section `How to choose the best gallbladder surgeon in Lahore`. The copy explains relevant selection criteria and does not claim that Dr. Zain is objectively the best or promise a ranking.
+- Public provider listings reviewed during the update include gallbladder surgery and laparoscopic treatment for gallstones (Oladoc and Marham). The page transparently asks patients to confirm current procedure availability, hospital arrangement and individual suitability with the clinic; do not treat third-party listings as a substitute for clinic confirmation.
+- Preserved clinical caution: not all gallstones need surgery; laparoscopic and open approaches depend on the case; urgent symptoms are directed to emergency assessment.
+- Code commit: `2b84877925d3bd40fad3c245de6d112a1c66f2f6`.
+- Follow-up: verify Vercel production build is READY, then inspect live H1, title, description, canonical, FAQ schema, internal links, mobile layout and WhatsApp CTA. No ranking or indexing outcome is claimed from this content update.
