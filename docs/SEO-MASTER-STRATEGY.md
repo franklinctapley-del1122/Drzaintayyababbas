@@ -751,3 +751,16 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Updated FAQs and trusted references, including NHS patient guidance and the 2026 NCCN patient guideline.
 - Code commit: `2b3e7750c0e67dd1394761cfa7dc9f3b2fb82ac6`.
 - Follow-up: verify Vercel production build and inspect rendered title, description, canonical, H1, FAQ schema, mobile layout and patient-information wording. No ranking or indexing outcome is claimed.
+
+
+
+## 44. Uterine cancer surgery service confirmation and page conversion — 7 December 2026
+
+- User explicitly confirmed that Dr. Zain performs uterine cancer surgery and instructed that this page be handled as a service page, consistent with the ongoing specialty-page project.
+- Converted `/specialties/uterine-cancer-information` from educational-only content to a uterine cancer surgical consultation/service landing page. Removed the prior statement denying a clinic uterine cancer surgery service and excluded this slug from the educational-only rendering path.
+- Updated H1/title data, SEO title, service summary and introduction to target `Uterine Cancer Surgeon in Lahore` and surgical consultation intent. Added the natural search-intent section `How to choose the best uterine cancer surgeon in Lahore` with neutral patient-selection criteria, not an objective “best” claim.
+- Updated care context, surgical planning section, related internal link and FAQs to confirm uterine cancer surgery while explaining coordination with gynaecology/gynaecological oncology and the wider cancer team. Hospital arrangements vary by case.
+- No specific operation (for example, hysterectomy, lymph-node procedure or fertility-sparing operation) is claimed because the user confirmed the service but did not specify exact procedures personally performed. Do not add such procedure claims without confirmation.
+- Page code commit: `4aabc2c809c11aaef601dd296e7cf97663755cf8`.
+- This entry supersedes the earlier educational-only positioning in section 43.
+- Follow-up: verify Vercel production build and inspect the rendered page, metadata, canonical, CTA, FAQs/schema and mobile layout. No ranking or indexing outcome is claimed.
