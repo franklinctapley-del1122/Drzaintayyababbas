@@ -730,3 +730,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Added a consultation preparation note directing patients to bring ultrasound, tumour-marker, histopathology and staging records and to confirm hospital arrangements with the clinic.
 - Code commits: `26ca74b3a1c4bf5056348dfc0aa2d51ae218df6a` and `81369d2a29136d0cd6e29bfbdae518454120b702`.
 - Follow-up: verify Vercel production build and inspect rendered H1, title, description, canonical, FAQ schema, consultation CTA, mobile layout and internal links. Do not claim ranking or indexation without Search Console evidence.
+
+
+## 42. Testicular cancer surgeon “best” search-intent section — 7 December 2026
+
+- Updated the search-intent heading on `/specialties/testicular-cancer-information` to `How to choose the best testicular cancer surgeon in Lahore` and incorporated the exact phrase `best testicular cancer surgeon in Lahore` naturally in the explanatory copy.
+- The paragraph gives patients neutral criteria for comparing surgical experience, diagnosis and stage assessment, proposed operation, hospital facilities, risks, alternatives, follow-up and coordination with urology and oncology specialists. It explicitly avoids claiming that Dr. Zain is objectively the best or that the page establishes a universal ranking.
+- Retained the existing confirmed service positioning: Dr. Zain provides testicular cancer surgery; no specific operation is claimed, and care coordination with appropriate urology and oncology specialists remains clear.
+- Page code commit: `ae4235295ab1e524161ba8af389f19659f65eed0`.
+- Follow-up: verify the Vercel production build and inspect the rendered heading, paragraph, metadata, canonical, FAQ schema, mobile layout and CTA. No ranking or indexing outcome is claimed.
