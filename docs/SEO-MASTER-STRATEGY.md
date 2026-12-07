@@ -815,3 +815,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Existing URL slugs containing “information” were intentionally preserved to avoid unnecessary URL changes and redirects. The generic word is removed from visible page naming, not from established URL paths.
 - Code commit: `83be396938a2f1935fa2febfb90bfacb1a721ce4`.
 - Follow-up: verify the production deployment and inspect the live page title and directory labels. No indexing or ranking outcome is claimed.
+
+
+## 49. Correct visible specialty directory card labels — 7 December 2026
+
+- A fresh review of the actual `app/specialties/page.tsx` source and the user's production screenshot found that the directory cards still displayed generic “Information” labels despite the earlier naming notes.
+- Updated the directory card titles to the approved visible names: Surgical Oncology Consultation; Breast Cancer Surgery Consultation; Colorectal Cancer Consultation; Thyroid & Thyroid Cancer Surgery; General Surgery; Advanced Laparoscopic Surgery; Gastric Cancer Patient Guide; Thyroid Cancer Surgery Consultation; Ovarian Cancer Surgical Oncology Opinion; Uterine Cancer Surgery Consultation; Testicular Cancer Surgery Consultation; Oesophageal Cancer Surgical Oncology Opinion; Sarcoma Surgical Oncology Opinion; Gallbladder Surgery Consultation; and Hernia Surgery Consultation.
+- Preserved all existing page URLs/slugs. No clinical service or procedure claims were added by this label-only correction.
+- Code commit: `b3494800dbdc3a19b74c6893565e413bb47e2f2c`.
+- Verify the corresponding Vercel production deployment is READY and inspect the rendered directory before describing the update as visible to site visitors. No Google indexing or ranking outcome is claimed.
