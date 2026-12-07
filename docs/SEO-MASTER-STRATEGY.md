@@ -561,6 +561,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 |---|---|---|---|
 | 2026-12-07 | Improved page summary, opening paragraph, consultation context and SEO title for advanced laparoscopic surgery intent in Lahore. Clarified fellowship training and maintained patient-specific suitability, open-surgery alternative and safety caveats. Existing procedure examples, trusted sources, FAQs and related links retained. | COMMITTED — NOT VERIFIED LIVE | Commit 2566ecb85aa28f30c73ef8b0915b378864dd7485; verify production deployment, rendered H1/title, metadata, canonical, FAQ/schema, internal links and mobile layout |
 
+## 27. Gastric / stomach cancer information page update — 7 December 2026
+
+| Date | Work completed | Status | Follow-up |
+|---|---|---|---|
+| 2026-12-07 | Refined the stomach cancer information page summary, opening paragraph, educational scope, investigation/staging/surgery guidance and record-preparation content for Lahore patient intent. Updated the SEO title to “Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas”. Preserved the distinction between an educational condition guide and a confirmed clinic service; no unverified stomach cancer procedure or service claim was added. | COMMITTED — NOT VERIFIED LIVE | Code commit 3b1a87d0e22c684cc9bc49f2fb5644477a4409cb; verify production deployment and inspect rendered title, description, H1, canonical, FAQ/schema, internal links and mobile layout. |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
