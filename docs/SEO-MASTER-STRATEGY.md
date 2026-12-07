@@ -692,3 +692,17 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Existing patient guidance on imaging, biopsy planning, pathology and avoiding unplanned excision is retained.
 - Code commit: `59e6835b47f1c3a417c5162eec9d6754ce19c2e1`.
 - Follow-up: verify the Vercel build is READY and inspect the live page, metadata, canonical, WhatsApp CTA, FAQ schema and responsive layout. Do not claim indexing or rankings without Search Console evidence.
+
+
+## 39. Oesophageal cancer surgical oncology opinion page — 7 December 2026
+
+- Refocused `/specialties/esophageal-cancer-information` from a general patient guide into a referral-based page for patients in Lahore who want to ask whether an additional surgical oncology opinion is appropriate.
+- Page title and metadata now target `Oesophageal Cancer Surgical Oncology Opinion in Lahore`; the page explains that this is not a dedicated oesophageal cancer surgery service or a complete treatment programme.
+- The consultation CTA asks patients to contact the clinic first with the referral question and available reports to confirm suitability. The generic clinic sidebar provides the WhatsApp contact and clinic locations.
+- Clinical scope guardrail: Dr. Zain's surgical oncology fellowship is documented, but personal oesophageal cancer surgery experience or a dedicated upper-GI/thoracic cancer surgery service has not been confirmed. Do not advertise oesophagectomy or claim that he independently manages the full oesophageal cancer pathway.
+- Definitive assessment and treatment should remain coordinated by an experienced upper gastrointestinal or thoracic cancer team. The page explains the roles of endoscopy and biopsy, staging, and multidisciplinary treatment without implying that every patient needs surgery.
+- Added practical preparation guidance for endoscopy and histopathology reports, staging scan reports and images, referral letters, previous treatment records and nutrition/swallowing assessments. Urgent inability to swallow liquids or saliva and breathing difficulty are directed to urgent medical care.
+- Added a neutral keyword section: `Choosing an oesophageal cancer surgical opinion in Lahore`; it focuses on appropriate specialist-team coordination rather than claiming Dr. Zain is the best oesophageal cancer surgeon.
+- Medical reference links used in the page: National Cancer Institute treatment overview (https://www.cancer.gov/types/esophageal/treatment), American Cancer Society treatment guidance (https://www.cancer.org/cancer/types/esophagus-cancer/treating.html), and NCCN patient guideline (https://www.nccn.org/patients/guidelines/content/PDF/esophageal-patient.pdf).
+- Code commit: `1cd7d338ba25e3a222e27a71667709d6f7e68959`.
+- Follow-up: verify the Vercel production build is READY, then inspect the live page's H1, title, description, canonical, FAQ schema, internal links, mobile layout and WhatsApp CTA. Do not claim ranking or indexation without Google Search Console evidence.
