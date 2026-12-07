@@ -618,7 +618,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
     "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
-    "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
+    "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Information | Lahore Patient Guide",
     "testicular-cancer-information": "Testicular Cancer Information | Lahore Guide",
     "esophageal-cancer-information": "Oesophageal Cancer Information | Lahore Guide",
@@ -672,6 +672,82 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "laparoscopic-surgery": "advanced laparoscopic surgery consultation",
     "clinics": "clinic locations and timings"
   };
+
+  if (slug === "ovarian-cancer-information") {
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Surgical oncology consultation · Lahore"
+            title="Ovarian Cancer Surgical Oncology Consultation in Lahore"
+            lead="If a gynaecologist or gynaecological oncologist has recommended an additional surgical oncology opinion, Dr. Zain Tayyab Abbas can review the referral question and available reports. Contact the clinic first to confirm that the requested opinion is appropriate for his practice."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">CONSULTATION INFORMATION <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">When to request a surgical oncology opinion</h2>
+                <p>Suspected ovarian cancer should first be assessed by a gynaecologist or gynaecological oncology team. If your treating specialist wants an additional opinion on a specific surgical question, the clinic can review the referral details and confirm whether an appointment with Dr. Zain Tayyab Abbas is suitable.</p>
+
+                <h2 className="specialty-section-title">What to bring to the consultation</h2>
+                <ul>
+                  <li>Referral letter and the specific question from your treating specialist</li>
+                  <li>Pelvic ultrasound, CT or MRI reports and available images</li>
+                  <li>Blood test and tumour-marker results, if requested by your treating team</li>
+                  <li>Histopathology and previous operation reports, if available</li>
+                  <li>Current medicines and a brief medical history</li>
+                </ul>
+
+                <h2 className="specialty-section-title">What happens next?</h2>
+                <p>The consultation focuses on the referral question, existing investigations and whether a further surgical opinion within the doctor's documented practice is appropriate. Your gynaecologist or gynaecological oncologist remains responsible for coordinating ovarian cancer assessment and treatment planning.</p>
+
+                <h2 className="specialty-section-title">Request an appointment in Lahore</h2>
+                <p>Before travelling, send the referral letter and available reports to the clinic so the team can confirm suitability, appointment availability and the correct location.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to check referral suitability ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
+                <p className="small-note">This is a referral-based surgical oncology opinion, not a dedicated gynaecology or ovarian cancer treatment service. Suspected ovarian cancer requires assessment by the appropriate gynaecology or gynaecological oncology team. In an emergency, seek urgent medical care.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">REFERRAL-BASED CONSULTATION</span>
+                <h3>Check suitability before booking</h3>
+                <p>Send the referral letter and investigation reports to confirm whether this surgical oncology opinion is appropriate.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, Johar Town, Lahore</p>
+                <p>Tayyab Medical &amp; Dental Complex, Valencia Town, Lahore</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            "mainEntity":service.faqs.slice(4).map(([question,answer])=>({
+              "@type":"Question",
+              "name":question,
+              "acceptedAnswer":{"@type":"Answer","text":answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Ovarian cancer surgical oncology consultation</h2>
+              <div className="faq-list">
+                {service.faqs.slice(4).map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
 
   return (
     <Shell>
@@ -754,10 +830,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <p className="small-note">This page provides general patient information and does not replace an individual medical assessment, diagnosis or treatment. Not every condition described is a dedicated clinic service, and a procedure may not be suitable for every patient. In an emergency, seek urgent medical care.</p>
             </article>
             <aside className="contact-aside specialty-appointment-card">
-              <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : slug === "ovarian-cancer-information" ? "REFERRAL-BASED CONSULTATION" : "APPOINTMENTS"}</span>
-              <h3>{educationalOnly ? "Finding the right specialist" : slug === "ovarian-cancer-information" ? "Check referral suitability" : "Arrange a consultation"}</h3>
-              <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : slug === "ovarian-cancer-information" ? "A gynaecologist or gynaecological oncologist should lead the assessment. If your treating team has requested an additional surgical oncology opinion, WhatsApp the clinic first to confirm whether the referral is within the consultation scope." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
-              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">{slug === "ovarian-cancer-information" ? "Check referral suitability on WhatsApp ↗" : "WhatsApp +92 370 5978093 ↗"}</a>}
+              <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
+              <h3>{educationalOnly ? "Finding the right specialist" : "Arrange a consultation"}</h3>
+              <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
+              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>}
               <hr />
               <strong>Clinic locations</strong>
               <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
