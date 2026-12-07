@@ -573,6 +573,12 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 |---|---|---|---|
 | 2026-12-07 | Refined the thyroid patient guide summary, opening paragraph, educational scope and section headings for Lahore search intent. Clarified that most nodules are benign and that ultrasound, FNA, pathology and clinical assessment inform decisions; preserved existing patient-preparation guidance, FAQs, trusted references and related endocrine/surgical oncology links. Updated SEO title to “Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas”. No unverified clinic service or procedure claim added. | COMMITTED — NOT VERIFIED LIVE | Code commit 4ba3c46e95b9c1199d727e01125b2118ee852bca; verify production deployment and inspect rendered title, description, H1, canonical, FAQ/schema, internal links and mobile layout. |
 
+## 29. Ovarian cancer surgical oncology opinion page update — 7 December 2026
+
+| Date | Work completed | Status | Follow-up |
+|---|---|---|---|
+| 2026-12-07 | Repositioned the ovarian cancer page toward Lahore referral-based surgical oncology consultation intent. Updated the page title, summary, opening copy, consultation context, investigation/pathology sections, FAQ and metadata title. Converted the sidebar CTA to a referral-suitability WhatsApp action. Preserved the clinical boundary that suspected ovarian cancer must first be assessed through gynaecology/gynaecological oncology; the page does not claim a dedicated ovarian cancer or gynaecology treatment service. | COMMITTED — NOT VERIFIED LIVE | Verify Vercel production build and rendered metadata/content, canonical, FAQ/schema, internal links and mobile CTA. Clinic must confirm referral suitability for individual cases before appointment. |
+
 ## Updated immediate execution order
 
 1. Verify the deployed live homepage and representative pages; inspect canonical, robots, sitemap and Physician JSON-LD.
