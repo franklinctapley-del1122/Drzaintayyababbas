@@ -748,6 +748,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
 
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best breast cancer surgeon in Lahore</h2>
+              <p>A suitable breast cancer surgeon should review the examination, breast imaging and pathology together, explain breast-conserving surgery and mastectomy when relevant, and discuss lymph node procedures or reconstruction only where appropriate. Ask about hospital arrangements and how the surgical plan fits with oncology care. No single online ranking can determine the right surgeon for every patient.</p>
+            </div>
+          </section>
+
           <CTA />
 
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
@@ -859,6 +866,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </aside>
             </div>
           </section>
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best hernia surgeon in Lahore</h2>
+              <p>When comparing hernia surgeons, ask about experience assessing your particular hernia type, whether monitoring or repair is appropriate, the reasons for recommending open or laparoscopic repair, mesh-related considerations, hospital arrangements and follow-up. The best choice is the surgeon who can assess your individual case and explain the options clearly; this page does not claim a universal ranking.</p>
+            </div>
+          </section>
+
           <CTA />
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
             "@context":"https://schema.org",
@@ -966,6 +980,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
 
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best thyroid surgeon in Lahore</h2>
+              <p>For a thyroid surgery opinion, look for a surgeon who reviews ultrasound findings, thyroid function tests and biopsy or cytology results together, explains whether monitoring or surgery is appropriate, and discusses the benefits and risks of the proposed operation. A thyroid nodule does not automatically require surgery.</p>
+            </div>
+          </section>
+
           <CTA />
 
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
@@ -1064,6 +1085,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
 
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best general surgeon in Lahore</h2>
+              <p>When choosing a general surgeon, consider whether the surgeon regularly assesses the type of problem you have, reviews relevant investigations, explains non-surgical and surgical options, and is clear about the hospital and follow-up arrangements if an operation is advised. The right choice depends on the condition and your individual needs.</p>
+            </div>
+          </section>
+
           <CTA />
 
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
@@ -1158,6 +1186,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore</p>
                 <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
               </aside>
+            </div>
+          </section>
+
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best colorectal cancer surgeon in Lahore</h2>
+              <p>When comparing surgeons for a colorectal cancer opinion, consider relevant surgical oncology training, review of colonoscopy and pathology findings, interpretation of staging scans, and access to a multidisciplinary treatment plan. The appropriate specialist and treatment sequence depend on the tumour site, stage and individual clinical needs.</p>
             </div>
           </section>
 
@@ -1361,7 +1396,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
 
-        {slug === "breast-cancer-consultation" && <CTA />}
+        {slug === "breast-cancer-consultation" && <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">Choosing a surgical oncology opinion for ovarian cancer in Lahore</h2>
+              <p>Ovarian cancer assessment and treatment should be led by a gynaecologist or gynaecological oncologist. If the treating team requests an additional surgical oncology opinion, confirm that the referral question is within the surgeon's scope and bring the pathology and imaging records. This consultation does not replace specialist gynaecological oncology care.</p>
+            </div>
+          </section>
+
+          <CTA />}
 
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
           "@context":"https://schema.org",
@@ -1372,6 +1414,15 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             "acceptedAnswer":{"@type":"Answer","text":answer}
           }))
         })}} />
+        {!educationalOnly && slug !== "ovarian-cancer-information" && (
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">Choosing the right specialist in Lahore</h2>
+              <p>Patients searching for the best specialist in Lahore should consider relevant qualifications, experience with the specific diagnosis, careful review of reports, clear explanation of treatment alternatives, and appropriate hospital and follow-up arrangements. The most suitable surgeon depends on the individual condition and clinical assessment.</p>
+            </div>
+          </section>
+        )}
+
         <section className="section faq-section specialty-faq-section">
           <div className="container">
             <div className="eyebrow">Frequently asked questions</div>
