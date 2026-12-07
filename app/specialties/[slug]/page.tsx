@@ -1278,6 +1278,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
 
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">Choosing a surgical oncology opinion for ovarian cancer in Lahore</h2>
+              <p>Ovarian cancer assessment and treatment should be led by a gynaecologist or gynaecological oncologist. If the treating team requests an additional surgical oncology opinion, confirm that the referral question is within the surgeon's scope and bring the pathology and imaging records. This consultation does not replace specialist gynaecological oncology care.</p>
+            </div>
+          </section>
+
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
             "@context":"https://schema.org",
             "@type":"FAQPage",
@@ -1400,14 +1407,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
 
-        {slug === "breast-cancer-consultation" && <section className="section specialty-detail-section">
-            <div className="container prose specialty-article">
-              <h2 className="specialty-section-title">Choosing a surgical oncology opinion for ovarian cancer in Lahore</h2>
-              <p>Ovarian cancer assessment and treatment should be led by a gynaecologist or gynaecological oncologist. If the treating team requests an additional surgical oncology opinion, confirm that the referral question is within the surgeon's scope and bring the pathology and imaging records. This consultation does not replace specialist gynaecological oncology care.</p>
-            </div>
-          </section>
-
-          <CTA />}
+        {slug === "breast-cancer-consultation" && <CTA />}
 
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
           "@context":"https://schema.org",
