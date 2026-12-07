@@ -701,6 +701,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <h2 className="specialty-section-title">Breast cancer consultation and surgical planning</h2>
                 <p>The consultation brings together your symptoms, examination findings, breast imaging and biopsy or histopathology results. If cancer has been diagnosed, the surgeon reviews the pathology and available treatment records to discuss whether an operation may be appropriate and how it fits into the wider cancer care plan. A breast lump does not automatically mean cancer, and not every patient needs surgery.</p>
 
+                <h2 className="specialty-section-title">When to seek a breast assessment</h2>
+                <p>Arrange a clinical assessment if you notice a new breast lump or thickening, a change in breast size or shape, nipple inversion or unusual discharge, persistent skin changes such as dimpling or redness, or a new lump in the armpit. Breast pain can have many causes and does not by itself mean cancer, but persistent or concerning changes should be checked. Assessment may include examination and appropriate imaging or biopsy depending on the findings.</p>
+
                 <h2 className="specialty-section-title">Breast procedures performed</h2>
                 <p>Dr. Zain's confirmed breast procedure scope includes the following procedures. The suitable option depends on the diagnosis, tumour features, stage, general health and the overall treatment plan.</p>
                 <ul>
