@@ -667,3 +667,6 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - SERP spot-check: Oladoc currently has a dedicated “Best Hernia Surgeons in Lahore” directory page and a broad “Best General Surgeons in Lahore” directory page. This indicates strong directory competition for the broad “best” phrasing; the clinic page should differentiate with accurate doctor credentials, specific consultation scope, local clinic details and useful patient guidance. Search results do not establish that the page will rank or that any individual is objectively the best.
 - Code commits: `06955973fce90bc2623c7f0ef07d6762f1d39c1f` and `2d493d84c6f2d10552822041e8bcde949245f157`.
 - Follow-up: confirm Vercel build success and inspect each rendered page for placement, metadata, FAQ schema, canonical URL, mobile layout and no duplicate keyword sections. Monitor impressions and queries in Search Console after indexing; do not promise ranking outcomes.
+
+
+- JSX placement correction and final source commit for the specialty keyword sections: `160cee80c30ecbced10653bbce6eeeb62bc0a7c9`. This correction keeps the ovarian cancer wording inside its referral-based page and restores the breast page CTA condition.
