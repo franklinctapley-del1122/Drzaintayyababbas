@@ -739,3 +739,15 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Retained the existing confirmed service positioning: Dr. Zain provides testicular cancer surgery; no specific operation is claimed, and care coordination with appropriate urology and oncology specialists remains clear.
 - Page code commit: `ae4235295ab1e524161ba8af389f19659f65eed0`.
 - Follow-up: verify the Vercel production build and inspect the rendered heading, paragraph, metadata, canonical, FAQ schema, mobile layout and CTA. No ranking or indexing outcome is claimed.
+
+
+## 43. Uterine and endometrial cancer patient guide refinement — 7 December 2026
+
+- Refined `/specialties/uterine-cancer-information` as a Lahore-focused educational patient guide, not a clinic service or uterine cancer surgery landing page.
+- Updated the SEO title to `Uterine & Endometrial Cancer Symptoms, Diagnosis and Care in Lahore | Patient Guide` and revised the page summary and opening copy around uterine/endometrial cancer information.
+- Expanded practical patient guidance on symptoms (especially postmenopausal bleeding), transvaginal ultrasound, hysteroscopy, endometrial biopsy, pathology, staging, treatment pathways, multidisciplinary gynaecology/gynaecological oncology care, fertility and follow-up.
+- Clarified that uterine sarcoma is a different, less common disease and that ultrasound alone does not establish the diagnosis.
+- Preserved the clinical boundary: no personal uterine cancer surgery or gynaecological oncology service has been confirmed for Dr. Zain. The page remains educational-only and directs patients to the appropriate gynaecology/gynaecological oncology team. Do not add a “best uterine cancer surgeon” claim or service CTA unless the doctor’s exact role is confirmed.
+- Updated FAQs and trusted references, including NHS patient guidance and the 2026 NCCN patient guideline.
+- Code commit: `2b3e7750c0e67dd1394761cfa7dc9f3b2fb82ac6`.
+- Follow-up: verify Vercel production build and inspect rendered title, description, canonical, H1, FAQ schema, mobile layout and patient-information wording. No ranking or indexing outcome is claimed.
