@@ -627,3 +627,14 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Preserved the clinic contact and location details already used on the site; patients are instructed to confirm availability and timings before travelling.
 - Code commit: `9731c984462ae9b829774355ecd8bc046c3546bd`.
 - Follow-up: verify the Vercel production build is READY, then inspect the live H1, title, description, canonical, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed from this content update.
+
+
+## 34. Endocrine surgery / thyroid surgery landing-page restructure — 7 December 2026
+
+- Rebuilt `/specialties/endocrine-surgery` as a focused individual-doctor service landing page targeting “Endocrine Surgeon in Lahore”.
+- Refocused the confirmed service scope on thyroid surgery and thyroid cancer surgery. The page covers thyroid nodules, goitre, suspicious biopsy findings and confirmed thyroid cancer as reasons for assessment, without claiming that every patient needs an operation.
+- Removed parathyroid surgery as a promoted service because it was not confirmed as part of Dr. Zain's personally offered procedure scope. Parathyroid content is not presented as a bookable service.
+- Added focused sections for thyroid consultation, thyroid cancer surgical planning, what the consultation covers, records to bring, prompt-assessment guidance, appointment CTA, clinic locations and seven relevant FAQs with FAQPage structured data.
+- Updated SEO title to `Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas` and revised the meta description.
+- Code commit: `c2824bd5ebde7dfd99e530a21049048cb6ba4156`.
+- Follow-up: verify Vercel production build is READY and inspect the live page's title, description, canonical, H1, FAQ schema, mobile layout and internal links. No ranking or indexing outcome is claimed from this content update.
