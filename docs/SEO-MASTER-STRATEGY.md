@@ -603,3 +603,6 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - Kept clinic locations and appointment availability subject to confirmation with the clinic.
 - Code commit: `5f7c11824b561225b334136264f494ad67ed9ab1`.
 - Production build and rendered-page verification remain to be checked.
+
+- Follow-up refinement after reviewing a second breast-surgeon reference: added a short "When to seek a breast assessment" section covering a new lump/thickening, breast or nipple changes, skin changes and armpit lump. Kept it concise and clinically cautious; did not add broad causes/risk-factor copy or duplicate procedure lists.
+- Follow-up code commit: `f3edd6ec02ef71adf3eac897a05b223b8cac0369`.
