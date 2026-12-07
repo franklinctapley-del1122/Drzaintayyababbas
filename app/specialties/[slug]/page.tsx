@@ -275,7 +275,7 @@ const services: Record<string, Service> = {
   },
 
   "gastric-cancer-information": {
-    title: "Gastric Cancer Information",
+    title: "Gastric Cancer Patient Guide",
     short: "Stomach cancer patient guide for Lahore: understand endoscopy, biopsy, staging and treatment discussions with a specialist.",
     intro: "Gastric cancer, also called stomach cancer, begins in the lining of the stomach. For patients in Lahore, assessment usually brings together upper GI endoscopy, biopsy, imaging and general health before the treating team discusses an individual care plan.",
     context: "This Lahore-focused patient guide explains stomach (gastric) cancer symptoms, investigations and treatment discussions, including the roles of upper GI endoscopy, biopsy, staging tests and specialist review. It is educational information, not a dedicated stomach cancer treatment-service listing. A suspected or confirmed diagnosis should be assessed through the appropriate gastroenterology, oncology and imaging pathway. Surgery is not required or suitable for every patient, and this page does not promise that a particular procedure is available at either clinic.",
