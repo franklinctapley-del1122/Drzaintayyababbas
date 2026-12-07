@@ -789,3 +789,6 @@ Library search for Dr Zain website SEO/SOP/content and local medical SEO materia
 - External SERP review found Dr. Zain listed among thyroid surgeons on local medical directories and a Lahore thyroid-surgeon results page, supporting the local thyroid-surgeon positioning; these listings are not proof of rankings or a substitute for first-party clinical confirmation.
 - Code commit: `ccecc3ffcf1b638571ab75b32e47f1393370997f`.
 - Follow-up: verify Vercel production deployment is READY and inspect live title, description, canonical, H1, CTA, FAQ schema and mobile rendering. No Google indexing or ranking outcome is claimed.
+
+
+- Follow-up FAQ refinement: added a direct, scope-accurate FAQ confirming that Dr. Zain provides thyroid surgery and thyroid cancer surgery, while clarifying that the operation depends on diagnosis and individual assessment. Latest page code commit: `16bb43c15f683c5d5bbf20d2c7d355b9f887fd4f`.
