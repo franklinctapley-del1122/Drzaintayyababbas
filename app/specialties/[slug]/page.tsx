@@ -305,10 +305,10 @@ const services: Record<string, Service> = {
     ]
   },
   "thyroid-cancer-information": {
-    title: "Thyroid Cancer Information",
-    short: "Thyroid cancer and thyroid nodule patient guide for Lahore: understand ultrasound, FNA biopsy, diagnosis, treatment options and follow-up.",
-    intro: "A thyroid nodule is a lump within the thyroid gland. Most thyroid nodules are benign, but some need further assessment to check for cancer. For patients in Lahore, evaluation may include a medical history, neck examination, thyroid ultrasound and, when indicated, fine needle aspiration (FNA). The next step depends on the combined findings rather than any single test. This guide explains the usual assessment pathway and questions to discuss with the treating team.",
-    context: "This Lahore-focused patient guide explains thyroid nodule assessment and thyroid cancer investigations, including neck examination, ultrasound, thyroid blood tests and fine needle aspiration (FNA). Many thyroid nodules are not cancerous, and management may involve monitoring, further tests or specialist referral rather than surgery. This is educational information, not a claim that every thyroid condition is a dedicated clinic service. Individual decisions depend on the ultrasound pattern, pathology where available and clinical assessment.",
+    title: "Thyroid Cancer Surgery Consultation",
+    short: "Thyroid cancer surgery consultation in Lahore with Dr. Zain Tayyab Abbas for review of ultrasound, biopsy, pathology and staging findings and discussion of an appropriate surgical plan.",
+    intro: "Dr. Zain Tayyab Abbas provides thyroid surgery and thyroid cancer surgery in Lahore. Patients with a confirmed thyroid cancer diagnosis or a thyroid nodule requiring a surgical opinion can arrange a consultation to review ultrasound findings, fine needle aspiration or biopsy results, pathology and relevant neck imaging. The recommended operation and its extent depend on the cancer type, tumour features, lymph-node findings, overall health and the wider specialist treatment plan.",
+    context: "A thyroid nodule does not automatically mean cancer, and not every nodule needs an operation. For patients with confirmed thyroid cancer or findings that warrant a surgical opinion, Dr. Zain reviews the available investigations and discusses whether surgery is appropriate. Thyroid cancer care may require coordination with endocrinology, pathology, radiology, nuclear medicine or oncology specialists depending on the diagnosis. Hospital arrangements vary by case; contact the clinic to confirm the consultation and proposed treatment pathway.",
     topics: [
       ["Thyroid nodules: assessment and symptoms", "Thyroid nodules are common and may be discovered during a neck examination or incidentally on imaging. Many do not cause symptoms and are not cancer. A clinician considers the nodule's size, growth, consistency, symptoms, medical history and ultrasound appearance to decide whether monitoring or further investigation is appropriate."],
       ["Thyroid ultrasound and cancer risk assessment", "Ultrasound describes a nodule's size, composition, margins, shape and internal features, as well as surrounding thyroid tissue and neck lymph nodes. These details help estimate whether a nodule needs needle sampling or follow-up. Ultrasound cannot confirm cancer on its own; findings should be interpreted with the clinical history and relevant guidance."],
@@ -607,7 +607,7 @@ const localPatientNotes: Record<string, string> = {
   "general-surgery": "For a general surgery consultation in Lahore, bring a brief timeline of your symptoms, current medicines and allergies, relevant blood tests, ultrasound or CT reports and the original scan images if available. Bring previous operation notes or discharge summaries when relevant. Sudden severe or rapidly worsening abdominal pain, collapse, persistent vomiting, significant bleeding or a painful stuck hernia needs urgent medical assessment rather than a routine clinic appointment.",
   "laparoscopic-surgery": "If you are seeking an opinion about keyhole surgery in Lahore, bring the diagnosis, previous operation notes and relevant imaging. Laparoscopy is suitable for selected conditions and patients; the safest approach may be open surgery or a change of plan during an operation.",
   "gastric-cancer-information": "For suspected or confirmed stomach cancer, a Lahore-based surgical opinion should be coordinated with the appropriate gastroenterology, oncology and imaging teams. Bring the endoscopy and biopsy reports, staging scans and treatment recommendations; this educational page does not mean every stomach cancer case is suitable for surgery at these clinics.",
-  "thyroid-cancer-information": "For a thyroid nodule or thyroid cancer opinion in Lahore, bring the ultrasound report and images, cytology or biopsy report, thyroid blood tests and any previous neck operation details. The need for surgery depends on the complete assessment, not on the presence of a nodule alone.",
+  "thyroid-cancer-information": "For a thyroid cancer surgery consultation in Lahore, bring the ultrasound report and images, FNA or biopsy and cytology/pathology reports, thyroid blood tests, neck imaging and any previous thyroid or neck operation notes. A nodule alone does not mean surgery is required; the decision depends on the full diagnosis and clinical assessment.",
   "ovarian-cancer-information": "A suspected ovarian cancer needs assessment by the appropriate gynaecology or gynaecological oncology team. If a surgical oncology opinion is requested in Lahore, bring pelvic ultrasound or CT/MRI reports, blood test results and any pathology. This page is educational and is not a substitute for specialist referral.",
   "uterine-cancer-information": "Abnormal bleeding, particularly after menopause, should be assessed by a gynaecology service. For a further surgical opinion in Lahore, bring ultrasound findings, endometrial sampling or biopsy reports and any imaging. The appropriate specialist pathway depends on the confirmed diagnosis and pathology.",
   "testicular-cancer-information": "For a testicular cancer surgery consultation in Lahore, bring your ultrasound, tumour-marker results, histopathology and staging scans if available. Contact the clinic before travelling to confirm appointment availability, the proposed hospital arrangement and which specialist reports are needed. Sudden severe testicular pain needs immediate emergency assessment.",
@@ -633,8 +633,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "general-surgery": "General Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Stomach Cancer Information in Lahore | Dr. Zain Tayyab Abbas",
-    "thyroid-cancer-information": "Thyroid Cancer & Nodule Assessment in Lahore | Dr. Zain Tayyab Abbas",
+    "thyroid-cancer-information": "Thyroid Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "ovarian-cancer-information": "Ovarian Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
+    "thyroid-cancer-information": "Thyroid Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "uterine-cancer-information": "Uterine Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "testicular-cancer-information": "Testicular Cancer Surgeon in Lahore | Surgery Consultation | Dr. Zain Tayyab Abbas",
     "esophageal-cancer-information": "Oesophageal Cancer Surgical Oncology Opinion in Lahore | Dr. Zain Tayyab Abbas",
@@ -667,7 +668,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services[slug];
-  const educationalOnly = slug.endsWith("-information") && slug !== "ovarian-cancer-information" && slug !== "sarcoma-information" && slug !== "esophageal-cancer-information" && slug !== "testicular-cancer-information" && slug !== "uterine-cancer-information";
+  const educationalOnly = slug.endsWith("-information") && slug !== "thyroid-cancer-information" && slug !== "ovarian-cancer-information" && slug !== "sarcoma-information" && slug !== "esophageal-cancer-information" && slug !== "testicular-cancer-information" && slug !== "uterine-cancer-information";
   const specialistSearchCopy: Record<string, [string, string]> = {
     "surgical-oncology": ["How to choose the best surgical oncologist in Lahore", "Patients comparing surgical oncologists should look for relevant specialist training, experience with the cancer type, careful review of pathology and imaging, clear discussion of treatment alternatives, and coordination with the wider cancer team. The right specialist depends on the diagnosis and the role surgery may have in the individual treatment plan."],
     "laparoscopic-surgery": ["How to choose the best laparoscopic surgeon in Lahore", "Ask whether a minimally invasive approach is suitable for your specific diagnosis, what alternatives are available, and how the surgeon will manage risks or the possibility of changing to an open operation. Previous surgery, anatomy and general health can affect the safest approach."],
@@ -686,7 +687,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "general-surgery": "general surgery consultation",
     "gallbladder-surgery-information": "gallbladder surgery consultation",
     "hernia-information": "hernia assessment and repair information",
-    "thyroid-cancer-information": "thyroid cancer patient information",
+    "thyroid-cancer-information": "thyroid cancer surgery consultation",
     "gastric-cancer-information": "stomach cancer patient information",
     "ovarian-cancer-information": "ovarian cancer surgical oncology opinion",
     "uterine-cancer-information": "uterine cancer patient information",
@@ -1342,6 +1343,106 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2>Colorectal cancer surgeon consultation in Lahore</h2>
               <div className="faq-list">
                 {colorectalFaqs.map(([question,answer]) => (
+                  <details key={question}>
+                    <summary>{question}<span>＋</span></summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        </main>
+      </Shell>
+    );
+  }
+
+  if (slug === "thyroid-cancer-information") {
+    return (
+      <Shell>
+        <main>
+          <PageHero
+            eyebrow="Thyroid cancer surgery · Lahore"
+            title="Thyroid Cancer Surgeon in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides thyroid surgery and thyroid cancer surgery in Lahore. Consultation includes review of ultrasound, biopsy or cytology, pathology and relevant neck imaging to discuss whether an operation is appropriate and what the surgical plan may involve."
+          />
+          <section className="section specialty-detail-section">
+            <div className="container content-grid specialty-detail-grid">
+              <article className="prose specialty-article">
+                <div className="specialty-article-kicker">THYROID SURGERY SERVICES <span>·</span> LAHORE</div>
+                <h2 className="specialty-section-title">Thyroid cancer consultation and surgical planning</h2>
+                <p>The consultation reviews the diagnosis, thyroid ultrasound, fine needle aspiration (FNA) or biopsy findings, pathology and any neck imaging. If cancer is confirmed, the surgeon discusses whether an operation is appropriate and how the proposed surgery fits into the wider treatment plan. The type and extent of surgery depend on the cancer type, tumour features, lymph-node findings and individual clinical circumstances.</p>
+
+                <h2 className="specialty-section-title">When to seek a thyroid surgical opinion</h2>
+                <p>A surgical opinion may be appropriate after a thyroid cancer diagnosis, a suspicious or indeterminate biopsy result, a thyroid nodule with concerning clinical or imaging features, or symptoms caused by pressure in the neck. Many thyroid nodules are benign, and not every nodule requires surgery. The decision should follow a review of the complete clinical findings.</p>
+
+                <h2 className="specialty-section-title">Investigations reviewed before surgery</h2>
+                <ul>
+                  <li>Thyroid ultrasound findings and original images</li>
+                  <li>Fine needle aspiration (FNA), cytology or biopsy reports</li>
+                  <li>Pathology findings and any additional test results, if available</li>
+                  <li>Neck imaging and lymph-node assessment, where performed</li>
+                  <li>Thyroid function tests and relevant medical history</li>
+                </ul>
+                <p>Ultrasound and blood tests help inform assessment but do not independently establish every thyroid cancer diagnosis. The treating team interprets them alongside cytology, pathology and the clinical examination.</p>
+
+                <h2 className="specialty-section-title">Thyroid cancer surgery in a hospital setting</h2>
+                <p>Thyroid operations are arranged in an appropriate hospital, not in the outpatient consultation room. The recommended procedure and its extent depend on the diagnosis and clinical findings. Dr. Zain's hospital arrangement varies according to the case and clinical requirements. Before proceeding, confirm the proposed hospital, admission arrangements, expected recovery and follow-up plan with the treating team.</p>
+
+                <h2 className="specialty-section-title">Coordinating thyroid cancer treatment</h2>
+                <p>Some patients need input from endocrinology, pathology, radiology, nuclear medicine or oncology specialists. The need for additional treatment and follow-up depends on the cancer type, stage and operation findings. The surgical plan should be coordinated with the relevant specialists where required.</p>
+
+                <h2 className="specialty-section-title">What to bring to your consultation</h2>
+                <ul>
+                  <li>Thyroid ultrasound report and original images</li>
+                  <li>FNA, cytology, biopsy and histopathology reports</li>
+                  <li>CT or other neck imaging reports and images, if performed</li>
+                  <li>Thyroid function test results and previous specialist letters</li>
+                  <li>Previous thyroid or neck operation notes, if applicable</li>
+                  <li>Current medicines, allergies and relevant medical history</li>
+                </ul>
+
+                <h2 className="specialty-section-title">Request a thyroid cancer surgery consultation in Lahore</h2>
+                <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you already have a biopsy or cancer diagnosis, share the relevant reports with the clinic when enquiring.</p>
+                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/endocrine-surgery">Thyroid and endocrine surgery</Link></p>
+                <p className="small-note">A thyroid nodule does not automatically mean cancer or require surgery. The appropriate plan depends on clinical examination, imaging and pathology. Seek urgent medical care for breathing difficulty or rapidly worsening neck swelling.</p>
+              </article>
+              <aside className="contact-aside specialty-appointment-card">
+                <span className="clinic-index">THYROID SURGERY APPOINTMENTS</span>
+                <h3>Arrange a thyroid surgery consultation</h3>
+                <p>Contact the clinic to confirm the current schedule, appointment availability and the appropriate clinic location. Have your ultrasound and biopsy or pathology reports available.</p>
+                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <hr />
+                <strong>Clinic locations</strong>
+                <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
+                <p>Tayyab Medical &amp; Dental Complex, Plot 153, Valencia Main Boulevard, Block A 2, Valencia Town, Lahore, Pakistan</p>
+                <Link className="under-link" href="/clinics">View clinic timings ↗</Link>
+              </aside>
+            </div>
+          </section>
+
+          <section className="section specialty-detail-section">
+            <div className="container prose specialty-article">
+              <h2 className="specialty-section-title">How to choose the best thyroid cancer surgeon in Lahore</h2>
+              <p>When comparing thyroid cancer surgeons, consider relevant thyroid surgery experience, careful review of ultrasound and pathology, explanation of the proposed operation and its alternatives, discussion of risks and recovery, and coordination with endocrinology and other specialists when needed. Ask which hospital will provide the operation and how follow-up will be arranged. The right surgeon and treatment plan depend on the individual diagnosis; this page does not claim a universal ranking.</p>
+            </div>
+          </section>
+
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
+            "@type":"FAQPage",
+            "mainEntity":service.faqs.map(([question,answer])=>({
+              "@type":"Question",
+              "name":question,
+              "acceptedAnswer":{"@type":"Answer","text":answer}
+            }))
+          })}} />
+          <section className="section faq-section specialty-faq-section">
+            <div className="container">
+              <div className="eyebrow">Frequently asked questions</div>
+              <h2>Thyroid cancer surgery consultation</h2>
+              <div className="faq-list">
+                {service.faqs.map(([question,answer]) => (
                   <details key={question}>
                     <summary>{question}<span>＋</span></summary>
                     <p>{answer}</p>
