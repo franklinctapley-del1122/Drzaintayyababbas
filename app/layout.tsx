@@ -56,7 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           { "@type": "EducationalOccupationalCredential", credentialCategory: "Fellowship in Surgical Oncology", recognizedBy: { "@type": "Hospital", name: "Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore" } },
           { "@type": "EducationalOccupationalCredential", credentialCategory: "Fellowship in Advanced Laparoscopic Surgery" }
         ],
-        telephone: "+923705978093",
+        telephone: "+923334707345",
         url: "https://drzaintayyab.com/",
         sameAs: ["https://oladoc.com/pakistan/lahore/dr/laparoscopic-surgeon/zain-tayyab-abbas/939412"],
         address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
