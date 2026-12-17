@@ -41,7 +41,7 @@ Use these details consistently, after checking them against the doctor's approve
 - **Qualifications displayed on the website:** MBBS; FCPS (General Surgery); Fellowship in Surgical Oncology; Fellowship in Advanced Laparoscopic Surgery.
 - **Professional role displayed on the website:** Senior Registrar, Surgical Unit 1, Jinnah Hospital Lahore.
 - **Main clinical interests shown:** Surgical Oncology, General Surgery, Endocrine Surgery and Advanced Laparoscopic Surgery.
-- **Contact / WhatsApp:** +92 370 5978093.
+- **Contact / WhatsApp:** +92 333 4707345.
 - **Website:** https://drzaintayyab.com/
 
 ## Clinic locations currently represented on the website
@@ -474,7 +474,7 @@ Prompt tests distinguish three separate outcomes: discovery, recommendation and 
 - The source audit recorded the shared metadata and Physician JSON-LD using a Vercel hostname. Verify the current production metadataBase, canonical URLs, schema URLs, sitemap and robots output against drzaintayyab.com.
 - The sitemap implementation at audit time assigned new Date() to every lastModified value. Replace generated current timestamps with genuine content modification dates, or omit dates where reliable modification dates are unavailable.
 - robots.ts allowed all crawlers via a wildcard rule, but no dedicated OAI-SearchBot rule was recorded. Inspect the live robots.txt and CDN response before changing crawler directives. Distinguish live search crawlers from model-training crawlers; do not blanket-allow or block without understanding the purpose.
-- The inspected source consistently used phone +92 370 5978093. Reconfirm it against the clinic's current official contact details before treating it as canonical NAP data.
+- The inspected source consistently used phone +92 333 4707345. Reconfirm it against the clinic's current official contact details before treating it as canonical NAP data.
 - The workbook records a detailed Johar Town clinic address, while the Valencia clinic address was only given as Valencia Town, Lahore. It explicitly says the exact Valencia street address was not supplied in that audit. Resolve this with the clinic before publishing or synchronizing a more specific address; do not infer it from older copied markup.
 - The site displayed MBBS, FCPS and fellowship training, but the audit did not find a visible professional registration number or direct credential-verification link. Add only verified registration details and official verification references if the doctor/clinic supplies or confirms them.
 - Physician schema at audit time lacked stable @id and sameAs, and clinic-specific MedicalClinic entities and hours were incomplete. The later schema source change is recorded in section 16; verify the deployed graph and clinic data independently.
