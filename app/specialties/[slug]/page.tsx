@@ -49,7 +49,7 @@ const services: Record<string, Service> = {
       ["Does surgical oncology treatment involve chemotherapy or radiotherapy?", "Surgical oncology focuses on the role of surgery. Some patients also need medical or radiation oncology input, and the treatment sequence is planned according to the cancer type and stage."],
       ["Can I get a second opinion about a proposed cancer operation?", "You may request a consultation to review the diagnosis, pathology, imaging and proposed treatment. Bring the original records and details of any treatment already received."],
       ["What questions should I ask before cancer surgery?", "Ask about the goal of the operation, expected benefits, important risks, alternatives, whether other treatments are needed before or after surgery, recovery and follow-up."],
-      ["Where can I arrange a surgical oncology consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm availability and timings at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["Where can I arrange a surgical oncology consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm availability and timings at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -99,7 +99,7 @@ const services: Record<string, Service> = {
       ["Can breast reconstruction be performed after mastectomy?", "Breast reconstruction may be considered at the time of mastectomy or later. The appropriate approach depends on the cancer treatment plan, general health, available hospital services and the patient's preferences."],
       ["Where does Dr. Zain perform breast cancer surgery in Lahore?", "Hospital arrangements vary according to the case and the procedure required. Contact the clinic to confirm the proposed hospital, facilities, admission arrangements and appointment details before surgery."],
       ["Which reports should I bring to a breast cancer consultation?", "Bring breast ultrasound, mammography or MRI reports and images, biopsy and histopathology reports, ER, PR and HER2 results if performed, previous treatment records, current medicines and relevant medical history."],
-      ["How can I arrange a breast cancer consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["How can I arrange a breast cancer consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -143,7 +143,7 @@ const services: Record<string, Service> = {
       ["Will I need a stoma after colorectal surgery?", "Not everyone needs a stoma. The possibility depends on the tumour's location, the operation, safety considerations and the patient's condition. If a stoma may be needed, the surgical team should explain whether it is expected to be temporary or permanent."],
       ["Can colorectal cancer surgery be performed laparoscopically?", "Some colorectal operations can be performed laparoscopically, but this is not suitable for every patient or tumour. The approach depends on disease extent, anatomy, previous surgery, patient fitness and the surgeon's assessment."],
       ["What reports should I bring to a colorectal cancer consultation?", "Bring the colonoscopy report, biopsy and histopathology, CT or MRI reports and images, previous treatment records, operation notes, current medicines and referral letter if available."],
-      ["How can I arrange a colorectal cancer consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["How can I arrange a colorectal cancer consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -185,7 +185,7 @@ const services: Record<string, Service> = {
       ["What tests help assess a parathyroid problem?", "Assessment may include blood calcium, parathyroid hormone (PTH), kidney function and vitamin D testing. A clinician may request urine calcium or localisation imaging in selected cases, depending on the initial findings."],
       ["Does an abnormal calcium result always mean I need parathyroid surgery?", "No. An abnormal calcium result needs clinical interpretation and may have several causes. A diagnosis is based on the appropriate combination of blood and other investigations, medical history and specialist assessment."],
       ["Can thyroid surgery be considered for a goitre?", "Thyroid surgery may be discussed when an enlarged thyroid causes pressure, difficulty swallowing or breathing, or other clinically significant problems. The need for surgery depends on the cause, symptoms and investigation results."],
-      ["How do I book an endocrine surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
+      ["How do I book an endocrine surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
     ]
   },
   "general-surgery": {
@@ -228,7 +228,7 @@ const services: Record<string, Service> = {
       ["What is laparotomy?", "Laparotomy is an operation that uses an incision in the abdominal wall to access the abdominal cavity. Whether it is needed depends on the condition and the safest surgical approach."],
       ["Can general surgery be performed laparoscopically?", "Some procedures, such as selected gallbladder, appendix and hernia operations, may be performed laparoscopically. Suitability depends on the diagnosis, anatomy, previous operations, patient health and surgical assessment."],
       ["What should I bring to a general surgery consultation?", "Bring previous medical notes, imaging and laboratory reports, operation records if relevant, a list of medicines and allergies, and a note of your symptoms."],
-      ["How can I arrange a general surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["How can I arrange a general surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -270,7 +270,7 @@ const services: Record<string, Service> = {
       ["How long does recovery take after laparoscopic surgery?", "Recovery varies according to the operation, individual health and whether complications occur. Your surgical team should provide a procedure-specific estimate and instructions."],
       ["What risks should I discuss before surgery?", "Ask about bleeding, infection, injury to nearby organs or blood vessels, blood clots, anaesthesia risks, the possibility of open surgery and the expected follow-up."],
       ["What reports should I bring to the consultation?", "Bring previous clinic notes, ultrasound or CT reports and images, operation records, medication details, allergies and relevant blood tests if available."],
-      ["Where can I arrange an advanced laparoscopic surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule, location and availability at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["Where can I arrange an advanced laparoscopic surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current appointment schedule, location and availability at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 
@@ -339,7 +339,7 @@ const services: Record<string, Service> = {
       ["Will I need thyroid medication after surgery?", "Some patients need thyroid hormone replacement after thyroid surgery, particularly if the whole gland is removed. Medication needs depend on the extent of surgery and remaining thyroid function."],
       ["Which reports should I bring for a thyroid consultation?", "Bring the ultrasound report and images, FNA or pathology results, thyroid blood tests, previous specialist letters and a current medication list."],
       ["Does Dr. Zain provide thyroid cancer surgery in Lahore?", "Yes. Dr. Zain Tayyab Abbas provides thyroid surgery and thyroid cancer surgery. The appropriate operation depends on the confirmed diagnosis, pathology, imaging and individual clinical assessment. Contact the clinic to confirm appointment availability and the hospital arrangement for your case."],
-      ["How can I arrange a thyroid assessment in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule and whether an appropriate consultation or referral pathway is available."]
+      ["How can I arrange a thyroid assessment in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule and whether an appropriate consultation or referral pathway is available."]
     ]
   },
   "ovarian-cancer-information": {
@@ -443,7 +443,7 @@ const services: Record<string, Service> = {
       ["Which reports should I bring to the consultation?", "Bring ultrasound images and reports, tumour-marker blood tests, histopathology, staging scans, previous specialist letters, operation notes, medicines and allergies if available."],
       ["Where is testicular cancer surgery performed?", "Surgery is arranged in an appropriate hospital setting. Hospital arrangements vary by case, so contact the clinic to confirm the hospital and admission details."],
       ["What if I have sudden severe testicular pain?", "Seek emergency medical care immediately. Sudden severe testicular pain can indicate testicular torsion, a time-critical condition that should not wait for a routine appointment."],
-      ["How can I arrange a testicular cancer surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm appointment availability, the appropriate hospital arrangement and the clinic location."]
+      ["How can I arrange a testicular cancer surgery consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm appointment availability, the appropriate hospital arrangement and the clinic location."]
     ]
   },
   "esophageal-cancer-information": {
@@ -550,7 +550,7 @@ const services: Record<string, Service> = {
       ["What happens if a gallstone blocks the bile duct?", "A blocked bile duct can cause jaundice and other complications. Further tests and a procedure such as ERCP may be needed to clear the duct. Seek prompt medical assessment if jaundice or severe symptoms occur."],
       ["How long does recovery take after gallbladder surgery?", "Recovery varies according to the surgical approach, general health and whether complications occur. Recovery is generally longer after open surgery than after an uncomplicated laparoscopic procedure. Follow the treating team's advice."],
       ["What are the risks of gallbladder removal?", "Potential risks include bleeding, infection, anaesthetic complications, bile leakage and bile duct injury. The likelihood and significance of risks vary, so discuss them with the surgeon before deciding."],
-      ["How can I arrange a gallbladder consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["How can I arrange a gallbladder consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
   "hernia-information": {
@@ -595,7 +595,7 @@ const services: Record<string, Service> = {
       ["How long does recovery take after hernia surgery?", "Recovery depends on the type of hernia, open or laparoscopic approach, work and activity demands, general health and whether complications occur. Follow the specific lifting, driving and activity advice provided by the treating team."],
       ["Can exercise make a hernia worse?", "Activity advice depends on the type of hernia and symptoms. Avoid activities that cause significant pain and ask a clinician for guidance on safe movement and lifting while awaiting assessment or recovering from repair."],
       ["What are warning signs of a hernia complication?", "Sudden or worsening pain, a firm or stuck bulge, vomiting, abdominal swelling, skin colour change or inability to pass stool or gas needs urgent emergency medical assessment."],
-      ["How can I arrange a hernia consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
+      ["How can I arrange a hernia consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current schedule, appointment availability and location at Iqraa Medical Complex, Johar Town, or Tayyab Medical & Dental Complex, Valencia Town."]
     ]
   },
 };
@@ -762,7 +762,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Request a breast cancer consultation</h2>
                 <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you have already received a diagnosis, you can share the referral and investigation details with the clinic when enquiring.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
                 <p className="small-note">Breast cancer care may require a multidisciplinary team. Chemotherapy and radiotherapy are provided by the relevant oncology specialists; this page describes Dr. Zain's confirmed breast surgical consultation and procedure scope. The appropriate plan is determined after individual assessment.</p>
               </article>
@@ -770,7 +770,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">BREAST SURGERY CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -830,7 +830,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       ["Is mesh always used for hernia repair?", "No. Mesh is commonly used in many hernia repairs, but the decision depends on the hernia, the planned operation and individual clinical factors. Discuss the benefits, risks and alternatives with the operating surgeon."],
       ["Which reports should I bring to a hernia appointment?", "Bring ultrasound or CT reports and images if available, previous hernia or abdominal operation notes, current medicines, allergy information and a note of symptoms and activities affected."],
       ["What are emergency warning signs of a hernia?", "Sudden or worsening pain, a firm or stuck bulge, skin colour change, vomiting, abdominal swelling or inability to pass stool or gas can indicate a serious complication. Seek emergency medical care immediately rather than waiting for a routine appointment."],
-      ["How can I book a hernia consultation in Lahore?", "WhatsApp the clinic at +92 370 5978093 to confirm appointment availability, the current schedule and the correct clinic location before travelling."]
+      ["How can I book a hernia consultation in Lahore?", "WhatsApp the clinic at +92 333 4707345 to confirm appointment availability, the current schedule and the correct clinic location before travelling."]
     ];
     return (
       <Shell>
@@ -881,7 +881,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <p>Bring original scan images as well as written reports if available. Do not delay urgent assessment while collecting records.</p>
                 <h2 className="specialty-section-title">Request a hernia consultation in Lahore</h2>
                 <p>Contact the clinic to confirm whether the consultation is suitable for your concern, current appointment availability and which location to visit. The clinic can also clarify whether a particular repair option is within the current service arrangement.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/general-surgery">General surgery consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
                 <p className="small-note">This page describes hernia assessment and consultation. It does not promise that every hernia type or repair technique is offered in every case. The appropriate treatment and hospital arrangement are confirmed after individual assessment.</p>
               </article>
@@ -889,7 +889,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">HERNIA CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>Contact the clinic to confirm suitability, availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -945,7 +945,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       ["What are warning signs of a gallbladder complication?", "Severe or persistent abdominal pain, fever or chills, repeated vomiting, or yellowing of the skin or eyes needs urgent medical assessment. Do not wait for a routine appointment if these symptoms occur."],
       ["How long is recovery after gallbladder removal?", "Recovery varies with the surgical approach, general health and whether complications occur. Recovery is usually longer after open surgery than after an uncomplicated laparoscopic operation. Follow the operating team's instructions."],
       ["What are the risks of gallbladder removal?", "Potential risks include bleeding, infection, anaesthetic complications, bile leakage and bile duct injury. Individual risks vary, so discuss the expected benefits, alternatives and risks with the operating surgeon before consenting."],
-      ["How can I book a gallbladder surgery consultation in Lahore?", "WhatsApp the clinic at +92 370 5978093 to confirm appointment availability, current timings, the appropriate clinic location and whether the proposed procedure can be arranged for your case."]
+      ["How can I book a gallbladder surgery consultation in Lahore?", "WhatsApp the clinic at +92 333 4707345 to confirm appointment availability, current timings, the appropriate clinic location and whether the proposed procedure can be arranged for your case."]
     ];
     return (
       <Shell>
@@ -987,7 +987,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <p>Bring the actual ultrasound images as well as the written report if available. Do not delay urgent medical care while collecting records.</p>
                 <h2 className="specialty-section-title">Request a gallbladder surgery consultation in Lahore</h2>
                 <p>Contact the clinic before travelling to confirm appointment availability, the correct location and whether the proposed procedure can be arranged for your case. Hospital arrangements may vary according to the procedure and individual clinical needs.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/general-surgery">General surgery consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
                 <p className="small-note">Not every gallstone requires surgery, and not every patient is suitable for a laparoscopic approach. The decision, procedure and hospital arrangement are confirmed after individual assessment.</p>
               </article>
@@ -995,7 +995,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">GALLBLADDER SURGERY CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>WhatsApp the clinic to confirm suitability, availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -1047,7 +1047,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       ["Which reports should I bring to a thyroid surgery consultation?", "Bring your thyroid ultrasound report and images, thyroid function tests such as TSH, any fine needle aspiration (FNA) or histopathology report, previous specialist letters and a current medicines list. Do not repeat tests solely for the appointment."],
       ["What is a fine needle aspiration biopsy of the thyroid?", "Fine needle aspiration (FNA) uses a thin needle to collect cells from a thyroid nodule for laboratory examination. Whether it is recommended depends on the nodule's ultrasound appearance, size and clinical context."],
       ["Can goitre require thyroid surgery?", "Surgery may be discussed when an enlarged thyroid causes pressure, difficulty swallowing or breathing, or other clinically significant problems. The need for an operation depends on the cause, symptoms and investigation results."],
-      ["How do I book an endocrine surgeon consultation in Lahore?", "Contact the clinic on WhatsApp at +92 370 5978093 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
+      ["How do I book an endocrine surgeon consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
     ];
     return (
       <Shell>
@@ -1099,7 +1099,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Request a thyroid surgery consultation in Lahore</h2>
                 <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore location to visit. If you have an ultrasound, biopsy report or thyroid cancer diagnosis, mention it when enquiring.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/thyroid-cancer-information">Thyroid cancer and nodule information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
                 <p className="small-note">This page describes thyroid surgery consultation. It does not mean every thyroid nodule requires surgery or that a particular operation is suitable for every patient. The recommendation depends on individual assessment.</p>
               </article>
@@ -1107,7 +1107,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">THYROID SURGERY CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -1204,7 +1204,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Arrange a general surgery consultation in Lahore</h2>
                 <p>Contact the clinic to confirm appointment availability, the current schedule and which location is suitable for your visit. If you have a referral or recent scan, mention it when enquiring.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
                 <p className="small-note">This page describes general surgery consultation and assessment. It does not guarantee that a particular operation or technique will be offered. Any treatment decision depends on the diagnosis, clinical findings, available facilities and the patient's individual needs.</p>
               </article>
@@ -1212,7 +1212,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">GENERAL SURGERY CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -1308,7 +1308,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Request a colorectal cancer consultation in Lahore</h2>
                 <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you have a diagnosis or referral, you can share the colonoscopy, biopsy and imaging details when enquiring.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link> · <Link href="/specialties/laparoscopic-surgery">Advanced laparoscopic surgery consultation</Link></p>
                 <p className="small-note">This page describes a surgical oncology consultation and does not replace an individual assessment. The appropriate treatment pathway depends on the cancer site, stage, pathology and overall health. Chemotherapy and radiotherapy decisions should be coordinated with the relevant oncology specialists.</p>
               </article>
@@ -1316,7 +1316,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">COLORECTAL CANCER CONSULTATION</span>
                 <h3>Arrange an appointment</h3>
                 <p>Contact the clinic to confirm availability, timings and the appropriate location before travelling.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore</p>
@@ -1410,7 +1410,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Request a thyroid cancer surgery consultation in Lahore</h2>
                 <p>Contact the clinic to confirm appointment availability, the current schedule and which Lahore clinic location to visit. If you already have a biopsy or cancer diagnosis, share the relevant reports with the clinic when enquiring.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to request an appointment ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to request an appointment ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/endocrine-surgery">Thyroid and endocrine surgery</Link></p>
                 <p className="small-note">A thyroid nodule does not automatically mean cancer or require surgery. The appropriate plan depends on clinical examination, imaging and pathology. Seek urgent medical care for breathing difficulty or rapidly worsening neck swelling.</p>
               </article>
@@ -1418,7 +1418,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">THYROID SURGERY APPOINTMENTS</span>
                 <h3>Arrange a thyroid surgery consultation</h3>
                 <p>Contact the clinic to confirm the current schedule, appointment availability and the appropriate clinic location. Have your ultrasound and biopsy or pathology reports available.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
@@ -1493,7 +1493,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
                 <h2 className="specialty-section-title">Request an appointment in Lahore</h2>
                 <p>Before travelling, send the referral letter and available reports to the clinic so the team can confirm suitability, appointment availability and the correct location.</p>
-                <p><a className="button" href="https://wa.me/923705978093">WhatsApp to check referral suitability ↗</a></p>
+                <p><a className="button" href="https://wa.me/923334707345">WhatsApp to check referral suitability ↗</a></p>
                 <p><Link href="/clinics">Clinic locations and timings</Link> · <Link href="/appointment-booking">Appointment information</Link> · <Link href="/specialties/surgical-oncology">Surgical oncology consultation</Link></p>
                 <p className="small-note">This is a referral-based surgical oncology opinion, not a dedicated gynaecology or ovarian cancer treatment service. Suspected ovarian cancer requires assessment by the appropriate gynaecology or gynaecological oncology team. In an emergency, seek urgent medical care.</p>
               </article>
@@ -1501,7 +1501,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <span className="clinic-index">REFERRAL-BASED CONSULTATION</span>
                 <h3>Check suitability before booking</h3>
                 <p>Send the referral letter and investigation reports to confirm whether this surgical oncology opinion is appropriate.</p>
-                <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>
+                <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>
                 <hr />
                 <strong>Clinic locations</strong>
                 <p>Iqraa Medical Complex, Johar Town, Lahore</p>
@@ -1630,7 +1630,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <span className="clinic-index">{educationalOnly ? "PATIENT GUIDANCE" : "APPOINTMENTS"}</span>
               <h3>{educationalOnly ? "Finding the right specialist" : "Arrange a consultation"}</h3>
               <p>{educationalOnly ? "This page is general educational information. Contact your treating doctor or an appropriate specialist service for individual assessment and referral advice." : "Contact the clinic to confirm the current appointment schedule, location and availability."}</p>
-              {!educationalOnly && <a className="button" href="https://wa.me/923705978093">WhatsApp +92 370 5978093 ↗</a>}
+              {!educationalOnly && <a className="button" href="https://wa.me/923334707345">WhatsApp +92 333 4707345 ↗</a>}
               <hr />
               <strong>Clinic locations</strong>
               <p>Iqraa Medical Complex, New Building, Extension, Block A, Phase 1, Johar Town, Lahore, Pakistan</p>
