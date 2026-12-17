@@ -78,9 +78,9 @@ export default function About() {
               <div className="fact-list about-visit-facts">
                 <div><span>Johar Town</span><strong>Iqraa Medical Complex · 5:00 PM – 8:00 PM</strong></div>
                 <div><span>Valencia Town</span><strong>Tayyab Medical & Dental Complex · 9:00 PM – 10:00 PM</strong></div>
-                <div><span>Appointments</span><strong>+92 370 5978093</strong></div>
+                <div><span>Appointments</span><strong>+92 333 4707345</strong></div>
               </div>
-              <p><a className="under-link" href="https://wa.me/923705978093">WhatsApp for Appointments ↗</a></p>
+              <p><a className="under-link" href="https://wa.me/923334707345">WhatsApp for Appointments ↗</a></p>
               <Link className="under-link" href="/specialties">Explore all surgical specialties ↗</Link>
             </div>
           </div>
