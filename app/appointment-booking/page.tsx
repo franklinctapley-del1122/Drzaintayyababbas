@@ -23,7 +23,7 @@ export default function AppointmentBooking() {
           <div className="eyebrow">How to arrange a visit</div>
           <h2>Request an appointment in three steps</h2>
           <ol>
-            <li><strong>Send a WhatsApp message.</strong> Contact the clinic at +92 370 5978093 and mention that you would like to request a consultation.</li>
+            <li><strong>Send a WhatsApp message.</strong> Contact the clinic at +92 333 4707345 and mention that you would like to request a consultation.</li>
             <li><strong>Share the relevant details.</strong> You can mention the reason for the consultation and whether you have previous reports or a referral. Do not send emergency or time-critical concerns through a routine booking message.</li>
             <li><strong>Confirm before travelling.</strong> Ask the clinic to confirm the appointment time, location and any instructions for your visit.</li>
           </ol>
@@ -53,7 +53,7 @@ export default function AppointmentBooking() {
           <span className="clinic-index">REQUEST AN APPOINTMENT</span>
           <h3>Contact the clinic</h3>
           <p>Use WhatsApp to ask about the current appointment schedule, available times and clinic location.</p>
-          <a className="button" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp +92 370 5978093 ↗</a>
+          <a className="button" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp +92 333 4707345 ↗</a>
           <hr />
           <strong>Clinic locations</strong>
           <p>Iqraa Medical Complex<br />Johar Town, Lahore</p>
