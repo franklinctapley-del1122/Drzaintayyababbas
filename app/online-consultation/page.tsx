@@ -78,7 +78,7 @@ export default function OnlineConsultation() {
               <span className="clinic-index">REQUEST AN ONLINE CONSULTATION</span>
               <h3>Contact the clinic</h3>
               <p>Ask about remote appointment availability, consultation format, required reports and arrangements for your country and time zone.</p>
-              <a className="button" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp +92 370 5978093 ↗</a>
+              <a className="button" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp +92 333 4707345 ↗</a>
               <hr />
               <strong>Useful links</strong>
               <p><Link href="/specialties">Explore consultation specialties</Link></p>
