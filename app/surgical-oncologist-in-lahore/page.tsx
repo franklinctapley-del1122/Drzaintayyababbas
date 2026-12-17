@@ -42,7 +42,7 @@ const consultationAreas = [
 ];
 
 const faqs = [
-  ["How can I arrange a surgical oncology consultation in Lahore?", "Contact the clinic through WhatsApp or telephone at +92 370 5978093 to confirm the current schedule, appointment availability and suitable clinic location."],
+  ["How can I arrange a surgical oncology consultation in Lahore?", "Contact the clinic through WhatsApp or telephone at +92 333 4707345 to confirm the current schedule, appointment availability and suitable clinic location."],
   ["What reports should I bring to my appointment?", "Bring available imaging, biopsy or histopathology reports, laboratory results, previous prescriptions, referral letters and a list of current medicines. If possible, bring the actual reports as well as summaries."],
   ["Can I book a consultation for a second opinion?", "You may contact the clinic to request a consultation to discuss an existing diagnosis, reports and questions about possible treatment options. The appropriate advice depends on the clinical assessment and records available."],
   ["Does every cancer patient need surgery?", "No. Cancer treatment is individualised and may involve surgery, medicines, radiotherapy or a combination. Decisions are made according to the diagnosis, stage, overall health and multidisciplinary recommendations."],
