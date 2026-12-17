@@ -27,7 +27,7 @@ export default function Contact() {
           <div className="eyebrow">Appointment enquiries</div>
           <h2>Speak with the clinic</h2>
           <p className="large-copy">WhatsApp or telephone the clinic to ask about available appointments, the consultation location and any instructions for your visit.</p>
-          <p><strong>Phone / WhatsApp</strong><br/><a href="tel:+923705978093">+92 370 5978093</a></p>
+          <p><strong>Phone / WhatsApp</strong><br/><a href="tel:+923334707345">+92 333 4707345</a></p>
           <a className="button" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp the clinic ↗</a>
           <p className="small-note">Please do not send emergency requests through WhatsApp. For urgent or life-threatening symptoms, seek emergency medical care.</p>
           <p><Link className="under-link" href="/appointment-booking">Appointment booking instructions ↗</Link></p>
