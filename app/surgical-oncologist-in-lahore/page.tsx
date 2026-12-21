@@ -95,6 +95,34 @@ export default function SurgicalOncologistLahorePage() {
           </div>
         </section>
 
+        <section className="section section-white surgical-cancer-services-section">
+          <div className="container">
+            <div className="premium-section-head">
+              <div className="eyebrow">Cancer-specific consultation areas</div>
+              <h2>Cancer surgery consultation services in Lahore</h2>
+              <p>Patients can contact the clinic for an assessment of the cancer types listed below. Dr. Zain Tayyab Abbas can review available reports, explain relevant surgical options and discuss whether surgery, additional specialist input or a multidisciplinary treatment plan is appropriate. The recommended care depends on the diagnosis, stage and individual clinical assessment.</p>
+            </div>
+            <div className="approach-grid surgical-cancer-services-grid">
+              <article><span>01</span><h3>Breast Cancer Surgery</h3><p>Consultation for breast cancer diagnosis, imaging and biopsy review, and discussion of appropriate breast cancer treatment and surgical options.</p><Link className="under-link" href="/specialties/breast-cancer-consultation">Breast cancer consultation ↗</Link></article>
+              <article><span>02</span><h3>Rectal Cancer Surgery</h3><p>Assessment of rectal cancer with review of colonoscopy, MRI, CT and biopsy reports, followed by discussion of suitable treatment options.</p><Link className="under-link" href="/specialties/colorectal-cancer-consultation">Colorectal cancer consultation ↗</Link></article>
+              <article><span>03</span><h3>Anal Canal Cancer Surgery</h3><p>Consultation for anal canal cancer, including review of biopsy and staging investigations and discussion of the appropriate care pathway.</p><Link className="under-link" href="/specialties/colorectal-cancer-consultation">Colorectal cancer consultation ↗</Link></article>
+              <article><span>04</span><h3>Sigmoid Colon Cancer Surgery</h3><p>Evaluation of sigmoid colon cancer with review of colonoscopy, imaging and histopathology, and discussion of possible surgical management.</p><Link className="under-link" href="/specialties/colorectal-cancer-consultation">Colorectal cancer consultation ↗</Link></article>
+              <article><span>05</span><h3>Descending Colon Cancer Surgery</h3><p>Consultation for cancer affecting the descending colon, with review of diagnostic reports and discussion of suitable treatment options.</p><Link className="under-link" href="/specialties/colorectal-cancer-consultation">Colorectal cancer consultation ↗</Link></article>
+              <article><span>06</span><h3>Transverse Colon Cancer Surgery</h3><p>Assessment of transverse colon cancer, including review of colonoscopy, CT scans and biopsy reports to guide treatment discussions.</p><Link className="under-link" href="/specialties/colorectal-cancer-consultation">Colorectal cancer consultation ↗</Link></article>
+              <article><span>07</span><h3>Small Bowel Cancer Surgery</h3><p>Consultation for small intestine tumours, with review of imaging and pathology findings and discussion of appropriate surgical options.</p></article>
+              <article><span>08</span><h3>Appendiceal Cancer Surgery</h3><p>Evaluation of appendiceal tumours and review of available imaging and histopathology to discuss the next steps in care.</p></article>
+              <article><span>09</span><h3>Gastric Cancer Surgery</h3><p>Consultation for stomach cancer, including review of endoscopy, biopsy and staging reports and discussion of suitable treatment options.</p><Link className="under-link" href="/specialties/gastric-cancer-information">Gastric cancer information ↗</Link></article>
+              <article><span>10</span><h3>Pancreatic Cancer Surgery</h3><p>Assessment of pancreatic tumours with review of imaging and biopsy findings, and discussion of treatment suitability and specialist care pathways.</p></article>
+              <article><span>11</span><h3>Thyroid Cancer Surgery</h3><p>Consultation for thyroid cancer and thyroid nodules, including review of ultrasound, biopsy and other relevant reports.</p><Link className="under-link" href="/specialties/endocrine-surgery">Thyroid and endocrine surgery ↗</Link></article>
+              <article><span>12</span><h3>Parathyroid Cancer Surgery</h3><p>Assessment of suspected or diagnosed parathyroid malignancy, with review of laboratory, imaging and pathology findings.</p><Link className="under-link" href="/specialties/endocrine-surgery">Thyroid and endocrine surgery ↗</Link></article>
+              <article><span>13</span><h3>Tongue Cancer Surgery</h3><p>Consultation for tongue cancer, including review of biopsy and staging reports and discussion of appropriate head and neck cancer care.</p></article>
+              <article><span>14</span><h3>Testicular Cancer Surgery</h3><p>Evaluation of testicular tumours, with review of ultrasound, tumour marker and pathology reports and discussion of suitable specialist management.</p><Link className="under-link" href="/specialties/testicular-cancer-information">Testicular cancer information ↗</Link></article>
+              <article><span>15</span><h3>Kidney (Renal) Cancer Surgery</h3><p>Consultation for kidney cancer and renal tumours, including review of imaging and pathology reports and discussion of appropriate treatment options.</p></article>
+            </div>
+            <p className="section-note">A consultation does not mean that every cancer type or operation is suitable for every patient. Treatment recommendations and operative arrangements are confirmed after review of the individual case.</p>
+          </div>
+        </section>
+
         <section className="section section-white surgical-visit-section">
           <div className="container visit-grid surgical-visit-grid">
             <div>
