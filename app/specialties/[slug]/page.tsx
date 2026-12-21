@@ -813,6 +813,29 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
           <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
             "@context":"https://schema.org",
+            "@type":"Service",
+            "name":"Breast Cancer Consultation and Surgery in Lahore",
+            "serviceType":"Breast cancer surgical consultation, breast lump assessment, breast biopsy review and surgical planning",
+            "description":"Breast cancer assessment and surgical consultation with Dr. Zain Tayyab Abbas in Lahore. The service includes review of breast symptoms, imaging, biopsy and pathology findings, and discussion of suitable surgical options. Procedures are arranged in an appropriate hospital when indicated.",
+            "url":"https://drzaintayyab.com/specialties/breast-cancer-consultation",
+            "provider":{
+              "@type":"Physician",
+              "name":"Dr. Zain Tayyab Abbas",
+              "medicalSpecialty":"Surgical Oncology"
+            },
+            "areaServed":{"@type":"City","name":"Lahore","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"}},
+            "hasOfferCatalog":{
+              "@type":"OfferCatalog",
+              "name":"Breast cancer consultation areas",
+              "itemListElement":nanoServices.map(([name,detail],index)=>({
+                "@type":"Offer",
+                "itemOffered":{"@type":"Service","name":name,"description":detail},
+                "position":index+1
+              }))
+            }
+          })}} />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+            "@context":"https://schema.org",
             "@type":"FAQPage",
             "mainEntity":breastFaqs.map(([question,answer])=>({
               "@type":"Question",
