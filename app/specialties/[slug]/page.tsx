@@ -149,8 +149,8 @@ const services: Record<string, Service> = {
 
   "endocrine-surgery": {
     title: "Endocrine Surgeon in Lahore",
-    short: "Endocrine surgeon in Lahore for thyroid surgery and thyroid cancer surgery consultation. Dr. Zain Tayyab Abbas reviews thyroid ultrasound, blood tests and biopsy reports to discuss appropriate surgical next steps.",
-    intro: "Dr. Zain Tayyab Abbas provides endocrine surgery consultation in Lahore focused on thyroid surgery and thyroid cancer surgery. Patients may seek an opinion for a thyroid nodule, goitre, suspicious biopsy, confirmed thyroid cancer or a referral to discuss whether an operation is appropriate. The consultation reviews symptoms, examination findings, thyroid function tests, ultrasound and cytology or pathology reports where available. The recommended plan depends on the diagnosis and individual clinical assessment.",
+    short: "Endocrine surgery consultation in Lahore with Dr. Zain Tayyab Abbas for thyroid nodules, goitre, thyroid cancer and selected parathyroid or adrenal concerns. Contact the clinic to confirm appointment suitability.",
+    intro: "Dr. Zain Tayyab Abbas provides endocrine surgery consultation in Lahore, with a primary focus on thyroid surgery and thyroid cancer surgery assessment. Patients may seek an opinion for a thyroid nodule, goitre, suspicious biopsy or confirmed thyroid cancer. The page also explains assessment pathways for selected parathyroid, hyperparathyroidism, adrenal gland and endocrine tumour concerns. The consultation reviews symptoms, examination findings, relevant blood tests, ultrasound or other imaging, and cytology or pathology reports where available. Whether a specific operation is appropriate or within the clinic scope is confirmed after review of the individual case.",
     context: "This endocrine surgery page focuses on thyroid conditions for which a surgical opinion may be appropriate, including selected thyroid nodules, goitre and confirmed or suspected thyroid cancer. Many thyroid nodules do not require an operation. The decision to monitor, investigate further or discuss surgery depends on the ultrasound appearance, biopsy findings when indicated, symptoms, thyroid function and the patient's overall clinical picture.",
     topics: [
       ["Thyroid assessment: nodules, goitre and abnormal test results", "A thyroid assessment may include a neck examination, thyroid function blood tests such as TSH and thyroid hormone levels, and a thyroid ultrasound. If the ultrasound or clinical findings indicate that more information is needed, a fine needle aspiration biopsy may be recommended. The decision to biopsy or monitor a nodule depends on its ultrasound features, size, history and clinical context. A blood test or physical examination alone cannot reliably determine whether every thyroid nodule is cancerous."],
@@ -630,7 +630,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "surgical-oncology": "Surgical Oncology in Lahore",
     "breast-cancer-consultation": "Breast Cancer Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "colorectal-cancer-consultation": "Colorectal Cancer Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
-    "endocrine-surgery": "Endocrine Surgeon in Lahore | Dr. Zain Tayyab Abbas",
+    "endocrine-surgery": "Endocrine & Thyroid Surgeon Consultation in Lahore | Dr. Zain Tayyab Abbas",
     "general-surgery": "General Surgeon in Lahore | Dr. Zain Tayyab Abbas",
     "laparoscopic-surgery": "Advanced Laparoscopic Surgery in Lahore | Dr. Zain Tayyab Abbas",
     "gastric-cancer-information": "Gastric Cancer Patient Guide | Dr. Zain Tayyab Abbas",
@@ -1041,21 +1041,26 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
   if (slug === "endocrine-surgery") {
     const endocrineFaqs = [
-      ["What does an endocrine surgeon assess?", "This consultation page focuses on thyroid surgery and thyroid cancer surgery. The surgeon reviews the thyroid diagnosis, symptoms, examination and available investigations to discuss whether a surgical opinion is appropriate."],
+      ["What does an endocrine surgeon assess?", "An endocrine surgery consultation may review thyroid conditions and, where appropriate, selected parathyroid, calcium-balance, adrenal gland or endocrine tumour concerns. The doctor reviews the diagnosis, symptoms, examination and available investigations to decide whether a surgical opinion or another specialist pathway is appropriate."],
       ["When should I see an endocrine surgeon for a thyroid nodule?", "A specialist opinion may be appropriate when a thyroid nodule has concerning ultrasound or biopsy findings, is growing, causes pressure or swallowing symptoms, or has been referred for surgical assessment. Many thyroid nodules do not need surgery."],
       ["Does every thyroid nodule need an operation?", "No. Many thyroid nodules are monitored rather than removed. The decision depends on ultrasound features, size, symptoms, biopsy findings when indicated and the overall clinical picture."],
-      ["Which reports should I bring to a thyroid surgery consultation?", "Bring your thyroid ultrasound report and images, thyroid function tests such as TSH, any fine needle aspiration (FNA) or histopathology report, previous specialist letters and a current medicines list. Do not repeat tests solely for the appointment."],
-      ["What is a fine needle aspiration biopsy of the thyroid?", "Fine needle aspiration (FNA) uses a thin needle to collect cells from a thyroid nodule for laboratory examination. Whether it is recommended depends on the nodule's ultrasound appearance, size and clinical context."],
+      ["What is the difference between thyroidectomy and total thyroidectomy?", "Thyroidectomy is a general term for an operation to remove part or all of the thyroid gland. Total thyroidectomy means removing the entire thyroid gland. The appropriate extent depends on the diagnosis, clinical findings and discussion of benefits and risks."],
+      ["When is thyroid cancer surgery considered?", "Surgery may be considered for selected thyroid cancers after review of the cancer type, ultrasound, biopsy or pathology, extent of disease and the patient's health. The recommended operation and any additional treatment are individualised."],
       ["Can goitre require thyroid surgery?", "Surgery may be discussed when an enlarged thyroid causes pressure, difficulty swallowing or breathing, or other clinically significant problems. The need for an operation depends on the cause, symptoms and investigation results."],
-      ["How do I book an endocrine surgeon consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current appointment schedule and location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
+      ["What is hyperparathyroidism and when might surgery be discussed?", "Hyperparathyroidism involves excess parathyroid hormone and may be associated with abnormal blood calcium. Assessment can include calcium, PTH, kidney function and vitamin D results. Surgery may be considered in selected cases after the biochemical diagnosis and clinical indications are reviewed."],
+      ["What should I know about parathyroid surgery?", "Parathyroid surgery may be considered for selected parathyroid disorders, including some cases of primary hyperparathyroidism. Blood tests establish the diagnosis; ultrasound or other localisation imaging may help plan an operation but does not diagnose the condition by itself."],
+      ["Does an adrenal gland tumour always need surgery?", "No. Adrenal findings vary, and not every adrenal nodule or tumour requires an operation. Assessment may involve imaging, hormone tests and review by the relevant specialists. The next step depends on the tumour's features, hormone activity and the patient's health."],
+      ["What is endocrine tumour surgery?", "Endocrine tumour surgery refers to operations for selected tumours arising in hormone-producing glands such as the thyroid, parathyroid or adrenal glands. The treatment pathway depends on the tumour's origin, pathology, hormone activity, imaging and individual clinical assessment."],
+      ["Which reports should I bring to an endocrine surgery consultation?", "Bring thyroid ultrasound reports and images, thyroid function tests such as TSH, any fine needle aspiration (FNA) or histopathology report, and—if relevant—calcium, PTH, vitamin D, kidney function, adrenal hormone test or adrenal imaging results. Do not repeat tests solely for the appointment."],
+      ["How do I book an endocrine surgeon consultation in Lahore?", "Contact the clinic on WhatsApp at +92 333 4707345 to confirm the current appointment schedule, the suitability of the concern and the location. Consultations are listed at Iqraa Medical Complex in Johar Town and Tayyab Medical & Dental Complex in Valencia Town; confirm timings before travelling."]
     ];
     return (
       <Shell>
         <main>
           <PageHero
-            eyebrow="Endocrine surgery · Thyroid surgery · Lahore"
-            title="Endocrine Surgeon in Lahore"
-            lead="Dr. Zain Tayyab Abbas provides consultation focused on thyroid surgery and thyroid cancer surgery. Patients can seek an opinion for a thyroid nodule, goitre, suspicious biopsy or confirmed thyroid cancer, with recommendations based on the examination and available reports."
+            eyebrow="Endocrine surgery · Thyroid, parathyroid and adrenal assessment · Lahore"
+            title="Endocrine Surgeon Consultation in Lahore"
+            lead="Dr. Zain Tayyab Abbas provides endocrine surgery consultation in Lahore, primarily focused on thyroid surgery and thyroid cancer assessment. Patients may also contact the clinic about selected parathyroid, hyperparathyroidism, adrenal gland or endocrine tumour concerns so the team can confirm whether the case is suitable for consultation or requires another specialist pathway."
           />
           <section className="section specialty-detail-section">
             <div className="container content-grid specialty-detail-grid">
@@ -1063,6 +1068,21 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <div className="specialty-article-kicker">THYROID SURGERY CONSULTATION <span>·</span> LAHORE</div>
                 <h2 className="specialty-section-title">Thyroid surgery consultation in Lahore</h2>
                 <p>A consultation may be useful when a thyroid nodule, enlarged thyroid or test result has led to a referral for a surgical opinion. Dr. Zain reviews the clinical history, neck examination findings, thyroid function tests, ultrasound and biopsy or pathology reports where available. The discussion helps clarify whether monitoring, further assessment or surgery may be appropriate. A thyroid nodule does not automatically mean cancer and does not always require an operation.</p>
+                <h2 className="specialty-section-title">Endocrine surgery services and assessment in Lahore</h2>
+                <p>The following service topics help patients understand the endocrine conditions and procedures that may be discussed during a specialist consultation. The main focus of this page is thyroid surgery. Parathyroid and adrenal concerns require review of the relevant reports first; contact the clinic to confirm whether a particular case is within the doctor's current operative scope or needs coordinated referral.</p>
+                <ul>
+                  <li><strong>Thyroid Surgery:</strong> assessment of thyroid conditions where monitoring, further testing or an operation may be considered, based on ultrasound, thyroid function and biopsy findings.</li>
+                  <li><strong>Thyroidectomy:</strong> discussion of partial or complete thyroid removal for selected thyroid conditions, with the extent of surgery guided by diagnosis and clinical findings.</li>
+                  <li><strong>Total Thyroidectomy:</strong> assessment for cases where complete removal of the thyroid gland may be recommended, including selected thyroid cancers or other clinically significant conditions.</li>
+                  <li><strong>Thyroid Cancer Surgery:</strong> review of biopsy or pathology, ultrasound and disease extent to discuss whether surgery forms part of an individual thyroid cancer treatment plan.</li>
+                  <li><strong>Thyroid Nodule Evaluation:</strong> clinical review of thyroid lumps or nodules, ultrasound features, thyroid blood tests and fine needle aspiration (FNA) results where indicated. Many nodules do not require surgery.</li>
+                  <li><strong>Goiter Surgery:</strong> assessment of an enlarged thyroid when it causes pressure, swallowing or breathing symptoms, or has other findings that may warrant a surgical opinion.</li>
+                  <li><strong>Parathyroid Surgery:</strong> review of diagnosed parathyroid disorders, calcium and parathyroid hormone (PTH) results, and relevant localisation imaging when an operation is being considered.</li>
+                  <li><strong>Hyperparathyroidism Surgery:</strong> assessment of selected cases of overactive parathyroid glands, using biochemical results and clinical indications to determine whether surgery should be discussed.</li>
+                  <li><strong>Adrenal Gland Surgery:</strong> review of adrenal masses or suspected hormone-producing adrenal conditions alongside imaging and hormone test results; not every adrenal finding requires surgery.</li>
+                  <li><strong>Endocrine Tumor Surgery:</strong> assessment and treatment-planning discussion for selected tumours involving endocrine glands, with the pathway based on tumour origin, pathology, hormone activity and staging.</li>
+                </ul>
+
 
                 <h2 className="specialty-section-title">Thyroid conditions that may need a surgical opinion</h2>
                 <ul>
