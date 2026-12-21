@@ -117,7 +117,8 @@ export default function SurgicalOncologistLahorePage() {
               <article><span>12</span><h3>Parathyroid Cancer Surgery</h3><p>Assessment of suspected or diagnosed parathyroid malignancy, with review of laboratory, imaging and pathology findings.</p><Link className="under-link" href="/specialties/endocrine-surgery">Thyroid and endocrine surgery ↗</Link></article>
               <article><span>13</span><h3>Tongue Cancer Surgery</h3><p>Consultation for tongue cancer, including review of biopsy and staging reports and discussion of appropriate head and neck cancer care.</p></article>
               <article><span>14</span><h3>Testicular Cancer Surgery</h3><p>Evaluation of testicular tumours, with review of ultrasound, tumour marker and pathology reports and discussion of suitable specialist management.</p><Link className="under-link" href="/specialties/testicular-cancer-information">Testicular cancer information ↗</Link></article>
-              <article><span>15</span><h3>Kidney (Renal) Cancer Surgery</h3><p>Consultation for kidney cancer and renal tumours, including review of imaging and pathology reports and discussion of appropriate treatment options.</p></article>
+              <article><span>15</span><h3>Renal Cancer Surgery</h3><p>Consultation for renal cancer and kidney tumours, including review of imaging and pathology reports and discussion of appropriate treatment options.</p></article>
+              <article><span>16</span><h3>Kidney Cancer Surgery</h3><p>Consultation for kidney cancer, with review of scan and biopsy reports and clear discussion of suitable treatment options and next steps.</p></article>
             </div>
             <p className="section-note">A consultation does not mean that every cancer type or operation is suitable for every patient. Treatment recommendations and operative arrangements are confirmed after review of the individual case.</p>
           </div>
