@@ -718,6 +718,22 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       ["Oncoplastic breast surgery", "Cancer surgery combined with breast-shaping techniques when clinically appropriate."],
       ["Breast reconstruction", "Reconstruction may be considered at the time of mastectomy or later, depending on the case."]
     ];
+    const nanoServices = [
+      ["Breast cancer consultation in Lahore", "A focused surgical opinion for a new diagnosis, an abnormal report or a referral to discuss whether breast surgery may form part of care."],
+      ["Breast surgeon consultation", "Assessment with a surgeon for breast symptoms, imaging findings, biopsy results and questions about surgical options."],
+      ["Breast lump evaluation", "Clinical assessment of a new breast lump, thickening or other change, with advice on whether imaging or tissue diagnosis is needed."],
+      ["Breast cancer second opinion", "Review of an existing diagnosis or proposed operation using available imaging, histopathology and previous treatment records."],
+      ["Breast ultrasound and mammogram review", "Review of breast imaging reports and available images alongside examination findings; additional imaging is advised only when clinically indicated."],
+      ["Breast biopsy and histopathology review", "Discussion of biopsy findings and the pathology report to clarify the diagnosis and relevant next steps."],
+      ["ER, PR and HER2 report review", "Explanation of available breast cancer biomarker results and how they contribute to treatment planning with the wider cancer team."],
+      ["Breast cancer staging and surgical planning", "Review of tumour details, lymph node findings and available staging investigations to discuss whether an operation is appropriate."],
+      ["Breast-conserving surgery consultation", "Discussion of whether lumpectomy may be suitable, including the role of clear margins and any additional treatment recommended by the cancer team."],
+      ["Mastectomy consultation", "Assessment of when mastectomy may be considered, its purpose, alternatives and whether reconstruction should also be discussed."],
+      ["Breast lymph node surgery consultation", "Discussion of axillary lymph node assessment or surgery where indicated by the diagnosis and individual treatment plan."],
+      ["Oncoplastic breast surgery consultation", "Discussion of cancer removal with breast-shaping techniques when the tumour, anatomy and treatment plan make this approach appropriate."],
+      ["Breast reconstruction consultation", "Discussion of reconstruction at the time of mastectomy or at a later stage, subject to clinical suitability and hospital-based specialist availability."],
+      ["Male breast lump assessment", "Assessment of a breast lump or change in men, with appropriate examination and investigation advice; a lump does not automatically mean cancer."]
+    ];
     return (
       <Shell>
         <main>
@@ -740,6 +756,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <p>Dr. Zain's confirmed breast procedure scope includes the following procedures. The suitable option depends on the diagnosis, tumour features, stage, general health and the overall treatment plan.</p>
                 <ul>
                   {procedures.map(([name, detail]) => <li key={name}><strong>{name}:</strong> {detail}</li>)}
+                </ul>
+
+                <h2 className="specialty-section-title">Breast cancer services and related consultation areas in Lahore</h2>
+                <p>This breast cancer service page brings related patient needs together under one clinical pathway: breast symptom assessment, diagnostic report review, surgical opinion and discussion of appropriate breast procedures. These are consultation topics within the service, not a promise that every investigation or treatment is performed at the clinic. Procedures are arranged in a suitable hospital when indicated.</p>
+                <ul>
+                  {nanoServices.map(([name, detail]) => <li key={name}><strong>{name}:</strong> {detail}</li>)}
                 </ul>
 
                 <h2 className="specialty-section-title">How the consultation helps</h2>
